@@ -1,6 +1,6 @@
 {
- "date": "2026-11-28",
- "generatedAt": "2026-11-28T13:35:16.570Z",
+ "date": "2026-11-29",
+ "generatedAt": "2026-11-29T13:50:20.303Z",
  "limitUpCount": 472,
  "limitDownCount": 4,
  "advancers": 5381,
@@ -11,7 +11,7 @@
    "name": "宁波东力",
    "changePct": 10.02,
    "anomalyScore": 96.71,
-   "trendScore": 93.93,
+   "trendScore": 93.92,
    "signalType": "涨停"
   },
   {
@@ -73,7 +73,7 @@
  ],
  "watch": [],
  "previous": {
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "codes": [
    "002164",
    "300324",
