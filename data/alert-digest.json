@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "generatedAt": "2026-11-29T13:50:20.303Z",
+ "generatedAt": "2026-11-29T17:10:03.369Z",
  "limitUpCount": 472,
  "limitDownCount": 4,
  "advancers": 5381,
@@ -11,7 +11,7 @@
    "name": "宁波东力",
    "changePct": 10.02,
    "anomalyScore": 96.71,
-   "trendScore": 93.92,
+   "trendScore": 93.93,
    "signalType": "涨停"
   },
   {
