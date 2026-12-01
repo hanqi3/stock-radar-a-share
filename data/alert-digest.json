@@ -1,73 +1,73 @@
 {
  "date": "2026-12-01",
- "generatedAt": "2026-12-01T04:32:18.183Z",
- "limitUpCount": 69,
- "limitDownCount": 12,
- "advancers": 1444,
- "decliners": 3965,
+ "generatedAt": "2026-12-01T23:17:36.832Z",
+ "limitUpCount": 79,
+ "limitDownCount": 21,
+ "advancers": 1533,
+ "decliners": 3903,
  "items": [
+  {
+   "code": "300984",
+   "name": "金沃股份",
+   "changePct": 19.99,
+   "anomalyScore": 98.08,
+   "trendScore": 96.1,
+   "signalType": "涨停"
+  },
   {
    "code": "301316",
    "name": "慧博云通",
-   "changePct": 11.99,
-   "anomalyScore": 98.26,
-   "trendScore": 98.69,
-   "signalType": "强势拉升"
-  },
-  {
-   "code": "688827",
-   "name": "钶锐锶",
    "changePct": 10.63,
-   "anomalyScore": 97.82,
-   "trendScore": 92.63,
+   "anomalyScore": 97.81,
+   "trendScore": 99.41,
    "signalType": "强势拉升"
-  },
-  {
-   "code": "002708",
-   "name": "光洋股份",
-   "changePct": 7.82,
-   "anomalyScore": 97.29,
-   "trendScore": 97.31,
-   "signalType": "涨停附近"
-  },
-  {
-   "code": "300556",
-   "name": "丝路视觉",
-   "changePct": -9.82,
-   "anomalyScore": 96.91,
-   "trendScore": 97.22,
-   "signalType": "快速回撤"
-  },
-  {
-   "code": "300047",
-   "name": "天源迪科",
-   "changePct": 6.8,
-   "anomalyScore": 96.48,
-   "trendScore": 95.08,
-   "signalType": "换手放大"
   },
   {
    "code": "688489",
    "name": "三未信安",
-   "changePct": 19.95,
-   "anomalyScore": 96.09,
-   "trendScore": 92.11,
+   "changePct": 17.95,
+   "anomalyScore": 97.79,
+   "trendScore": 98.09,
    "signalType": "涨停附近"
   },
   {
-   "code": "000889",
-   "name": "中嘉博创",
-   "changePct": 6.13,
-   "anomalyScore": 95.91,
-   "trendScore": 96.71,
+   "code": "300563",
+   "name": "神宇股份",
+   "changePct": 20,
+   "anomalyScore": 97.78,
+   "trendScore": 94.73,
+   "signalType": "涨停"
+  },
+  {
+   "code": "920505",
+   "name": "九菱科技",
+   "changePct": 29.96,
+   "anomalyScore": 97.74,
+   "trendScore": 94.41,
    "signalType": "涨停附近"
   },
   {
-   "code": "002897",
-   "name": "意华股份",
-   "changePct": 6.2,
-   "anomalyScore": 95.76,
-   "trendScore": 86.98,
+   "code": "920061",
+   "name": "西磁科技",
+   "changePct": 27.13,
+   "anomalyScore": 97.68,
+   "trendScore": 94.05,
+   "signalType": "涨停附近"
+  },
+  {
+   "code": "688827",
+   "name": "钶锐锶",
+   "changePct": 12.16,
+   "anomalyScore": 97.46,
+   "trendScore": 98.19,
+   "signalType": "涨停附近"
+  },
+  {
+   "code": "002708",
+   "name": "光洋股份",
+   "changePct": 7,
+   "anomalyScore": 97.11,
+   "trendScore": 98.31,
    "signalType": "涨停附近"
   }
  ],

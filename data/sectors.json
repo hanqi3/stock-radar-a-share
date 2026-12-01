@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T04:24:40.407Z",
+  "generatedAt": "2026-12-01T22:59:22.149Z",
   "source": "sina",
   "sourceLabel": "Sina Finance market centre node tree",
   "sourceUrl": "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodes",
@@ -7,7 +7,7 @@
     {
       "id": "sw_jxsb",
       "name": "机械设备",
-      "count": 620,
+      "count": 621,
       "members": [
         "000008",
         "000039",
@@ -551,6 +551,7 @@
         "688828",
         "688835",
         "688836",
+        "688845",
         "920002",
         "920025",
         "920026",
@@ -48376,6 +48377,12 @@
     "688837": {
       "industries": [
         "sw_yysw"
+      ],
+      "concepts": []
+    },
+    "688845": {
+      "industries": [
+        "sw_jxsb"
       ],
       "concepts": []
     },
