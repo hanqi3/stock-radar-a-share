@@ -1,88 +1,88 @@
 {
- "date": "2026-12-01",
- "generatedAt": "2026-12-01T23:17:36.832Z",
- "limitUpCount": 79,
- "limitDownCount": 21,
- "advancers": 1533,
- "decliners": 3903,
+ "date": "2026-12-02",
+ "generatedAt": "2026-12-02T06:06:29.354Z",
+ "limitUpCount": 90,
+ "limitDownCount": 3,
+ "advancers": 3880,
+ "decliners": 1514,
  "items": [
   {
-   "code": "300984",
-   "name": "金沃股份",
-   "changePct": 19.99,
-   "anomalyScore": 98.08,
-   "trendScore": 96.1,
+   "code": "688845",
+   "name": "N傲拓",
+   "changePct": 320.02,
+   "anomalyScore": 100,
+   "trendScore": 34.12,
    "signalType": "涨停"
   },
   {
-   "code": "301316",
-   "name": "慧博云通",
-   "changePct": 10.63,
-   "anomalyScore": 97.81,
-   "trendScore": 99.41,
+   "code": "920092",
+   "name": "汉鑫科技",
+   "changePct": 29.97,
+   "anomalyScore": 99.03,
+   "trendScore": 97.34,
+   "signalType": "涨停附近"
+  },
+  {
+   "code": "688636",
+   "name": "智明达",
+   "changePct": 20,
+   "anomalyScore": 97.63,
+   "trendScore": 95.39,
+   "signalType": "涨停"
+  },
+  {
+   "code": "688535",
+   "name": "华海诚科",
+   "changePct": 10.83,
+   "anomalyScore": 97.55,
+   "trendScore": 95.73,
    "signalType": "强势拉升"
   },
   {
-   "code": "688489",
-   "name": "三未信安",
-   "changePct": 17.95,
-   "anomalyScore": 97.79,
-   "trendScore": 98.09,
+   "code": "300339",
+   "name": "润和软件",
+   "changePct": 16.12,
+   "anomalyScore": 97.48,
+   "trendScore": 96.98,
    "signalType": "涨停附近"
   },
   {
-   "code": "300563",
-   "name": "神宇股份",
-   "changePct": 20,
-   "anomalyScore": 97.78,
-   "trendScore": 94.73,
+   "code": "002261",
+   "name": "拓维信息",
+   "changePct": 10,
+   "anomalyScore": 97.42,
+   "trendScore": 96.71,
    "signalType": "涨停"
   },
   {
-   "code": "920505",
-   "name": "九菱科技",
-   "changePct": 29.96,
-   "anomalyScore": 97.74,
-   "trendScore": 94.41,
-   "signalType": "涨停附近"
+   "code": "002197",
+   "name": "证通电子",
+   "changePct": 10.01,
+   "anomalyScore": 97.1,
+   "trendScore": 98.01,
+   "signalType": "涨停"
   },
   {
-   "code": "920061",
-   "name": "西磁科技",
-   "changePct": 27.13,
-   "anomalyScore": 97.68,
-   "trendScore": 94.05,
-   "signalType": "涨停附近"
-  },
-  {
-   "code": "688827",
-   "name": "钶锐锶",
-   "changePct": 12.16,
-   "anomalyScore": 97.46,
-   "trendScore": 98.19,
-   "signalType": "涨停附近"
-  },
-  {
-   "code": "002708",
-   "name": "光洋股份",
-   "changePct": 7,
-   "anomalyScore": 97.11,
-   "trendScore": 98.31,
+   "code": "300369",
+   "name": "绿盟科技",
+   "changePct": 14.18,
+   "anomalyScore": 96.76,
+   "trendScore": 94.91,
    "signalType": "涨停附近"
   }
  ],
  "watch": [],
  "previous": {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "codes": [
-   "300339",
-   "300688",
-   "300663",
-   "920092",
-   "920025",
-   "300652",
-   "301178",
-   "300556"
+   "300984",
+   "301316",
+   "688489",
+   "300563",
+   "920505",
+   "920061",
+   "688827",
+   "002708"
   ]
  }
 }
