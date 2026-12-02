@@ -1,74 +1,74 @@
 {
  "date": "2026-12-02",
- "generatedAt": "2026-12-02T06:06:29.354Z",
- "limitUpCount": 90,
- "limitDownCount": 3,
- "advancers": 3880,
- "decliners": 1514,
+ "generatedAt": "2026-12-02T12:34:19.725Z",
+ "limitUpCount": 96,
+ "limitDownCount": 6,
+ "advancers": 3803,
+ "decliners": 1597,
  "items": [
   {
    "code": "688845",
    "name": "N傲拓",
-   "changePct": 320.02,
+   "changePct": 304.13,
    "anomalyScore": 100,
-   "trendScore": 34.12,
+   "trendScore": 21.23,
    "signalType": "涨停"
   },
   {
    "code": "920092",
    "name": "汉鑫科技",
    "changePct": 29.97,
-   "anomalyScore": 99.03,
-   "trendScore": 97.34,
+   "anomalyScore": 99.08,
+   "trendScore": 99.19,
+   "signalType": "涨停附近"
+  },
+  {
+   "code": "920564",
+   "name": "天润科技",
+   "changePct": 29.93,
+   "anomalyScore": 98.48,
+   "trendScore": 95.71,
+   "signalType": "涨停附近"
+  },
+  {
+   "code": "300369",
+   "name": "绿盟科技",
+   "changePct": 16.8,
+   "anomalyScore": 98.24,
+   "trendScore": 97.4,
    "signalType": "涨停附近"
   },
   {
    "code": "688636",
    "name": "智明达",
    "changePct": 20,
-   "anomalyScore": 97.63,
-   "trendScore": 95.39,
+   "anomalyScore": 98.01,
+   "trendScore": 98.31,
    "signalType": "涨停"
-  },
-  {
-   "code": "688535",
-   "name": "华海诚科",
-   "changePct": 10.83,
-   "anomalyScore": 97.55,
-   "trendScore": 95.73,
-   "signalType": "强势拉升"
-  },
-  {
-   "code": "300339",
-   "name": "润和软件",
-   "changePct": 16.12,
-   "anomalyScore": 97.48,
-   "trendScore": 96.98,
-   "signalType": "涨停附近"
   },
   {
    "code": "002261",
    "name": "拓维信息",
    "changePct": 10,
-   "anomalyScore": 97.42,
-   "trendScore": 96.71,
+   "anomalyScore": 97.96,
+   "trendScore": 97.94,
+   "signalType": "涨停"
+  },
+  {
+   "code": "300541",
+   "name": "先进数通",
+   "changePct": 20,
+   "anomalyScore": 97.85,
+   "trendScore": 94.79,
    "signalType": "涨停"
   },
   {
    "code": "002197",
    "name": "证通电子",
    "changePct": 10.01,
-   "anomalyScore": 97.1,
-   "trendScore": 98.01,
+   "anomalyScore": 97.62,
+   "trendScore": 98.05,
    "signalType": "涨停"
-  },
-  {
-   "code": "300369",
-   "name": "绿盟科技",
-   "changePct": 14.18,
-   "anomalyScore": 96.76,
-   "trendScore": 94.91,
-   "signalType": "涨停附近"
   }
  ],
  "watch": [],
