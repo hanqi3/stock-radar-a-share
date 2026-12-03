@@ -1,88 +1,88 @@
 {
- "date": "2026-12-02",
- "generatedAt": "2026-12-02T12:34:19.725Z",
- "limitUpCount": 96,
- "limitDownCount": 6,
- "advancers": 3803,
- "decliners": 1597,
+ "date": "2026-12-03",
+ "generatedAt": "2026-12-03T04:16:31.228Z",
+ "limitUpCount": 85,
+ "limitDownCount": 1,
+ "advancers": 4123,
+ "decliners": 1294,
  "items": [
   {
-   "code": "688845",
-   "name": "N傲拓",
-   "changePct": 304.13,
-   "anomalyScore": 100,
+   "code": "920319",
+   "name": "N天广实",
+   "changePct": 40.65,
+   "anomalyScore": 99.93,
    "trendScore": 21.23,
    "signalType": "涨停"
   },
   {
-   "code": "920092",
-   "name": "汉鑫科技",
-   "changePct": 29.97,
-   "anomalyScore": 99.08,
-   "trendScore": 99.19,
-   "signalType": "涨停附近"
-  },
-  {
    "code": "920564",
    "name": "天润科技",
-   "changePct": 29.93,
-   "anomalyScore": 98.48,
+   "changePct": 15.51,
+   "anomalyScore": 98.42,
    "trendScore": 95.71,
-   "signalType": "涨停附近"
+   "signalType": "强势拉升"
   },
   {
-   "code": "300369",
-   "name": "绿盟科技",
-   "changePct": 16.8,
-   "anomalyScore": 98.24,
-   "trendScore": 97.4,
-   "signalType": "涨停附近"
-  },
-  {
-   "code": "688636",
-   "name": "智明达",
-   "changePct": 20,
-   "anomalyScore": 98.01,
-   "trendScore": 98.31,
-   "signalType": "涨停"
-  },
-  {
-   "code": "002261",
-   "name": "拓维信息",
+   "code": "603608",
+   "name": "天创股份",
    "changePct": 10,
-   "anomalyScore": 97.96,
-   "trendScore": 97.94,
+   "anomalyScore": 97.94,
+   "trendScore": 93.65,
    "signalType": "涨停"
   },
   {
-   "code": "300541",
-   "name": "先进数通",
-   "changePct": 20,
-   "anomalyScore": 97.85,
-   "trendScore": 94.79,
+   "code": "688489",
+   "name": "三未信安",
+   "changePct": 14.92,
+   "anomalyScore": 97.69,
+   "trendScore": 98.8,
+   "signalType": "涨停附近"
+  },
+  {
+   "code": "920489",
+   "name": "佳先股份",
+   "changePct": 17.46,
+   "anomalyScore": 97.21,
+   "trendScore": 93.07,
+   "signalType": "强势拉升"
+  },
+  {
+   "code": "688030",
+   "name": "山石网科",
+   "changePct": 11.88,
+   "anomalyScore": 97.08,
+   "trendScore": 93.31,
+   "signalType": "强势拉升"
+  },
+  {
+   "code": "000158",
+   "name": "常山北明",
+   "changePct": 9.98,
+   "anomalyScore": 96.97,
+   "trendScore": 98.67,
    "signalType": "涨停"
   },
   {
-   "code": "002197",
-   "name": "证通电子",
-   "changePct": 10.01,
-   "anomalyScore": 97.62,
-   "trendScore": 98.05,
-   "signalType": "涨停"
+   "code": "002281",
+   "name": "光迅科技",
+   "changePct": 8.86,
+   "anomalyScore": 96.72,
+   "trendScore": 80.55,
+   "signalType": "涨停附近"
   }
  ],
  "watch": [],
  "previous": {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "codes": [
-   "300984",
-   "301316",
-   "688489",
-   "300563",
-   "920505",
-   "920061",
-   "688827",
-   "002708"
+   "688845",
+   "920092",
+   "920564",
+   "300369",
+   "688636",
+   "002261",
+   "300541",
+   "002197"
   ]
  }
 }
