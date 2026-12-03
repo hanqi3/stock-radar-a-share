@@ -1,73 +1,73 @@
 {
  "date": "2026-12-03",
- "generatedAt": "2026-12-03T04:16:31.228Z",
- "limitUpCount": 85,
- "limitDownCount": 1,
- "advancers": 4123,
- "decliners": 1294,
+ "generatedAt": "2026-12-03T10:49:35.362Z",
+ "limitUpCount": 102,
+ "limitDownCount": 20,
+ "advancers": 3533,
+ "decliners": 1866,
  "items": [
+  {
+   "code": "688030",
+   "name": "山石网科",
+   "changePct": 20,
+   "anomalyScore": 98.71,
+   "trendScore": 97.98,
+   "signalType": "涨停"
+  },
   {
    "code": "920319",
    "name": "N天广实",
-   "changePct": 40.65,
-   "anomalyScore": 99.93,
-   "trendScore": 21.23,
-   "signalType": "涨停"
-  },
-  {
-   "code": "920564",
-   "name": "天润科技",
-   "changePct": 15.51,
-   "anomalyScore": 98.42,
-   "trendScore": 95.71,
-   "signalType": "强势拉升"
-  },
-  {
-   "code": "603608",
-   "name": "天创股份",
-   "changePct": 10,
-   "anomalyScore": 97.94,
-   "trendScore": 93.65,
-   "signalType": "涨停"
+   "changePct": 29.33,
+   "anomalyScore": 98.65,
+   "trendScore": 14.96,
+   "signalType": "涨停附近"
   },
   {
    "code": "688489",
    "name": "三未信安",
-   "changePct": 14.92,
-   "anomalyScore": 97.69,
-   "trendScore": 98.8,
-   "signalType": "涨停附近"
-  },
-  {
-   "code": "920489",
-   "name": "佳先股份",
-   "changePct": 17.46,
-   "anomalyScore": 97.21,
-   "trendScore": 93.07,
-   "signalType": "强势拉升"
-  },
-  {
-   "code": "688030",
-   "name": "山石网科",
-   "changePct": 11.88,
-   "anomalyScore": 97.08,
-   "trendScore": 93.31,
-   "signalType": "强势拉升"
-  },
-  {
-   "code": "000158",
-   "name": "常山北明",
-   "changePct": 9.98,
-   "anomalyScore": 96.97,
-   "trendScore": 98.67,
+   "changePct": 20,
+   "anomalyScore": 97.94,
+   "trendScore": 99.4,
    "signalType": "涨停"
   },
   {
-   "code": "002281",
-   "name": "光迅科技",
-   "changePct": 8.86,
-   "anomalyScore": 96.72,
-   "trendScore": 80.55,
+   "code": "300520",
+   "name": "科大国创",
+   "changePct": 20.01,
+   "anomalyScore": 97.81,
+   "trendScore": 95.25,
+   "signalType": "涨停"
+  },
+  {
+   "code": "603608",
+   "name": "天创股份",
+   "changePct": 7.11,
+   "anomalyScore": 97.73,
+   "trendScore": 95.14,
+   "signalType": "涨停附近"
+  },
+  {
+   "code": "688262",
+   "name": "国芯科技",
+   "changePct": 17.91,
+   "anomalyScore": 97.68,
+   "trendScore": 96.62,
+   "signalType": "涨停附近"
+  },
+  {
+   "code": "688651",
+   "name": "盛邦安全",
+   "changePct": 19.98,
+   "anomalyScore": 97.67,
+   "trendScore": 95.5,
+   "signalType": "涨停"
+  },
+  {
+   "code": "920304",
+   "name": "迪尔化工",
+   "changePct": 29.9,
+   "anomalyScore": 97.31,
+   "trendScore": 88.57,
    "signalType": "涨停附近"
   }
  ],
