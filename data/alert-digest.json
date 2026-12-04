@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generatedAt": "2026-12-04T17:32:35.104Z",
+ "generatedAt": "2026-12-04T21:55:11.751Z",
  "limitUpCount": 43,
  "limitDownCount": 96,
  "advancers": 460,
@@ -19,7 +19,7 @@
    "name": "创意信息",
    "changePct": 20,
    "anomalyScore": 98.14,
-   "trendScore": 97.35,
+   "trendScore": 97.36,
    "signalType": "涨停"
   },
   {
@@ -34,7 +34,7 @@
    "code": "002642",
    "name": "荣联科技",
    "changePct": 9.29,
-   "anomalyScore": 96.47,
+   "anomalyScore": 96.48,
    "trendScore": 98.51,
    "signalType": "涨停附近"
   },

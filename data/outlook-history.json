@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T17:32:37.196Z",
+ "generatedAt": "2026-12-04T21:55:13.542Z",
  "source": "上证指数(000001) 日线收盘 via 新浪财经",
  "closes": {
   "2025-04-15": 3267.662,
@@ -1158,20 +1158,20 @@
    "dataDate": "2026-12-04",
    "forDate": "2026-12-07",
    "forDateExact": true,
-   "score": -42,
+   "score": -49,
    "bias": "偏空",
    "tone": "down",
    "availableWeight": 100,
    "drivers": [
     {
      "key": "a50",
-     "z": 0.27,
-     "contribution": 5.4
+     "z": 0.18,
+     "contribution": 3.6
     },
     {
      "key": "us",
-     "z": -0.689,
-     "contribution": -7.58
+     "z": -1,
+     "contribution": -11
     },
     {
      "key": "sox",
@@ -1180,13 +1180,13 @@
     },
     {
      "key": "dxy",
-     "z": 0.287,
-     "contribution": 1.72
+     "z": 0.125,
+     "contribution": 0.75
     },
     {
      "key": "cnh",
-     "z": -0.16,
-     "contribution": -0.96
+     "z": -0.22,
+     "contribution": -1.32
     },
     {
      "key": "us10y",
