@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T16:14:46.709Z",
+  "generatedAt": "2026-12-04T05:29:09.287Z",
   "source": "sina",
   "sourceLabel": "Sina Finance market centre node tree",
   "sourceUrl": "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodes",
@@ -7,7 +7,7 @@
     {
       "id": "sw_jxsb",
       "name": "机械设备",
-      "count": 621,
+      "count": 620,
       "members": [
         "000008",
         "000039",
@@ -474,7 +474,6 @@
         "688112",
         "688113",
         "688115",
-        "688121",
         "688125",
         "688128",
         "688160",
@@ -9710,7 +9709,7 @@
     {
       "id": "gn_shbd",
       "name": "上海本地",
-      "count": 117,
+      "count": 123,
       "members": [
         "002028",
         "600000",
@@ -9813,8 +9812,12 @@
         "600819",
         "600820",
         "600822",
+        "600823",
+        "600824",
+        "600825",
         "600826",
         "600827",
+        "600832",
         "600833",
         "600834",
         "600835",
@@ -9822,10 +9825,12 @@
         "600837",
         "600838",
         "600841",
+        "600842",
         "600843",
         "600844",
         "600846",
         "600848",
+        "600849",
         "600850",
         "600851",
         "600895"
@@ -36211,7 +36216,8 @@
         "gn_cgjr",
         "gn_gqjl",
         "gn_jrcg",
-        "gn_rzrq"
+        "gn_rzrq",
+        "gn_shbd"
       ]
     },
     "600824": {
@@ -36219,7 +36225,8 @@
         "sw_smls"
       ],
       "concepts": [
-        "gn_hjgn"
+        "gn_hjgn",
+        "gn_shbd"
       ]
     },
     "600825": {
@@ -36229,6 +36236,7 @@
       "concepts": [
         "gn_rzrq",
         "gn_sgqgg",
+        "gn_shbd",
         "gn_whzx"
       ]
     },
@@ -36305,6 +36313,7 @@
         "gn_dsn",
         "gn_jrcg",
         "gn_sgqgg",
+        "gn_shbd",
         "gn_shzm",
         "gn_wlyx",
         "gn_ztss"
@@ -36395,6 +36404,12 @@
         "gn_shbd"
       ]
     },
+    "600842": {
+      "industries": [],
+      "concepts": [
+        "gn_shbd"
+      ]
+    },
     "600843": {
       "industries": [
         "sw_jxsb"
@@ -36457,6 +36472,12 @@
         "gn_sgqgg",
         "gn_shbd",
         "gn_zzgn"
+      ]
+    },
+    "600849": {
+      "industries": [],
+      "concepts": [
+        "gn_shbd"
       ]
     },
     "600850": {
@@ -45122,12 +45143,6 @@
     "688120": {
       "industries": [
         "sw_dz"
-      ],
-      "concepts": []
-    },
-    "688121": {
-      "industries": [
-        "sw_jxsb"
       ],
       "concepts": []
     },
