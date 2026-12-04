@@ -1,73 +1,73 @@
 {
  "date": "2026-12-04",
- "generatedAt": "2026-12-04T05:36:45.347Z",
- "limitUpCount": 32,
- "limitDownCount": 37,
- "advancers": 486,
- "decliners": 5068,
+ "generatedAt": "2026-12-04T17:32:35.104Z",
+ "limitUpCount": 43,
+ "limitDownCount": 96,
+ "advancers": 460,
+ "decliners": 5095,
  "items": [
   {
    "code": "688489",
    "name": "三未信安",
-   "changePct": 17.56,
-   "anomalyScore": 98.36,
-   "trendScore": 99.4,
-   "signalType": "涨停附近"
-  },
-  {
-   "code": "002642",
-   "name": "荣联科技",
-   "changePct": 9.05,
-   "anomalyScore": 96.97,
-   "trendScore": 98.06,
-   "signalType": "涨停附近"
-  },
-  {
-   "code": "603608",
-   "name": "天创股份",
-   "changePct": -6.92,
-   "anomalyScore": 96.96,
-   "trendScore": 95.14,
-   "signalType": "跌停附近"
-  },
-  {
-   "code": "000158",
-   "name": "常山北明",
-   "changePct": 7.29,
-   "anomalyScore": 96.8,
-   "trendScore": 98.93,
-   "signalType": "涨停附近"
+   "changePct": 20,
+   "anomalyScore": 98.26,
+   "trendScore": 99.67,
+   "signalType": "涨停"
   },
   {
    "code": "300366",
    "name": "创意信息",
    "changePct": 20,
-   "anomalyScore": 96.77,
-   "trendScore": 95.93,
+   "anomalyScore": 98.14,
+   "trendScore": 97.35,
    "signalType": "涨停"
+  },
+  {
+   "code": "688709",
+   "name": "成都华微",
+   "changePct": 20.02,
+   "anomalyScore": 96.97,
+   "trendScore": 95.98,
+   "signalType": "涨停"
+  },
+  {
+   "code": "002642",
+   "name": "荣联科技",
+   "changePct": 9.29,
+   "anomalyScore": 96.47,
+   "trendScore": 98.51,
+   "signalType": "涨停附近"
+  },
+  {
+   "code": "000158",
+   "name": "常山北明",
+   "changePct": 8.18,
+   "anomalyScore": 96.28,
+   "trendScore": 99.23,
+   "signalType": "涨停附近"
+  },
+  {
+   "code": "000536",
+   "name": "华映科技",
+   "changePct": 9.97,
+   "anomalyScore": 95.67,
+   "trendScore": 92.49,
+   "signalType": "涨停"
+  },
+  {
+   "code": "603608",
+   "name": "天创股份",
+   "changePct": -7.39,
+   "anomalyScore": 95.29,
+   "trendScore": 93.15,
+   "signalType": "跌停附近"
   },
   {
    "code": "002281",
    "name": "光迅科技",
-   "changePct": -8.38,
-   "anomalyScore": 96.43,
-   "trendScore": 83.36,
-   "signalType": "跌停附近"
-  },
-  {
-   "code": "688268",
-   "name": "华特气体",
-   "changePct": -14.73,
-   "anomalyScore": 96.34,
-   "trendScore": 89.65,
-   "signalType": "跌停附近"
-  },
-  {
-   "code": "688603",
-   "name": "天承科技",
-   "changePct": -12.92,
-   "anomalyScore": 95.9,
-   "trendScore": 83.32,
+   "changePct": -9.46,
+   "anomalyScore": 95.12,
+   "trendScore": 82.15,
    "signalType": "跌停附近"
   }
  ],
