@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T17:22:38.199Z",
+  "generatedAt": "2026-12-06T21:39:26.461Z",
   "source": "sina-hq",
   "count": 44,
   "note": "Overseas benchmarks and commodities quoted by Sina hq.sinajs.cn.",
@@ -12,7 +12,7 @@
       "price": 3618.69,
       "change": -45.33,
       "changePct": -1.24,
-      "updatedAt": "2026-12-06T17:22:39.023Z"
+      "updatedAt": "2026-12-06T21:39:27.536Z"
     },
     {
       "symbol": "s_sz399001",
@@ -22,7 +22,7 @@
       "price": 10701.06,
       "change": -334.14,
       "changePct": -3.03,
-      "updatedAt": "2026-12-06T17:22:39.023Z"
+      "updatedAt": "2026-12-06T21:39:27.536Z"
     },
     {
       "symbol": "s_sz399006",
@@ -32,7 +32,7 @@
       "price": 2354.09,
       "change": -110.42,
       "changePct": -4.48,
-      "updatedAt": "2026-12-06T17:22:39.023Z"
+      "updatedAt": "2026-12-06T21:39:27.536Z"
     },
     {
       "symbol": "s_sh000688",
@@ -42,7 +42,7 @@
       "price": 1361.08,
       "change": -22.12,
       "changePct": -1.6,
-      "updatedAt": "2026-12-06T17:22:39.023Z"
+      "updatedAt": "2026-12-06T21:39:27.536Z"
     },
     {
       "symbol": "s_sh000300",
@@ -52,7 +52,7 @@
       "price": 4005.79,
       "change": -54.14,
       "changePct": -1.33,
-      "updatedAt": "2026-12-06T17:22:39.023Z"
+      "updatedAt": "2026-12-06T21:39:27.536Z"
     },
     {
       "symbol": "s_sh000016",
@@ -62,7 +62,7 @@
       "price": 2822.7,
       "change": -9.75,
       "changePct": -0.34,
-      "updatedAt": "2026-12-06T17:22:39.023Z"
+      "updatedAt": "2026-12-06T21:39:27.536Z"
     },
     {
       "symbol": "s_sz399905",
@@ -72,7 +72,7 @@
       "price": 6415.04,
       "change": -179.27,
       "changePct": -2.72,
-      "updatedAt": "2026-12-06T17:22:39.023Z"
+      "updatedAt": "2026-12-06T21:39:27.536Z"
     },
     {
       "symbol": "s_bj899050",
@@ -82,7 +82,7 @@
       "price": 829.12,
       "change": -50.38,
       "changePct": -5.73,
-      "updatedAt": "2026-12-06T17:22:39.023Z"
+      "updatedAt": "2026-12-06T21:39:27.536Z"
     },
     {
       "symbol": "gb_dji",
@@ -182,7 +182,7 @@
       "price": 44946.64,
       "change": -408.35,
       "changePct": -0.9,
-      "updatedAt": "2026-12-06T17:22:39.023Z"
+      "updatedAt": "2026-12-06T21:39:27.536Z"
     },
     {
       "symbol": "rt_hkHSI",
@@ -212,7 +212,7 @@
       "price": 9284.83,
       "change": 70.85,
       "changePct": 0.77,
-      "updatedAt": "2026-12-06T17:22:39.023Z"
+      "updatedAt": "2026-12-06T21:39:27.536Z"
     },
     {
       "symbol": "hf_CHA50CFD",
@@ -259,40 +259,40 @@
       "name": "美元日元",
       "group": "外汇",
       "digits": 3,
-      "price": 160.7,
-      "change": -0.17,
-      "changePct": -0.11,
-      "updatedAt": "2026-12-04T21:59:54.000Z"
+      "price": 160.66,
+      "change": -0.04,
+      "changePct": -0.02,
+      "updatedAt": "2026-12-06T21:09:40.000Z"
     },
     {
       "symbol": "fx_seurcnh",
       "name": "欧元离岸人民币",
       "group": "外汇",
       "digits": 4,
-      "price": 7.2155,
-      "change": 0,
-      "changePct": 0,
-      "updatedAt": "2026-12-04T22:00:00.000Z"
+      "price": 7.2082,
+      "change": -0.0073,
+      "changePct": -0.1,
+      "updatedAt": "2026-12-06T19:21:09.000Z"
     },
     {
       "symbol": "fx_sgbpusd",
       "name": "英镑美元",
       "group": "外汇",
       "digits": 4,
-      "price": 1.2986,
-      "change": 0.0018,
-      "changePct": 0.14,
-      "updatedAt": "2026-12-04T21:59:59.000Z"
+      "price": 1.2987,
+      "change": 0.0001,
+      "changePct": 0.01,
+      "updatedAt": "2026-12-06T21:32:30.000Z"
     },
     {
       "symbol": "fx_saudcnh",
       "name": "澳元离岸人民币",
       "group": "外汇",
       "digits": 4,
-      "price": 4.3898,
-      "change": 0,
-      "changePct": 0,
-      "updatedAt": "2026-12-04T22:00:00.000Z"
+      "price": 4.3937,
+      "change": 0.0039,
+      "changePct": 0.09,
+      "updatedAt": "2026-12-06T21:38:42.000Z"
     },
     {
       "symbol": "fx_susdchf",
@@ -312,7 +312,7 @@
       "price": 7.8346,
       "change": 0.0009,
       "changePct": 0.01,
-      "updatedAt": "2026-12-04T22:59:37.000Z"
+      "updatedAt": "2026-12-06T21:38:55.000Z"
     },
     {
       "symbol": "fx_susdkrw",
