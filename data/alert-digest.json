@@ -1,74 +1,74 @@
 {
  "date": "2026-12-08",
- "generatedAt": "2026-12-08T03:27:05.801Z",
- "limitUpCount": 81,
- "limitDownCount": 15,
- "advancers": 5120,
- "decliners": 412,
+ "generatedAt": "2026-12-08T15:57:16.470Z",
+ "limitUpCount": 118,
+ "limitDownCount": 13,
+ "advancers": 5234,
+ "decliners": 312,
  "items": [
   {
    "code": "301661",
    "name": "N猎奇",
-   "changePct": 388.06,
+   "changePct": 372.68,
    "anomalyScore": 100,
-   "trendScore": 20.57,
+   "trendScore": 15.11,
    "signalType": "涨停"
   },
   {
    "code": "002855",
    "name": "捷荣技术",
    "changePct": 9.99,
-   "anomalyScore": 97.29,
-   "trendScore": 84.3,
+   "anomalyScore": 97.2,
+   "trendScore": 84.9,
    "signalType": "涨停"
   },
   {
    "code": "603038",
    "name": "华立股份",
    "changePct": 10.02,
-   "anomalyScore": 96.73,
-   "trendScore": 91.79,
+   "anomalyScore": 97.13,
+   "trendScore": 94.73,
+   "signalType": "涨停"
+  },
+  {
+   "code": "002268",
+   "name": "电科网安",
+   "changePct": 10,
+   "anomalyScore": 96.56,
+   "trendScore": 99,
    "signalType": "涨停"
   },
   {
    "code": "603080",
    "name": "新疆火炬",
    "changePct": 9.99,
-   "anomalyScore": 96.48,
-   "trendScore": 95.98,
+   "anomalyScore": 96.49,
+   "trendScore": 97.91,
    "signalType": "涨停"
   },
   {
-   "code": "002086",
-   "name": "东方海洋",
-   "changePct": 9.98,
-   "anomalyScore": 96.46,
-   "trendScore": 89.64,
+   "code": "301062",
+   "name": "上海艾录",
+   "changePct": 19.97,
+   "anomalyScore": 96.49,
+   "trendScore": 91.37,
    "signalType": "涨停"
   },
   {
-   "code": "300741",
-   "name": "华宝股份",
-   "changePct": 12.69,
-   "anomalyScore": 96.36,
-   "trendScore": 96.08,
+   "code": "300749",
+   "name": "顶固集创",
+   "changePct": 16.67,
+   "anomalyScore": 96.35,
+   "trendScore": 87.88,
    "signalType": "涨停附近"
   },
   {
-   "code": "688262",
-   "name": "国芯科技",
-   "changePct": -10.36,
-   "anomalyScore": 96.35,
-   "trendScore": 98.96,
-   "signalType": "快速回撤"
-  },
-  {
-   "code": "002272",
-   "name": "川润股份",
-   "changePct": 9.98,
-   "anomalyScore": 95.74,
-   "trendScore": 84.97,
-   "signalType": "涨停"
+   "code": "300963",
+   "name": "中洲特材",
+   "changePct": 15.19,
+   "anomalyScore": 96.14,
+   "trendScore": 93.63,
+   "signalType": "涨停附近"
   }
  ],
  "watch": [],
