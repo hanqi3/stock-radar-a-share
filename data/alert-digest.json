@@ -1,88 +1,88 @@
 {
- "date": "2026-12-07",
- "generatedAt": "2026-12-07T16:08:00.012Z",
- "limitUpCount": 61,
- "limitDownCount": 56,
- "advancers": 1556,
- "decliners": 3886,
+ "date": "2026-12-08",
+ "generatedAt": "2026-12-08T03:27:05.801Z",
+ "limitUpCount": 81,
+ "limitDownCount": 15,
+ "advancers": 5120,
+ "decliners": 412,
  "items": [
   {
-   "code": "688845",
-   "name": "C傲拓",
-   "changePct": -21.55,
-   "anomalyScore": 99.79,
-   "trendScore": 0.09,
-   "signalType": "跌停"
+   "code": "301661",
+   "name": "N猎奇",
+   "changePct": 388.06,
+   "anomalyScore": 100,
+   "trendScore": 20.57,
+   "signalType": "涨停"
   },
   {
-   "code": "688081",
-   "name": "兴图新科",
-   "changePct": 13.09,
-   "anomalyScore": 97.4,
-   "trendScore": 97.43,
-   "signalType": "涨停附近"
+   "code": "002855",
+   "name": "捷荣技术",
+   "changePct": 9.99,
+   "anomalyScore": 97.29,
+   "trendScore": 84.3,
+   "signalType": "涨停"
   },
   {
-   "code": "000062",
-   "name": "深圳华强",
-   "changePct": 10.01,
-   "anomalyScore": 96.93,
-   "trendScore": 98.96,
+   "code": "603038",
+   "name": "华立股份",
+   "changePct": 10.02,
+   "anomalyScore": 96.73,
+   "trendScore": 91.79,
+   "signalType": "涨停"
+  },
+  {
+   "code": "603080",
+   "name": "新疆火炬",
+   "changePct": 9.99,
+   "anomalyScore": 96.48,
+   "trendScore": 95.98,
    "signalType": "涨停"
   },
   {
    "code": "002086",
    "name": "东方海洋",
-   "changePct": 8.15,
-   "anomalyScore": 96.93,
+   "changePct": 9.98,
+   "anomalyScore": 96.46,
    "trendScore": 89.64,
+   "signalType": "涨停"
+  },
+  {
+   "code": "300741",
+   "name": "华宝股份",
+   "changePct": 12.69,
+   "anomalyScore": 96.36,
+   "trendScore": 96.08,
    "signalType": "涨停附近"
   },
   {
-   "code": "300946",
-   "name": "恒而达",
-   "changePct": 20.01,
-   "anomalyScore": 96.63,
-   "trendScore": 96.91,
-   "signalType": "涨停"
+   "code": "688262",
+   "name": "国芯科技",
+   "changePct": -10.36,
+   "anomalyScore": 96.35,
+   "trendScore": 98.96,
+   "signalType": "快速回撤"
   },
   {
-   "code": "002268",
-   "name": "电科网安",
-   "changePct": 9.99,
-   "anomalyScore": 96.27,
-   "trendScore": 98.48,
-   "signalType": "涨停"
-  },
-  {
-   "code": "301311",
-   "name": "昆船智能",
-   "changePct": 20.02,
-   "anomalyScore": 96.18,
-   "trendScore": 97.76,
-   "signalType": "涨停"
-  },
-  {
-   "code": "000536",
-   "name": "华映科技",
-   "changePct": 10.08,
-   "anomalyScore": 96.14,
-   "trendScore": 95.66,
+   "code": "002272",
+   "name": "川润股份",
+   "changePct": 9.98,
+   "anomalyScore": 95.74,
+   "trendScore": 84.97,
    "signalType": "涨停"
   }
  ],
  "watch": [],
  "previous": {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "codes": [
-   "688489",
-   "300366",
-   "688709",
-   "002642",
-   "000158",
-   "000536",
-   "603608",
-   "002281"
+   "688845",
+   "688081",
+   "000062",
+   "002086",
+   "300946",
+   "002268",
+   "301311",
+   "000536"
   ]
  }
 }
