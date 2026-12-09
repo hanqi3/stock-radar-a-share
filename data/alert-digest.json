@@ -1,74 +1,74 @@
 {
  "date": "2026-12-09",
- "generatedAt": "2026-12-09T00:38:58.971Z",
- "limitUpCount": 118,
- "limitDownCount": 13,
- "advancers": 5234,
- "decliners": 312,
+ "generatedAt": "2026-12-09T18:25:14.920Z",
+ "limitUpCount": 59,
+ "limitDownCount": 19,
+ "advancers": 1024,
+ "decliners": 4463,
  "items": [
   {
-   "code": "301661",
-   "name": "N猎奇",
-   "changePct": 372.68,
-   "anomalyScore": 100,
-   "trendScore": 15.11,
+   "code": "920023",
+   "name": "*ST田野",
+   "changePct": -15.71,
+   "anomalyScore": 98.1,
+   "trendScore": 1.17,
+   "signalType": "快速回撤"
+  },
+  {
+   "code": "000521",
+   "name": "长虹美菱",
+   "changePct": 10.05,
+   "anomalyScore": 97.75,
+   "trendScore": 96.47,
    "signalType": "涨停"
   },
   {
-   "code": "002855",
-   "name": "捷荣技术",
-   "changePct": 9.99,
-   "anomalyScore": 97.2,
-   "trendScore": 84.9,
+   "code": "301252",
+   "name": "同星科技",
+   "changePct": 20,
+   "anomalyScore": 97.63,
+   "trendScore": 98.42,
    "signalType": "涨停"
   },
   {
-   "code": "603038",
-   "name": "华立股份",
-   "changePct": 10.02,
-   "anomalyScore": 97.13,
-   "trendScore": 94.73,
+   "code": "300386",
+   "name": "飞天诚信",
+   "changePct": 19.97,
+   "anomalyScore": 97.48,
+   "trendScore": 97.92,
    "signalType": "涨停"
+  },
+  {
+   "code": "603051",
+   "name": "鹿山新材",
+   "changePct": 8.5,
+   "anomalyScore": 97.46,
+   "trendScore": 96.27,
+   "signalType": "涨停附近"
+  },
+  {
+   "code": "300695",
+   "name": "兆丰股份",
+   "changePct": 13.94,
+   "anomalyScore": 97.35,
+   "trendScore": 97.58,
+   "signalType": "涨停附近"
   },
   {
    "code": "002268",
    "name": "电科网安",
-   "changePct": 10,
-   "anomalyScore": 96.56,
-   "trendScore": 99,
+   "changePct": 10.02,
+   "anomalyScore": 97.03,
+   "trendScore": 99.27,
    "signalType": "涨停"
   },
   {
-   "code": "603080",
-   "name": "新疆火炬",
-   "changePct": 9.99,
-   "anomalyScore": 96.49,
-   "trendScore": 97.91,
-   "signalType": "涨停"
-  },
-  {
-   "code": "301062",
-   "name": "上海艾录",
-   "changePct": 19.97,
-   "anomalyScore": 96.49,
-   "trendScore": 91.37,
-   "signalType": "涨停"
-  },
-  {
-   "code": "300749",
-   "name": "顶固集创",
-   "changePct": 16.67,
-   "anomalyScore": 96.35,
-   "trendScore": 87.88,
-   "signalType": "涨停附近"
-  },
-  {
-   "code": "300963",
-   "name": "中洲特材",
-   "changePct": 15.19,
-   "anomalyScore": 96.14,
-   "trendScore": 93.63,
-   "signalType": "涨停附近"
+   "code": "300652",
+   "name": "雷迪克",
+   "changePct": 9.9,
+   "anomalyScore": 96.98,
+   "trendScore": 98.38,
+   "signalType": "强势拉升"
   }
  ],
  "watch": [],
