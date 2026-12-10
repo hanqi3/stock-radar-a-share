@@ -1,88 +1,88 @@
 {
- "date": "2026-12-09",
- "generatedAt": "2026-12-09T18:25:14.920Z",
- "limitUpCount": 59,
- "limitDownCount": 19,
- "advancers": 1024,
- "decliners": 4463,
+ "date": "2026-12-10",
+ "generatedAt": "2026-12-10T05:00:14.645Z",
+ "limitUpCount": 61,
+ "limitDownCount": 7,
+ "advancers": 5114,
+ "decliners": 388,
  "items": [
   {
-   "code": "920023",
-   "name": "*ST田野",
-   "changePct": -15.71,
-   "anomalyScore": 98.1,
-   "trendScore": 1.17,
-   "signalType": "快速回撤"
+   "code": "301661",
+   "name": "C猎奇",
+   "changePct": 17.06,
+   "anomalyScore": 99.18,
+   "trendScore": 0.18,
+   "signalType": "涨停附近"
+  },
+  {
+   "code": "002855",
+   "name": "捷荣技术",
+   "changePct": -7.5,
+   "anomalyScore": 96.96,
+   "trendScore": 86.67,
+   "signalType": "跌停附近"
+  },
+  {
+   "code": "002148",
+   "name": "北纬科技",
+   "changePct": 10.05,
+   "anomalyScore": 96.78,
+   "trendScore": 65.35,
+   "signalType": "涨停"
+  },
+  {
+   "code": "688651",
+   "name": "盛邦安全",
+   "changePct": 19.98,
+   "anomalyScore": 96.69,
+   "trendScore": 91.92,
+   "signalType": "涨停"
   },
   {
    "code": "000521",
    "name": "长虹美菱",
-   "changePct": 10.05,
-   "anomalyScore": 97.75,
+   "changePct": -5.69,
+   "anomalyScore": 96.64,
    "trendScore": 96.47,
+   "signalType": "快速回撤"
+  },
+  {
+   "code": "001255",
+   "name": "博菲电气",
+   "changePct": -10,
+   "anomalyScore": 96.54,
+   "trendScore": 98.13,
+   "signalType": "跌停"
+  },
+  {
+   "code": "603038",
+   "name": "华立股份",
+   "changePct": -7.49,
+   "anomalyScore": 96.43,
+   "trendScore": 93.36,
+   "signalType": "跌停附近"
+  },
+  {
+   "code": "688203",
+   "name": "海正生材",
+   "changePct": 20.02,
+   "anomalyScore": 96.43,
+   "trendScore": 94.65,
    "signalType": "涨停"
-  },
-  {
-   "code": "301252",
-   "name": "同星科技",
-   "changePct": 20,
-   "anomalyScore": 97.63,
-   "trendScore": 98.42,
-   "signalType": "涨停"
-  },
-  {
-   "code": "300386",
-   "name": "飞天诚信",
-   "changePct": 19.97,
-   "anomalyScore": 97.48,
-   "trendScore": 97.92,
-   "signalType": "涨停"
-  },
-  {
-   "code": "603051",
-   "name": "鹿山新材",
-   "changePct": 8.5,
-   "anomalyScore": 97.46,
-   "trendScore": 96.27,
-   "signalType": "涨停附近"
-  },
-  {
-   "code": "300695",
-   "name": "兆丰股份",
-   "changePct": 13.94,
-   "anomalyScore": 97.35,
-   "trendScore": 97.58,
-   "signalType": "涨停附近"
-  },
-  {
-   "code": "002268",
-   "name": "电科网安",
-   "changePct": 10.02,
-   "anomalyScore": 97.03,
-   "trendScore": 99.27,
-   "signalType": "涨停"
-  },
-  {
-   "code": "300652",
-   "name": "雷迪克",
-   "changePct": 9.9,
-   "anomalyScore": 96.98,
-   "trendScore": 98.38,
-   "signalType": "强势拉升"
   }
  ],
  "watch": [],
  "previous": {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "codes": [
-   "301661",
-   "002855",
-   "603038",
+   "920023",
+   "000521",
+   "301252",
+   "300386",
+   "603051",
+   "300695",
    "002268",
-   "603080",
-   "301062",
-   "300749",
-   "300963"
+   "300652"
   ]
  }
 }

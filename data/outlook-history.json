@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T23:43:07.552Z",
+ "generatedAt": "2026-12-10T05:00:16.257Z",
  "source": "上证指数(000001) 日线收盘 via 新浪财经",
  "closes": {
   "2025-04-18": 3276.73,
@@ -1158,15 +1158,15 @@
    "dataDate": "2026-12-04",
    "forDate": "2026-12-07",
    "forDateExact": true,
-   "score": -16,
-   "bias": "震荡偏空",
-   "tone": "down",
+   "score": 34,
+   "bias": "震荡偏多",
+   "tone": "up",
    "availableWeight": 100,
    "drivers": [
     {
      "key": "a50",
-     "z": 0.18,
-     "contribution": 3.6
+     "z": 0.5,
+     "contribution": 10
     },
     {
      "key": "us",
@@ -1180,13 +1180,13 @@
     },
     {
      "key": "dxy",
-     "z": 0.012,
-     "contribution": 0.07
+     "z": -0.112,
+     "contribution": -0.67
     },
     {
      "key": "cnh",
-     "z": -0.02,
-     "contribution": -0.12
+     "z": 0.02,
+     "contribution": 0.12
     },
     {
      "key": "us10y",
@@ -1200,13 +1200,13 @@
     },
     {
      "key": "breadth",
-     "z": -1,
-     "contribution": -14
+     "z": 1,
+     "contribution": 14
     },
     {
      "key": "limits",
-     "z": 0.513,
-     "contribution": 4.1
+     "z": 0.794,
+     "contribution": 6.35
     },
     {
      "key": "flowRatio",
@@ -1215,8 +1215,8 @@
     },
     {
      "key": "median",
-     "z": -0.704,
-     "contribution": -5.63
+     "z": 1,
+     "contribution": 8
     }
    ],
    "recordedAt": "2026-12-04T17:32:35.214Z",
