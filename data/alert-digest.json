@@ -1,74 +1,74 @@
 {
  "date": "2026-12-11",
- "generatedAt": "2026-12-11T07:04:48.643Z",
- "limitUpCount": 67,
+ "generatedAt": "2026-12-11T21:23:17.396Z",
+ "limitUpCount": 66,
  "limitDownCount": 11,
- "advancers": 2865,
- "decliners": 2557,
+ "advancers": 2923,
+ "decliners": 2479,
  "items": [
   {
    "code": "920113",
    "name": "N邦泽",
    "changePct": 35.52,
    "anomalyScore": 99.86,
-   "trendScore": 13.25,
+   "trendScore": 12.39,
+   "signalType": "涨停"
+  },
+  {
+   "code": "300766",
+   "name": "每日互动",
+   "changePct": 20,
+   "anomalyScore": 98.47,
+   "trendScore": 95.67,
+   "signalType": "涨停"
+  },
+  {
+   "code": "301287",
+   "name": "康力源",
+   "changePct": 20,
+   "anomalyScore": 97.94,
+   "trendScore": 96.89,
+   "signalType": "涨停"
+  },
+  {
+   "code": "688798",
+   "name": "艾为电子",
+   "changePct": 20,
+   "anomalyScore": 96.98,
+   "trendScore": 95.57,
+   "signalType": "涨停"
+  },
+  {
+   "code": "603166",
+   "name": "福达股份",
+   "changePct": 9.97,
+   "anomalyScore": 96.59,
+   "trendScore": 93.62,
    "signalType": "涨停"
   },
   {
    "code": "600537",
    "name": "*ST亿晶",
    "changePct": 9.88,
-   "anomalyScore": 97.06,
-   "trendScore": 0.78,
+   "anomalyScore": 96.4,
+   "trendScore": 0.84,
    "signalType": "涨停"
   },
   {
    "code": "688066",
    "name": "*ST航图",
-   "changePct": -15.38,
-   "anomalyScore": 96.27,
-   "trendScore": 0.92,
-   "signalType": "跌停附近"
-  },
-  {
-   "code": "603166",
-   "name": "福达股份",
-   "changePct": 9.97,
-   "anomalyScore": 96.11,
-   "trendScore": 90.36,
-   "signalType": "涨停"
-  },
-  {
-   "code": "301316",
-   "name": "慧博云通",
-   "changePct": -13.44,
-   "anomalyScore": 96.09,
-   "trendScore": 99.75,
+   "changePct": -15.87,
+   "anomalyScore": 96.33,
+   "trendScore": 0.72,
    "signalType": "跌停附近"
   },
   {
    "code": "000521",
    "name": "长虹美菱",
    "changePct": 10.06,
-   "anomalyScore": 95.89,
-   "trendScore": 96.23,
+   "anomalyScore": 96.24,
+   "trendScore": 96.91,
    "signalType": "涨停"
-  },
-  {
-   "code": "002248",
-   "name": "华东数控",
-   "changePct": -8.92,
-   "anomalyScore": 95.72,
-   "trendScore": 90.15,
-   "signalType": "跌停附近"
-  },
-  {
-   "code": "688651",
-   "name": "盛邦安全",
-   "changePct": 6.35,
-   "anomalyScore": 95.66,
-   "trendScore": 98.21,
-   "signalType": "换手放大"
   }
  ],
  "watch": [],
