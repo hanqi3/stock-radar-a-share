@@ -1,88 +1,88 @@
 {
- "date": "2026-12-10",
- "generatedAt": "2026-12-10T20:08:47.459Z",
- "limitUpCount": 66,
- "limitDownCount": 9,
- "advancers": 4670,
- "decliners": 786,
+ "date": "2026-12-11",
+ "generatedAt": "2026-12-11T01:54:04.636Z",
+ "limitUpCount": 27,
+ "limitDownCount": 6,
+ "advancers": 1143,
+ "decliners": 4206,
  "items": [
   {
-   "code": "920670",
-   "name": "数字人",
-   "changePct": 26.33,
-   "anomalyScore": 98.12,
-   "trendScore": 90.37,
-   "signalType": "涨停附近"
+   "code": "920113",
+   "name": "N邦泽",
+   "changePct": 47.29,
+   "anomalyScore": 99.93,
+   "trendScore": 13.24,
+   "signalType": "涨停"
   },
   {
    "code": "688651",
    "name": "盛邦安全",
-   "changePct": 19.98,
-   "anomalyScore": 97.59,
+   "changePct": 8.25,
+   "anomalyScore": 98.4,
    "trendScore": 98.21,
-   "signalType": "涨停"
-  },
-  {
-   "code": "688785",
-   "name": "恒运昌",
-   "changePct": 15.89,
-   "anomalyScore": 97.36,
-   "trendScore": 94.41,
-   "signalType": "涨停附近"
-  },
-  {
-   "code": "688797",
-   "name": "臻宝科技",
-   "changePct": 20,
-   "anomalyScore": 97.22,
-   "trendScore": 84.45,
-   "signalType": "涨停"
-  },
-  {
-   "code": "300991",
-   "name": "创益通",
-   "changePct": 9.41,
-   "anomalyScore": 97.1,
-   "trendScore": 94.02,
    "signalType": "强势拉升"
   },
   {
-   "code": "603360",
-   "name": "百傲化学",
-   "changePct": 10.04,
-   "anomalyScore": 97.01,
+   "code": "600537",
+   "name": "*ST亿晶",
+   "changePct": 9.88,
+   "anomalyScore": 97.56,
+   "trendScore": 0.78,
+   "signalType": "涨停"
+  },
+  {
+   "code": "002685",
+   "name": "华东重机",
+   "changePct": 10.05,
+   "anomalyScore": 97.56,
    "trendScore": 90.92,
    "signalType": "涨停"
   },
   {
-   "code": "301611",
-   "name": "珂玛科技",
-   "changePct": 10.2,
-   "anomalyScore": 97,
-   "trendScore": 91.7,
-   "signalType": "强势拉升"
+   "code": "301311",
+   "name": "昆船智能",
+   "changePct": 14.13,
+   "anomalyScore": 97.02,
+   "trendScore": 96.51,
+   "signalType": "涨停附近"
   },
   {
-   "code": "002248",
-   "name": "华东数控",
-   "changePct": 10.03,
-   "anomalyScore": 96.89,
-   "trendScore": 90.15,
+   "code": "688066",
+   "name": "*ST航图",
+   "changePct": -10.1,
+   "anomalyScore": 96.96,
+   "trendScore": 0.92,
+   "signalType": "快速回撤"
+  },
+  {
+   "code": "002017",
+   "name": "东信和平",
+   "changePct": 10,
+   "anomalyScore": 96.37,
+   "trendScore": 94.89,
    "signalType": "涨停"
+  },
+  {
+   "code": "300741",
+   "name": "华宝股份",
+   "changePct": 6.57,
+   "anomalyScore": 96.35,
+   "trendScore": 97.92,
+   "signalType": "异动关注"
   }
  ],
  "watch": [],
  "previous": {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "codes": [
-   "920023",
-   "000521",
-   "301252",
-   "300386",
-   "603051",
-   "300695",
-   "002268",
-   "300652"
+   "920670",
+   "688651",
+   "688785",
+   "688797",
+   "300991",
+   "603360",
+   "301611",
+   "002248"
   ]
  }
 }
