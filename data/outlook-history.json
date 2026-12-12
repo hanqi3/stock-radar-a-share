@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T21:23:20.413Z",
+ "generatedAt": "2026-12-12T01:51:54.154Z",
  "source": "上证指数(000001) 日线收盘 via 新浪财经",
  "closes": {
   "2025-04-22": 3299.757,
@@ -1180,13 +1180,13 @@
     },
     {
      "key": "dxy",
-     "z": 0.237,
-     "contribution": 1.42
+     "z": 0.225,
+     "contribution": 1.35
     },
     {
      "key": "cnh",
-     "z": -0.06,
-     "contribution": -0.36
+     "z": -0.04,
+     "contribution": -0.24
     },
     {
      "key": "us10y",
