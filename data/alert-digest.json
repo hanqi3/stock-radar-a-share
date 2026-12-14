@@ -1,74 +1,74 @@
 {
  "date": "2026-12-14",
- "generatedAt": "2026-12-14T00:05:39.755Z",
- "limitUpCount": 66,
- "limitDownCount": 11,
- "advancers": 2923,
- "decliners": 2479,
+ "generatedAt": "2026-12-14T04:55:51.386Z",
+ "limitUpCount": 53,
+ "limitDownCount": 15,
+ "advancers": 3452,
+ "decliners": 1903,
  "items": [
   {
    "code": "920113",
-   "name": "N邦泽",
-   "changePct": 35.52,
-   "anomalyScore": 99.86,
-   "trendScore": 12.39,
-   "signalType": "涨停"
-  },
-  {
-   "code": "300766",
-   "name": "每日互动",
-   "changePct": 20,
-   "anomalyScore": 98.47,
-   "trendScore": 95.67,
-   "signalType": "涨停"
+   "name": "邦泽创科",
+   "changePct": -18.58,
+   "anomalyScore": 98.74,
+   "trendScore": 12.37,
+   "signalType": "跌停附近"
   },
   {
    "code": "301287",
    "name": "康力源",
    "changePct": 20,
-   "anomalyScore": 97.94,
+   "anomalyScore": 98.14,
    "trendScore": 96.89,
    "signalType": "涨停"
   },
   {
-   "code": "688798",
-   "name": "艾为电子",
-   "changePct": 20,
-   "anomalyScore": 96.98,
-   "trendScore": 95.57,
-   "signalType": "涨停"
-  },
-  {
-   "code": "603166",
-   "name": "福达股份",
-   "changePct": 9.97,
-   "anomalyScore": 96.59,
-   "trendScore": 93.62,
-   "signalType": "涨停"
+   "code": "300766",
+   "name": "每日互动",
+   "changePct": 8,
+   "anomalyScore": 97.42,
+   "trendScore": 95.67,
+   "signalType": "强势拉升"
   },
   {
    "code": "600537",
    "name": "*ST亿晶",
-   "changePct": 9.88,
-   "anomalyScore": 96.4,
+   "changePct": -10.11,
+   "anomalyScore": 96.51,
    "trendScore": 0.84,
-   "signalType": "涨停"
+   "signalType": "跌停"
   },
   {
-   "code": "688066",
-   "name": "*ST航图",
-   "changePct": -15.87,
-   "anomalyScore": 96.33,
-   "trendScore": 0.72,
+   "code": "603778",
+   "name": "ST国晟",
+   "changePct": -10.08,
+   "anomalyScore": 96.42,
+   "trendScore": 0.68,
+   "signalType": "跌停"
+  },
+  {
+   "code": "300152",
+   "name": "*ST动力",
+   "changePct": -12.12,
+   "anomalyScore": 95.32,
+   "trendScore": 2.91,
    "signalType": "跌停附近"
   },
   {
-   "code": "000521",
-   "name": "长虹美菱",
-   "changePct": 10.06,
-   "anomalyScore": 96.24,
-   "trendScore": 96.91,
-   "signalType": "涨停"
+   "code": "688651",
+   "name": "盛邦安全",
+   "changePct": -11.28,
+   "anomalyScore": 95.31,
+   "trendScore": 98.71,
+   "signalType": "快速回撤"
+  },
+  {
+   "code": "002017",
+   "name": "东信和平",
+   "changePct": -5.75,
+   "anomalyScore": 95.3,
+   "trendScore": 97.8,
+   "signalType": "快速回撤"
   }
  ],
  "watch": [],
