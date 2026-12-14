@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T19:31:56.084Z",
+ "generatedAt": "2026-12-14T00:05:41.657Z",
  "source": "上证指数(000001) 日线收盘 via 新浪财经",
  "closes": {
   "2025-04-22": 3299.757,
@@ -1158,7 +1158,7 @@
    "dataDate": "2026-12-04",
    "forDate": "2026-12-07",
    "forDateExact": true,
-   "score": 13,
+   "score": 11,
    "bias": "震荡",
    "tone": "flat",
    "availableWeight": 100,
@@ -1180,13 +1180,13 @@
     },
     {
      "key": "dxy",
-     "z": 0.225,
-     "contribution": 1.35
+     "z": 0,
+     "contribution": 0
     },
     {
      "key": "cnh",
-     "z": -0.04,
-     "contribution": -0.24
+     "z": -0.02,
+     "contribution": -0.12
     },
     {
      "key": "us10y",

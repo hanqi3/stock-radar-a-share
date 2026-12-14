@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T19:24:15.235Z",
+  "generatedAt": "2026-12-13T23:58:18.431Z",
   "source": "sina",
   "sourceLabel": "Sina Finance market centre node tree",
   "sourceUrl": "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodes",
@@ -3438,7 +3438,7 @@
     {
       "id": "sw_jzzs",
       "name": "建筑装饰",
-      "count": 156,
+      "count": 155,
       "members": [
         "000010",
         "000032",
@@ -3473,7 +3473,6 @@
         "002628",
         "002663",
         "002713",
-        "002717",
         "002743",
         "002761",
         "002775",
@@ -63348,12 +63347,6 @@
       "concepts": [
         "gn_hjgn"
       ]
-    },
-    "002717": {
-      "industries": [
-        "sw_jzzs"
-      ],
-      "concepts": []
     },
     "002718": {
       "industries": [
