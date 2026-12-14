@@ -1,74 +1,74 @@
 {
  "date": "2026-12-14",
- "generatedAt": "2026-12-14T04:55:51.386Z",
- "limitUpCount": 53,
- "limitDownCount": 15,
- "advancers": 3452,
- "decliners": 1903,
+ "generatedAt": "2026-12-14T21:33:39.337Z",
+ "limitUpCount": 58,
+ "limitDownCount": 20,
+ "advancers": 3743,
+ "decliners": 1672,
  "items": [
-  {
-   "code": "920113",
-   "name": "邦泽创科",
-   "changePct": -18.58,
-   "anomalyScore": 98.74,
-   "trendScore": 12.37,
-   "signalType": "跌停附近"
-  },
   {
    "code": "301287",
    "name": "康力源",
    "changePct": 20,
-   "anomalyScore": 98.14,
-   "trendScore": 96.89,
+   "anomalyScore": 99.12,
+   "trendScore": 99.29,
    "signalType": "涨停"
   },
   {
-   "code": "300766",
-   "name": "每日互动",
-   "changePct": 8,
-   "anomalyScore": 97.42,
-   "trendScore": 95.67,
-   "signalType": "强势拉升"
+   "code": "920113",
+   "name": "邦泽创科",
+   "changePct": -21.71,
+   "anomalyScore": 98.77,
+   "trendScore": 0.81,
+   "signalType": "跌停附近"
   },
   {
-   "code": "600537",
-   "name": "*ST亿晶",
-   "changePct": -10.11,
-   "anomalyScore": 96.51,
-   "trendScore": 0.84,
-   "signalType": "跌停"
+   "code": "000721",
+   "name": "西安饮食",
+   "changePct": 9.96,
+   "anomalyScore": 97.8,
+   "trendScore": 98.51,
+   "signalType": "涨停"
+  },
+  {
+   "code": "301120",
+   "name": "新特电气",
+   "changePct": 19.98,
+   "anomalyScore": 97.57,
+   "trendScore": 92.12,
+   "signalType": "涨停"
+  },
+  {
+   "code": "300258",
+   "name": "精锻科技",
+   "changePct": 20,
+   "anomalyScore": 97.39,
+   "trendScore": 91.2,
+   "signalType": "涨停"
+  },
+  {
+   "code": "920222",
+   "name": "益坤电气",
+   "changePct": 17.78,
+   "anomalyScore": 96.98,
+   "trendScore": 83.1,
+   "signalType": "强势拉升"
   },
   {
    "code": "603778",
    "name": "ST国晟",
    "changePct": -10.08,
-   "anomalyScore": 96.42,
-   "trendScore": 0.68,
+   "anomalyScore": 96.7,
+   "trendScore": 0.56,
    "signalType": "跌停"
   },
   {
    "code": "300152",
    "name": "*ST动力",
    "changePct": -12.12,
-   "anomalyScore": 95.32,
-   "trendScore": 2.91,
+   "anomalyScore": 96.52,
+   "trendScore": 1.78,
    "signalType": "跌停附近"
-  },
-  {
-   "code": "688651",
-   "name": "盛邦安全",
-   "changePct": -11.28,
-   "anomalyScore": 95.31,
-   "trendScore": 98.71,
-   "signalType": "快速回撤"
-  },
-  {
-   "code": "002017",
-   "name": "东信和平",
-   "changePct": -5.75,
-   "anomalyScore": 95.3,
-   "trendScore": 97.8,
-   "signalType": "快速回撤"
   }
  ],
  "watch": [],
