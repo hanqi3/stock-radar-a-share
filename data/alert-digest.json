@@ -1,88 +1,88 @@
 {
- "date": "2026-12-14",
- "generatedAt": "2026-12-14T21:33:39.337Z",
- "limitUpCount": 58,
- "limitDownCount": 20,
- "advancers": 3743,
- "decliners": 1672,
+ "date": "2026-12-15",
+ "generatedAt": "2026-12-15T05:34:19.063Z",
+ "limitUpCount": 41,
+ "limitDownCount": 40,
+ "advancers": 1938,
+ "decliners": 3481,
  "items": [
   {
-   "code": "301287",
-   "name": "康力源",
-   "changePct": 20,
-   "anomalyScore": 99.12,
-   "trendScore": 99.29,
-   "signalType": "涨停"
-  },
-  {
-   "code": "920113",
-   "name": "邦泽创科",
-   "changePct": -21.71,
-   "anomalyScore": 98.77,
-   "trendScore": 0.81,
-   "signalType": "跌停附近"
-  },
-  {
-   "code": "000721",
-   "name": "西安饮食",
-   "changePct": 9.96,
-   "anomalyScore": 97.8,
-   "trendScore": 98.51,
-   "signalType": "涨停"
-  },
-  {
-   "code": "301120",
-   "name": "新特电气",
-   "changePct": 19.98,
-   "anomalyScore": 97.57,
-   "trendScore": 92.12,
+   "code": "603370",
+   "name": "华新精科",
+   "changePct": 10.02,
+   "anomalyScore": 97.81,
+   "trendScore": 98.54,
    "signalType": "涨停"
   },
   {
    "code": "300258",
    "name": "精锻科技",
-   "changePct": 20,
-   "anomalyScore": 97.39,
+   "changePct": 13.33,
+   "anomalyScore": 97.24,
    "trendScore": 91.2,
-   "signalType": "涨停"
+   "signalType": "涨停附近"
   },
   {
-   "code": "920222",
-   "name": "益坤电气",
-   "changePct": 17.78,
-   "anomalyScore": 96.98,
-   "trendScore": 83.1,
+   "code": "300766",
+   "name": "每日互动",
+   "changePct": -9.68,
+   "anomalyScore": 96.75,
+   "trendScore": 97.38,
+   "signalType": "快速回撤"
+  },
+  {
+   "code": "301287",
+   "name": "康力源",
+   "changePct": -5.74,
+   "anomalyScore": 96.38,
+   "trendScore": 99.29,
+   "signalType": "换手放大"
+  },
+  {
+   "code": "002467",
+   "name": "二六三",
+   "changePct": 6.39,
+   "anomalyScore": 95.7,
+   "trendScore": 94.96,
+   "signalType": "涨停附近"
+  },
+  {
+   "code": "603667",
+   "name": "五洲新春",
+   "changePct": 4.23,
+   "anomalyScore": 95.6,
+   "trendScore": 97.66,
    "signalType": "强势拉升"
   },
   {
-   "code": "603778",
-   "name": "ST国晟",
-   "changePct": -10.08,
-   "anomalyScore": 96.7,
-   "trendScore": 0.56,
-   "signalType": "跌停"
+   "code": "688066",
+   "name": "*ST航图",
+   "changePct": -16.67,
+   "anomalyScore": 95.53,
+   "trendScore": 0.64,
+   "signalType": "跌停附近"
   },
   {
-   "code": "300152",
-   "name": "*ST动力",
-   "changePct": -12.12,
-   "anomalyScore": 96.52,
-   "trendScore": 1.78,
-   "signalType": "跌停附近"
+   "code": "600797",
+   "name": "浙大网新",
+   "changePct": 3.24,
+   "anomalyScore": 95.35,
+   "trendScore": 96.95,
+   "signalType": "换手放大"
   }
  ],
  "watch": [],
  "previous": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "codes": [
-   "920113",
-   "300766",
    "301287",
-   "688798",
-   "603166",
-   "600537",
-   "688066",
-   "000521"
+   "920113",
+   "000721",
+   "301120",
+   "300258",
+   "920222",
+   "603778",
+   "300152"
   ]
  }
 }
