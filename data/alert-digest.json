@@ -1,74 +1,74 @@
 {
  "date": "2026-12-15",
- "generatedAt": "2026-12-15T05:34:19.063Z",
- "limitUpCount": 41,
- "limitDownCount": 40,
- "advancers": 1938,
- "decliners": 3481,
+ "generatedAt": "2026-12-15T11:15:39.811Z",
+ "limitUpCount": 46,
+ "limitDownCount": 47,
+ "advancers": 2146,
+ "decliners": 3260,
  "items": [
+  {
+   "code": "300258",
+   "name": "精锻科技",
+   "changePct": 12.65,
+   "anomalyScore": 98.17,
+   "trendScore": 97,
+   "signalType": "涨停附近"
+  },
   {
    "code": "603370",
    "name": "华新精科",
    "changePct": 10.02,
-   "anomalyScore": 97.81,
-   "trendScore": 98.54,
+   "anomalyScore": 98.11,
+   "trendScore": 99.39,
    "signalType": "涨停"
   },
   {
-   "code": "300258",
-   "name": "精锻科技",
-   "changePct": 13.33,
-   "anomalyScore": 97.24,
-   "trendScore": 91.2,
-   "signalType": "涨停附近"
+   "code": "301502",
+   "name": "华阳智能",
+   "changePct": 20.01,
+   "anomalyScore": 97.67,
+   "trendScore": 96.5,
+   "signalType": "涨停"
   },
   {
-   "code": "300766",
-   "name": "每日互动",
-   "changePct": -9.68,
-   "anomalyScore": 96.75,
-   "trendScore": 97.38,
+   "code": "300278",
+   "name": "华昌达",
+   "changePct": 20.06,
+   "anomalyScore": 97.56,
+   "trendScore": 88.83,
+   "signalType": "涨停"
+  },
+  {
+   "code": "300152",
+   "name": "*ST动力",
+   "changePct": -10.35,
+   "anomalyScore": 96.71,
+   "trendScore": 1.48,
    "signalType": "快速回撤"
   },
   {
-   "code": "301287",
-   "name": "康力源",
-   "changePct": -5.74,
-   "anomalyScore": 96.38,
-   "trendScore": 99.29,
-   "signalType": "换手放大"
-  },
-  {
-   "code": "002467",
-   "name": "二六三",
-   "changePct": 6.39,
-   "anomalyScore": 95.7,
-   "trendScore": 94.96,
-   "signalType": "涨停附近"
-  },
-  {
-   "code": "603667",
-   "name": "五洲新春",
-   "changePct": 4.23,
-   "anomalyScore": 95.6,
-   "trendScore": 97.66,
-   "signalType": "强势拉升"
+   "code": "001212",
+   "name": "中旗新材",
+   "changePct": 10,
+   "anomalyScore": 96.37,
+   "trendScore": 87.54,
+   "signalType": "涨停"
   },
   {
    "code": "688066",
    "name": "*ST航图",
-   "changePct": -16.67,
-   "anomalyScore": 95.53,
+   "changePct": -14.67,
+   "anomalyScore": 96.34,
    "trendScore": 0.64,
    "signalType": "跌停附近"
   },
   {
-   "code": "600797",
-   "name": "浙大网新",
-   "changePct": 3.24,
-   "anomalyScore": 95.35,
-   "trendScore": 96.95,
-   "signalType": "换手放大"
+   "code": "603316",
+   "name": "诚邦股份",
+   "changePct": 10.04,
+   "anomalyScore": 96.07,
+   "trendScore": 88.75,
+   "signalType": "涨停"
   }
  ],
  "watch": [],
