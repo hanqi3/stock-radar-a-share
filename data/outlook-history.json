@@ -1,8 +1,7 @@
 {
- "generatedAt": "2026-12-16T07:01:12.712Z",
+ "generatedAt": "2026-12-16T15:43:12.906Z",
  "source": "上证指数(000001) 日线收盘 via 新浪财经",
  "closes": {
-  "2025-04-24": 3297.288,
   "2025-04-25": 3295.06,
   "2025-04-28": 3288.415,
   "2025-04-29": 3286.655,
@@ -401,7 +400,8 @@
   "2026-12-10": 3652.708,
   "2026-12-11": 3629.098,
   "2026-12-14": 3632.585,
-  "2026-12-15": 3627.564
+  "2026-12-15": 3627.564,
+  "2026-12-16": 3622.139
  },
  "records": [
   {
@@ -1158,35 +1158,35 @@
    "dataDate": "2026-12-04",
    "forDate": "2026-12-07",
    "forDateExact": true,
-   "score": -34,
+   "score": -25,
    "bias": "震荡偏空",
    "tone": "down",
    "availableWeight": 100,
    "drivers": [
     {
      "key": "a50",
-     "z": 0.235,
-     "contribution": 4.7
+     "z": -0.045,
+     "contribution": -0.9
     },
     {
      "key": "us",
-     "z": -0.842,
-     "contribution": -9.26
+     "z": 0.196,
+     "contribution": 2.15
     },
     {
      "key": "sox",
-     "z": -0.173,
-     "contribution": -1.04
+     "z": 1,
+     "contribution": 6
     },
     {
      "key": "dxy",
-     "z": -0.25,
-     "contribution": -1.5
+     "z": -0.712,
+     "contribution": -4.27
     },
     {
      "key": "cnh",
-     "z": -0.22,
-     "contribution": -1.32
+     "z": -0.32,
+     "contribution": -1.92
     },
     {
      "key": "us10y",
@@ -1200,13 +1200,13 @@
     },
     {
      "key": "breadth",
-     "z": -0.884,
-     "contribution": -12.37
+     "z": -0.891,
+     "contribution": -12.47
     },
     {
      "key": "limits",
-     "z": -0.013,
-     "contribution": -0.1
+     "z": -0.05,
+     "contribution": -0.4
     },
     {
      "key": "flowRatio",
@@ -1215,8 +1215,8 @@
     },
     {
      "key": "median",
-     "z": -0.403,
-     "contribution": -3.22
+     "z": -0.42,
+     "contribution": -3.36
     }
    ],
    "recordedAt": "2026-12-04T17:32:35.214Z",
