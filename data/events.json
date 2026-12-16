@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-16T19:05:17.714Z",
+  "generatedAt": "2026-12-16T22:02:10.946Z",
   "providers": [
     {
       "id": "sina-live",
       "label": "新浪财经7x24",
-      "count": 0
+      "count": 211
     },
     {
       "id": "sina-roll",
       "label": "新浪财经滚动",
-      "count": 50
+      "count": 150
     },
     {
       "id": "em-kuaixun",
@@ -27,9 +27,1271 @@
       "count": 100
     }
   ],
-  "count": 667,
+  "count": 816,
   "note": "Public policy/market news and exchange announcements, classified at read time by lib/events.js.",
   "items": [
+    {
+      "id": "sina-live-5285326",
+      "title": "谷歌在危机工具中新增疫情应急韧性相关功能。",
+      "summary": "谷歌在危机工具中新增疫情应急韧性相关功能。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkektaa0990983.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T05:58:32.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285325",
+      "title": "欧盟领导人任命西班牙的巴勃罗·埃尔南德斯·德科斯为欧洲央行行长，将于2月接替克里斯蒂娜·拉加德。",
+      "summary": "欧盟领导人任命西班牙的巴勃罗·埃尔南德斯·德科斯为欧洲央行行长，将于2月接替克里斯蒂娜·拉加德。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekszw6589947.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T05:53:13.000Z",
+      "codes": []
+    },
+    {
+      "id": "em-kuaixun-202612173957273460",
+      "title": "埃尔多安：土方就转让俄制S-400与印尼接触",
+      "summary": "【埃尔多安：土方就转让俄制S-400与印尼接触】土耳其总统埃尔多安16日说，土耳其已就转让俄制S-400防空系统与印度尼西亚方面进行了接触，同时与俄罗斯方面保持磋商，从而为土重新加入美国主导的F-35战斗机项目创造条件。",
+      "url": "https://finance.eastmoney.com/a/202612173957273460.html",
+      "source": "东方财富快讯",
+      "publishedAt": "2026-12-17T05:53:02.000Z",
+      "codes": []
+    },
+    {
+      "id": "em-kuaixun-202612173957273274",
+      "title": "古巴副外长：目前与美国没有具体对话",
+      "summary": "【古巴副外长：目前与美国没有具体对话】古巴外交部副部长德科西奥在古巴首都哈瓦那接受媒体提问时表示，目前古巴与美国没有开展具体对话。两国均设有大使馆，存在沟通渠道。他同时强调，古巴绝不会接受任何国家的监护。",
+      "url": "https://finance.eastmoney.com/a/202612173957273274.html",
+      "source": "东方财富快讯·期货商品",
+      "publishedAt": "2026-12-17T05:50:26.000Z",
+      "codes": []
+    },
+    {
+      "id": "em-kuaixun-202612173957273993",
+      "title": "新西兰第三季度GDP环比增长0.3%，预估增长0.5%",
+      "summary": "新西兰第三季度GDP环比增长0.3%，预估增长0.5%。",
+      "url": "https://finance.eastmoney.com/a/202612173957273993.html",
+      "source": "东方财富快讯",
+      "publishedAt": "2026-12-17T05:49:52.000Z",
+      "codes": []
+    },
+    {
+      "id": "em-kuaixun-202612163957180964",
+      "title": "东方财富财经早餐 12月17日周四",
+      "summary": "1、上交所：加强IPO、再融资、融资融券等逆周期调节，积极推动中长期资金入市。2、中美是否就关税、稀土等问题的休战延长达成协议？外交部回应。3、芯片测试失败、大客户取消订单？寒武纪紧急回应“小作文”。",
+      "url": "https://finance.eastmoney.com/a/202612163957180964.html",
+      "source": "东方财富快讯·期货商品",
+      "publishedAt": "2026-12-17T05:48:46.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285324",
+      "title": "截至12月15日当周，美国货币市场基金资产减少576.3亿美元。",
+      "summary": "截至12月15日当周，美国货币市场基金资产减少576.3亿美元。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkektaa0985104.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T05:48:37.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285323",
+      "title": "新西兰元在第三季度GDP不及预期后跌幅扩大。",
+      "summary": "新西兰元在第三季度GDP不及预期后跌幅扩大。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekszv1583420.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T05:48:20.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285322",
+      "title": "新西兰第三季度GDP环比增长0.3%；预估0.5%。",
+      "summary": "新西兰第三季度GDP环比增长0.3%；预估0.5%。",
+      "url": "",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T05:45:20.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285321",
+      "title": "以色列国防部长利伯曼与美国国防部长赫格塞思就伊朗威胁及地区稳定问题举行会谈，双方同意近期会面。",
+      "summary": "以色列国防部长利伯曼与美国国防部长赫格塞思就伊朗威胁及地区稳定问题举行会谈，双方同意近期会面。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekszv1575657.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T05:37:30.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285320",
+      "title": "美国情报评估显示，真主党正准备在未来几天内发动大规模行动。",
+      "summary": "美国情报评估显示，真主党正准备在未来几天内发动大规模行动。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkektaa0975060.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T05:34:24.000Z",
+      "codes": []
+    },
+    {
+      "id": "em-kuaixun-202612173957271262",
+      "title": "据悉OpenAI最新一轮融资仍未完成",
+      "summary": "【据悉OpenAI最新一轮融资仍未完成】据报道，投资者和OpenAI前员工透露，OpenAI最新一轮融资仍未完成。OpenAI正寻求以1.25万亿美元的估值融资至多200亿美元。这一估值目标此前曾被下调，此前公司的目标估值至少为1.4万亿美元。一名投资者透露，OpenAI已于11月初完成本轮融资中的110亿美元，但目前仍难以筹集剩余资金，越来越多的投资者开始对公司的高估值持怀疑态度。",
+      "url": "https://finance.eastmoney.com/a/202612173957271262.html",
+      "source": "东方财富快讯",
+      "publishedAt": "2026-12-17T05:20:38.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285319",
+      "title": "美国纽约州总检察长就英伟达及黄仁勋丑闻展开调查。",
+      "summary": "美国纽约州总检察长就英伟达及黄仁勋丑闻展开调查。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1694040.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T05:17:40.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285318",
+      "title": "SpaceX正与博通合作开发自研AI芯片",
+      "summary": "SpaceX正与博通合作开发自研人工智能(AI)芯片，SpaceX计划最早于2028年年中推出这款芯片。SpaceX和博通也可能要到2029年才能完成可交付制造的芯片设计。此前，马斯克称Terafab工厂最终有望造出全球最好的芯片。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1693458.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T05:17:06.000Z",
+      "codes": [
+        "159363",
+        "159558",
+        "158050",
+        "931071"
+      ]
+    },
+    {
+      "id": "sina-live-5285317",
+      "title": "OpenAI最新一轮融资仍未完成。",
+      "summary": "OpenAI最新一轮融资仍未完成。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1692500.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T05:16:08.000Z",
+      "codes": []
+    },
+    {
+      "id": "em-kuaixun-202612173957271167",
+      "title": "富时A50期指连续夜盘收涨0.19% 报12686点",
+      "summary": "富时A50期指连续夜盘收涨0.19%，报12686点。",
+      "url": "https://finance.eastmoney.com/a/202612173957271167.html",
+      "source": "东方财富快讯",
+      "publishedAt": "2026-12-17T05:15:45.000Z",
+      "codes": []
+    },
+    {
+      "id": "em-kuaixun-202612173957269949",
+      "title": "欧乌推进联合研发“弗雷娅”反导系统 谋求防务自主",
+      "summary": "【欧乌推进联合研发“弗雷娅”反导系统 谋求防务自主】乌克兰与欧洲多国组建的所谓“反导联盟”16日在巴黎举行会议，会议聚焦推进该联盟合作的主要项目“弗雷娅”反导系统的研发。乌克兰总统泽连斯基出席会议。",
+      "url": "https://finance.eastmoney.com/a/202612173957269949.html",
+      "source": "东方财富快讯·期货商品",
+      "publishedAt": "2026-12-17T05:11:58.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285316",
+      "title": "SpaceX计划最早于2028年年中生产芯片。",
+      "summary": "SpaceX计划最早于2028年年中生产芯片。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknty6698342.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T05:07:25.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285315",
+      "title": "怡安客户三季度网络保险理赔申请同比增加50%。怡安网络安全业务负责人预计，随着理赔量上升，叠加AI辅助黑客攻击等因素，2",
+      "summary": "怡安客户三季度网络保险理赔申请同比增加50%。怡安网络安全业务负责人预计，随着理赔量上升，叠加AI辅助黑客攻击等因素，2027年保费将上涨。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1685271.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T05:07:09.000Z",
+      "codes": [
+        "159363"
+      ]
+    },
+    {
+      "id": "sina-live-5285314",
+      "title": "特朗普媒体与科技集团与TAE Technologies完成合并。",
+      "summary": "特朗普媒体与科技集团与TAE Technologies完成合并。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknue1086032.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T05:06:02.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285313",
+      "title": "辉瑞股价两日下跌8.9%，创2020年3月以来最大跌幅。",
+      "summary": "辉瑞股价两日下跌8.9%，创2020年3月以来最大跌幅。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknue1083597.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T05:02:15.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285312",
+      "title": "Meta尚未敲定月度token配额。",
+      "summary": "Meta尚未敲定月度token配额。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknue1083526.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T05:02:09.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285311",
+      "title": "费城半导体指数上涨6%，创三周多来最大涨幅。",
+      "summary": "费城半导体指数上涨6%，创三周多来最大涨幅。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1681334.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T05:00:53.000Z",
+      "codes": []
+    },
+    {
+      "id": "em-kuaixun-202612173957268424",
+      "title": "美股三大指数集体收涨 费城半导体指数大涨约6%",
+      "summary": "【美股三大指数集体收涨 费城半导体指数大涨约6%】美股三大指数集体收涨，纳指涨1.48%，标普500指数涨1.16%，道指涨0.42%。费城半导体指数涨5.99%，创逾三周来最大涨幅。芯片股大涨，ARM涨超9%，高通涨超7%，英特尔涨超4%，Meta、英伟达涨超3%。存储股大幅上涨，闪迪、希捷科技、西部数据涨超11%，SK海力士涨超9%，美光科技涨超7%。",
+      "url": "https://finance.eastmoney.com/a/202612173957268424.html",
+      "source": "东方财富快讯",
+      "publishedAt": "2026-12-17T05:00:51.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285310",
+      "title": "美股收盘：三大股指集体收涨",
+      "summary": "道指涨0.42%，标普500指数涨1.16%，纳指涨1.37%。捷普涨20.88%，CoreWeave涨14.29%，Ciena科技涨13.64%，Everpure涨11.96%，闪迪涨11.87%，希捷涨11.14%。“七姐妹”方面：英伟达涨3.41%，Meta Platforms涨3.11%，谷歌涨1.16%，微软跌0.07%，苹果跌0.31%，亚马逊跌0.35%，特斯拉跌0.76%。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknue1082822.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T05:00:48.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285309",
+      "title": "Meta将于1月推出AI token额度预算机制。",
+      "summary": "Meta将于1月推出AI token额度预算机制。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1681275.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T05:00:47.000Z",
+      "codes": [
+        "159363"
+      ]
+    },
+    {
+      "id": "sina-live-5285308",
+      "title": "纳斯达克中国金龙指数收跌0.48%",
+      "summary": "DCX跌26.95%，爱奇艺跌13.44%，文远知行跌9.83%，亿航跌8.10%，名创优品跌7.97%。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1680917.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T05:00:02.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285307",
+      "title": "美国财政部：截至12月15日，美国政府距离41.1万亿美元的借款上限还差4174亿美元。",
+      "summary": "美国财政部：截至12月15日，美国政府距离41.1万亿美元的借款上限还差4174亿美元。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknum7501421.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T05:00:01.000Z",
+      "codes": []
+    },
+    {
+      "id": "em-kuaixun-202612173957268394",
+      "title": "苹果Vision Pro前景堪忧 销售规模和研发投入双双缩减",
+      "summary": "【苹果Vision Pro前景堪忧 销售规模和研发投入双双缩减】知名苹果爆料人马克·古尔曼发文称，苹果正逐步收缩VisionPro头显的销售规模。古尔曼写道，查询苹果官网后发现，在苹果全美269家零售店中，仅有3家仍支持消费者在线订购Vision Pro后到店取货，而且最早也要等到明年2月才能取货。",
+      "url": "https://finance.eastmoney.com/a/202612173957268394.html",
+      "source": "东方财富快讯",
+      "publishedAt": "2026-12-17T04:56:00.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285306",
+      "title": "消息人士透露，SpaceX正与博通合作开发内部人工智能芯片，并计划由台积电负责制造该芯片。",
+      "summary": "消息人士透露，SpaceX正与博通合作开发内部人工智能芯片，并计划由台积电负责制造该芯片。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1678297.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T04:54:06.000Z",
+      "codes": [
+        "159558"
+      ]
+    },
+    {
+      "id": "em-kuaixun-202612173957268270",
+      "title": "据消息人士称：SpaceX正与博通合作开发自主研发的AI芯片",
+      "summary": "据消息人士称，SpaceX正与博通合作开发自主研发的AI芯片。",
+      "url": "https://finance.eastmoney.com/a/202612173957268270.html",
+      "source": "东方财富快讯",
+      "publishedAt": "2026-12-17T04:53:41.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285305",
+      "title": "费城半导体指数日内涨7%",
+      "summary": "费城半导体指数日内涨7.00%，现报9459.40点。英伟达涨3.88%，博通涨4.50%，美光涨8.94%，英特尔涨5.37%，AMD涨10.59%，高通涨8.54%，台积电涨5.68%，阿斯麦涨5.29%。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1678137.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T04:53:37.000Z",
+      "codes": []
+    },
+    {
+      "id": "em-kuaixun-202612173957253510",
+      "title": "产业趋势向好叠加资金助推 机构看好国产自主可控板块",
+      "summary": "【产业趋势向好叠加资金助推 机构看好国产自主可控板块】国产自主可控板块正在成为机构布局的方向之一。从近期资金流向看，大量资金持续流向半导体芯片、半导体设备等方向，机构也在密集调研相关上市公司。在部分基金经理看来，AI产业趋势向好，吸引大量资金涌入，国产算力建设与AI应用规模化落地有望持续，推动自主可控产业链相关公司业绩强劲增长。",
+      "url": "https://finance.eastmoney.com/a/202612173957253510.html",
+      "source": "东方财富快讯",
+      "publishedAt": "2026-12-17T04:48:45.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285304",
+      "title": "优步拟为Uber One会员推出现金返现信用卡，同步金融、第一资本等机构正在角逐优步信用卡合作项目。",
+      "summary": "优步拟为Uber One会员推出现金返现信用卡，同步金融、第一资本等机构正在角逐优步信用卡合作项目。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknty6690715.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T04:48:15.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285303",
+      "title": "优步正与银行洽谈推出联名信用卡。",
+      "summary": "优步正与银行洽谈推出联名信用卡。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1675167.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T04:47:13.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285302",
+      "title": "优步计划推出一款信用卡，面向其忠实会员。",
+      "summary": "优步计划推出一款信用卡，面向其忠实会员。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1675073.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T04:46:57.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285301",
+      "title": "沙特新一轮对也门的袭击已造成20余人死亡，数十人受伤。",
+      "summary": "沙特新一轮对也门的袭击已造成20余人死亡，数十人受伤。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknue1075894.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T04:45:00.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285300",
+      "title": "沃纳：计划开展为期60天的“AI冲刺”，制定监管规则",
+      "summary": "美国参议员马克·沃纳表示，在出任参议院情报委员会负责人后，他计划开展“为期60天的密集听证会、情况通报，并联合专家，制定切实可行的AI监管约束规则”。沃纳在社交媒体平台发文，将这项计划称为“AI冲刺”，并称国会目前推进速度不够快。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknue1074931.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T04:42:44.000Z",
+      "codes": [
+        "159363"
+      ]
+    },
+    {
+      "id": "em-kuaixun-202612173957253775",
+      "title": "上市券商中期分红迎来集中落地期 板块或步入政策底市场底交汇阶段",
+      "summary": "【上市券商中期分红迎来集中落地期 板块或步入政策底市场底交汇阶段】上市券商2026年中期分红稳步推进。Choice数据显示，截至12月16日，已有24家券商完成分红实施，累计派现金额约187亿元。其中，头部券商派现规模领跑，不少中小券商分红比率同样亮眼。随着中期分红集中落地，券商的红利属性成为市场热议话题。部分业内人士表示，头部券商已具备红利股的估值表征，但其股息率维持较好水平更依赖低估值而非稳定分红，红利属性仍偏阶段性，能否延续取决于盈利与分红政策穿越周期的能力。",
+      "url": "https://finance.eastmoney.com/a/202612173957253775.html",
+      "source": "东方财富快讯",
+      "publishedAt": "2026-12-17T04:36:57.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285299",
+      "title": "美国参议员华纳：计划开展为期60天的冲刺，以制定实际的AI护栏。",
+      "summary": "美国参议员华纳：计划开展为期60天的冲刺，以制定实际的AI护栏。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknum7492953.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T04:33:43.000Z",
+      "codes": [
+        "159363"
+      ]
+    },
+    {
+      "id": "sina-live-5285298",
+      "title": "英国设立秘密情报小组，行动代号“乐高乐园”，针对俄罗斯开展行动。",
+      "summary": "英国设立秘密情报小组，行动代号“乐高乐园”，针对俄罗斯开展行动。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknum7492846.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T04:33:24.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285297",
+      "title": "法国最高法院在一份声明中拒绝移交案件。",
+      "summary": "法国最高法院在一份声明中拒绝移交案件。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknty6685836.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T04:32:48.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285296",
+      "title": "法国极右翼总统候选人勒庞推动将腐败案裁决推迟至选举后的请求未获批准。",
+      "summary": "法国极右翼总统候选人勒庞推动将腐败案裁决推迟至选举后的请求未获批准。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknty6685312.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T04:31:15.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285295",
+      "title": "国际油价16日上涨",
+      "summary": "【国际油价16日上涨】截至当天收盘，纽约商品交易所1月交货的轻质原油期货价格上涨2.26美元，收于每桶78.34美元，涨幅为2.97%；2月交货的伦敦布伦特原油期货价格上涨3.01美元，收于每桶86.18美元，涨幅为3.62%。",
+      "url": "https://finance.eastmoney.com/a/202612173957266580.html",
+      "source": "东方财富快讯·期货商品",
+      "publishedAt": "2026-12-17T04:27:51.000Z",
+      "codes": []
+    },
+    {
+      "id": "em-kuaixun-202612173957266676",
+      "title": "美国“哨兵”洲际弹道导弹计划的推出可能会推迟5年",
+      "summary": "美国“哨兵”洲际弹道导弹计划的推出可能会推迟5年。",
+      "url": "https://finance.eastmoney.com/a/202612173957266676.html",
+      "source": "东方财富快讯",
+      "publishedAt": "2026-12-17T04:26:08.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285294",
+      "title": "多国企业携手开发委内瑞拉重油项目",
+      "summary": "雷普索尔、信实工业和印度石油天然气公司与委内瑞拉政府签署协议，共同开发奥里诺科重油带的一个石油项目。委内瑞拉临时总统表示，奥里诺科重油带项目预计需要约70亿美元投资，并补充称该国在实施石油改革后已签署91份油气合同。委内瑞拉国家石油公司（PDVSA）首席执行官埃克托尔·奥布雷贡表示，今年委内瑞拉平均每月出口2200万桶原油。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1665886.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T04:26:04.000Z",
+      "codes": [
+        "159352"
+      ]
+    },
+    {
+      "id": "sina-live-5285293",
+      "title": "诺斯罗普·格鲁曼股价下跌，因洲际弹道导弹部署可能推迟。",
+      "summary": "诺斯罗普·格鲁曼股价下跌，因洲际弹道导弹部署可能推迟。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknum7489363.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T04:23:08.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285292",
+      "title": "马克龙：希望俄乌节日停火转化为持久休战",
+      "summary": "法国总统马克龙16日表示，希望俄罗斯和乌克兰即将实施的节日停火能转化为“持久的休战”。 马克龙当天在巴黎与到访的乌克兰总统泽连斯基出席“反弹道导弹联盟”会议，在会后共同会见记者时作出上述表态。（新华社）",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknue1065844.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T04:22:52.000Z",
+      "codes": [],
+      "alsoIn": [
+        "东方财富快讯"
+      ]
+    },
+    {
+      "id": "sina-live-5285291",
+      "title": "纳斯达克100指数涨幅扩大至2%。",
+      "summary": "纳斯达克100指数涨幅扩大至2%。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknue1065146.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T04:21:27.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285290",
+      "title": "美国空军表示，诺斯罗普·格鲁曼公司的“哨兵”洲际弹道导弹项目成本可能升至1850亿美元。",
+      "summary": "美国空军表示，诺斯罗普·格鲁曼公司的“哨兵”洲际弹道导弹项目成本可能升至1850亿美元。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknue1064990.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T04:21:11.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285289",
+      "title": "美国“哨兵”洲际弹道导弹项目的部署可能推迟五年。",
+      "summary": "美国“哨兵”洲际弹道导弹项目的部署可能推迟五年。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1663424.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T04:21:05.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285288",
+      "title": "阿根廷众议院以139票赞成、113票反对通过米莱的选举改革法案。",
+      "summary": "阿根廷众议院以139票赞成、113票反对通过米莱的选举改革法案。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknty6680865.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T04:19:47.000Z",
+      "codes": [],
+      "alsoIn": [
+        "东方财富快讯"
+      ]
+    },
+    {
+      "id": "sina-live-5285287",
+      "title": "贝森特称将联合万斯、鲁比奥重点布局拉美",
+      "summary": "美国财政部长斯科特·贝森特表示，包括副总统万斯、国务卿鲁比奥以及他本人在内的美方官员，将在拉美投入大量精力。他认为该地区格局正朝着有利于美国的方向重塑。贝森特在迈阿密美洲商业论坛上发言称：“我会花很多时间在当地，助力这些国家走上稳健的财政轨道。最糟糕的情况，就是一个中右翼政府上台之后治理失败。”",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknuk0891517.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T04:19:37.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285286",
+      "title": "贝森特称美联储政策目光滞后，相关预期打压股市",
+      "summary": "美国财政部长斯科特·贝森特表示，美联储在设定利率时没有采用前瞻性思路，市场担心加息幅度过大，是近期股市抛售的诱因之一。贝森特周三在迈阿密的一场活动上称：“我希望美联储不要过度紧缩。我们已经看到汽车、房地产这类对利率敏感的板块，开始显现一些放缓迹象，市场也已经对此做出反应。”他认为股市下挫有两方面原因：一是民主党在中期选举获胜，投资者在预判未来可能出现增税、监管加码、扩容最高法院等不利局面，“市场在用脚投票，反对这类政策”；二是美联储政策层面的担忧。贝森特提出，货币政策决策者应当考量当下经济现状，而不是一直依赖简单粗暴的政策工具。美联储本月早些时候将基准利率上调25个基点，官员们同时预计2027年还会进一步加息。贝森特表示：“美联储现在或许过多盯着后视镜。”他批评美联储在拜登政府时期高通胀阶段失职、辜负美国民众，如今又只顾盯着过往数据，容易再次失误。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1661819.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T04:18:23.000Z",
+      "codes": [
+        "931775",
+        "159352"
+      ]
+    },
+    {
+      "id": "em-kuaixun-202612173957264482",
+      "title": "智驾收费：关键不是“收不收”而是“值不值”",
+      "summary": "【智驾收费：关键不是“收不收”而是“值不值”】智能驾驶该不该收费，已成为当下汽车行业的一个热点话题。一边认为收费源于研发成本压力，一边坚持当前不额外收费。但在“收不收费”这个表象之下，更深层的逻辑是，汽车智能化发展到一定阶段后，一套新的商业模式与体系的构建。这包括智能系统的运行、服务的完善、责任的明晰、权益的界定与监管的跟进等，收费与否或许不是最重要的问题，关键在于这套体系能否完整、透明、可持续地运转。体系立住了，收费水到渠成；体系立不住，免费也换不来信任。也就是说，企业收费要收得清楚明白，消费者花钱要花得物有所值。",
+      "url": "https://finance.eastmoney.com/a/202612173957264482.html",
+      "source": "东方财富快讯·期货商品",
+      "publishedAt": "2026-12-17T04:17:09.000Z",
+      "codes": []
+    },
+    {
+      "id": "em-kuaixun-202612173957255369",
+      "title": "促消费政策向“系统发力”升级 释放内需潜力",
+      "summary": "【促消费政策向“系统发力”升级 释放内需潜力】中央经济工作会议将“培育和激发内需潜力”列为做好明年经济工作要把握的几个重大问题之首，提出“要整体优化扩大内需政策，推动消费扩容提质”。近日，国家发展改革委、财政部等多部门分别召开会议，传达学习贯彻中央经济工作会议精神，部署明年重点工作。优化支持政策，推动消费扩容提质成为多部门发力方向之一。",
+      "url": "https://finance.eastmoney.com/a/202612173957255369.html",
+      "source": "东方财富快讯",
+      "publishedAt": "2026-12-17T04:16:09.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285285",
+      "title": "加拿大不列颠哥伦比亚省预计2026-27财年赤字为140亿加元。",
+      "summary": "加拿大不列颠哥伦比亚省预计2026-27财年赤字为140亿加元。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknue1061752.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T04:15:38.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285284",
+      "title": "吉米·坎摩尔深夜脱口秀节目延长一年。",
+      "summary": "吉米·坎摩尔深夜脱口秀节目延长一年。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknty6677467.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T04:14:14.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285283",
+      "title": "墨西哥总统辛鲍姆回应特朗普针对其芭蕾背景的言论，表示自己同时拥有能源工程博士学位，并有二十年教学经历。",
+      "summary": "墨西哥总统辛鲍姆回应特朗普针对其芭蕾背景的言论，表示自己同时拥有能源工程博士学位，并有二十年教学经历。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknue1060677.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T04:13:56.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285282",
+      "title": "美国财长贝森特发言要点一览",
+      "summary": "1. 预计美国2026年GDP增速3%，增长除AI外整体均衡。 2. 美元未来25年仍将是全球储备货币。 3. 支持向其他国家出售低端AI芯片，让美国企业得以投入下一代芯片研发。 4. 伊朗战事是“为长期收益采取的短期行动”。 5. 呼吁本土回流医药产能。 6. 美股下跌也源于市场对美联储政策的担忧。 7. AI投资放缓或是良性调整，暂无由AI引发的即时金融稳定风险。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknty6674576.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T04:09:34.000Z",
+      "codes": [
+        "159363",
+        "159558",
+        "158050",
+        "159352"
+      ]
+    },
+    {
+      "id": "sina-live-5285281",
+      "title": "谷歌：宣布推出Gemini Live 1和Gemini Live Duplex 1。",
+      "summary": "谷歌：宣布推出Gemini Live 1和Gemini Live Duplex 1。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknue1053799.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T04:03:07.000Z",
+      "codes": [],
+      "alsoIn": [
+        "东方财富快讯"
+      ]
+    },
+    {
+      "id": "sina-live-5285280",
+      "title": "美国财长贝森特：（拉美）最糟糕的情况是中间偏右政府执政失败。",
+      "summary": "美国财长贝森特：（拉美）最糟糕的情况是中间偏右政府执政失败。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknuk0880246.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T04:00:49.000Z",
+      "codes": []
+    },
+    {
+      "id": "em-kuaixun-202612173957259345",
+      "title": "费城半导体指数大涨超6%",
+      "summary": "【费城半导体指数大涨超6%】费城半导体指数大涨超6%。英伟达股价上涨3.25%，博通股价上涨3.65%，台积电股价上涨4.94%，美光科技股价上涨7.96%，超威半导体股价上涨8.91%，英特尔股价上涨4.82%。",
+      "url": "https://finance.eastmoney.com/a/202612173957259345.html",
+      "source": "东方财富快讯",
+      "publishedAt": "2026-12-17T04:00:39.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285279",
+      "title": "美国财长贝森特：旨在帮助拉美国家改善其财政状况轨迹。",
+      "summary": "美国财长贝森特：旨在帮助拉美国家改善其财政状况轨迹。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1650891.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T04:00:16.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285278",
+      "title": "美国财长贝森特：万斯和鲁比奥也将在拉丁美洲停留一段时间。",
+      "summary": "美国财长贝森特：万斯和鲁比奥也将在拉丁美洲停留一段时间。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknty6669048.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:59:24.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285277",
+      "title": "美国财长贝森特：我打算在拉丁美洲待很长时间。",
+      "summary": "美国财长贝森特：我打算在拉丁美洲待很长时间。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1650387.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:58:59.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285276",
+      "title": "康帕斯集团拿下美军八个基地的合同。",
+      "summary": "康帕斯集团拿下美军八个基地的合同。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1649597.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:56:46.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285275",
+      "title": "美国国家运输安全委员会：这架利尔喷气飞机未搭载飞行数据记录器；飞机在佛罗里达坠毁前，下降速度达到每分钟5万英尺。",
+      "summary": "美国国家运输安全委员会：这架利尔喷气飞机未搭载飞行数据记录器；飞机在佛罗里达坠毁前，下降速度达到每分钟5万英尺。",
+      "url": "",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:54:45.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285274",
+      "title": "美国国家运输安全委员会（NTSB）发布佛罗里达州致命喷气机坠毁事故初步报告。",
+      "summary": "美国国家运输安全委员会（NTSB）发布佛罗里达州致命喷气机坠毁事故初步报告。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknue1050236.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:54:05.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285273",
+      "title": "美国财长贝森特：绝对认为美元将在25年内成为世界货币。",
+      "summary": "美国财长贝森特：绝对认为美元将在25年内成为世界货币。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknue1050074.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:53:35.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285270",
+      "title": "美国财长贝森特再次批评人工智能公司公共关系做得不好。",
+      "summary": "美国财长贝森特再次批评人工智能公司公共关系做得不好。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1648027.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:51:58.000Z",
+      "codes": [
+        "931071",
+        "159363"
+      ]
+    },
+    {
+      "id": "sina-live-5285269",
+      "title": "澳大利亚总理阿尔巴尼斯在迈阿密G20峰会期间举行新闻发布会时，一块天花板面板掉落并砸中一名现场观众。",
+      "summary": "澳大利亚总理阿尔巴尼斯在迈阿密G20峰会期间举行新闻发布会时，一块天花板面板掉落并砸中一名现场观众。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1646515.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:47:49.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285268",
+      "title": "美国财长贝森特：我们必须把制药业迁回国内。",
+      "summary": "美国财长贝森特：我们必须把制药业迁回国内。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknty6665429.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:46:09.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285267",
+      "title": "沙特主导的联军称，胡塞武装袭击了吉赞的一座发电厂。",
+      "summary": "沙特主导的联军称，胡塞武装袭击了吉赞的一座发电厂。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknue1046839.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:45:17.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285266",
+      "title": "标普500指数涨幅扩大至1%。",
+      "summary": "标普500指数涨幅扩大至1%。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknue1046429.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:44:18.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285265",
+      "title": "美国财长贝森特：美国实验室正在履行良好的企业公民责任。",
+      "summary": "美国财长贝森特：美国实验室正在履行良好的企业公民责任。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknty6664799.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:44:11.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285264",
+      "title": "美国财长贝森特：如果发生任何情况，美国人工智能企业会向我们通报。",
+      "summary": "美国财长贝森特：如果发生任何情况，美国人工智能企业会向我们通报。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknuk0875520.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:44:04.000Z",
+      "codes": [
+        "931071",
+        "159363"
+      ]
+    },
+    {
+      "id": "sina-live-5285263",
+      "title": "美国财长贝森特就系统中断发表评论称，在修补漏洞过程中可能会出现故障。",
+      "summary": "美国财长贝森特就系统中断发表评论称，在修补漏洞过程中可能会出现故障。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1644681.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:43:39.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285262",
+      "title": "美国财长贝森特：不担心人工智能引发的债务和金融稳定问题。",
+      "summary": "美国财长贝森特：不担心人工智能引发的债务和金融稳定问题。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknuk0875364.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:43:26.000Z",
+      "codes": [
+        "931071",
+        "159363"
+      ]
+    },
+    {
+      "id": "sina-live-5285261",
+      "title": "美国财长贝森特谈人工智能建设放缓：认为这甚至可能是健康的。",
+      "summary": "美国财长贝森特谈人工智能建设放缓：认为这甚至可能是健康的。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknuk0874930.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:42:03.000Z",
+      "codes": [
+        "931071",
+        "159363"
+      ]
+    },
+    {
+      "id": "em-kuaixun-202612173957258886",
+      "title": "美国财长贝森特表示：人工智能基础设施建设可能放缓",
+      "summary": "美国财长贝森特表示，人工智能基础设施建设可能放缓。",
+      "url": "https://finance.eastmoney.com/a/202612173957258886.html",
+      "source": "东方财富快讯",
+      "publishedAt": "2026-12-17T03:41:47.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285260",
+      "title": "美国财长贝森特：上世纪90年代，那是科技行业的投机泡沫。",
+      "summary": "美国财长贝森特：上世纪90年代，那是科技行业的投机泡沫。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1643667.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:41:26.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285259",
+      "title": "美国财长贝森特：同意人工智能发展放缓，认为这甚至可能是件好事。",
+      "summary": "美国财长贝森特：同意人工智能发展放缓，认为这甚至可能是件好事。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknty6663911.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:41:17.000Z",
+      "codes": [
+        "931071",
+        "159363"
+      ]
+    },
+    {
+      "id": "sina-live-5285258",
+      "title": "美国财长贝森特：人工智能建设可能会放缓。",
+      "summary": "美国财长贝森特：人工智能建设可能会放缓。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknue1044950.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:40:55.000Z",
+      "codes": [
+        "931071",
+        "159363"
+      ]
+    },
+    {
+      "id": "sina-live-5285256",
+      "title": "美国财长贝森特：美联储在拜登任期内应对通胀的表现“糟糕透顶”。",
+      "summary": "美国财长贝森特：美联储在拜登任期内应对通胀的表现“糟糕透顶”。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1643109.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:40:12.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285255",
+      "title": "美国财长贝森特：美联储应该思考一下现在是什么在驱动我们的经济。",
+      "summary": "美国财长贝森特：美联储应该思考一下现在是什么在驱动我们的经济。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1642942.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:39:49.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285254",
+      "title": "美国财长贝森特：美联储不应总是采取简单粗暴的手段。",
+      "summary": "美国财长贝森特：美联储不应总是采取简单粗暴的手段。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknty6663345.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:39:32.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285252",
+      "title": "美国财长贝森特：由于美国总统特朗普拥有否决权，不担心民主党近期会加税。",
+      "summary": "美国财长贝森特：由于美国总统特朗普拥有否决权，不担心民主党近期会加税。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknue1043571.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:37:47.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285251",
+      "title": "美国财长贝森特：美联储可能过于关注过去的数据。",
+      "summary": "美国财长贝森特：美联储可能过于关注过去的数据。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknty6662672.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:37:20.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285250",
+      "title": "美国财长贝森特：税法中存在一些不经济的规定，对此可以达成共识。",
+      "summary": "美国财长贝森特：税法中存在一些不经济的规定，对此可以达成共识。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknty6662496.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:36:54.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285249",
+      "title": "美国财长贝森特认为，对美联储的担忧也导致了股市下跌。",
+      "summary": "美国财长贝森特认为，对美联储的担忧也导致了股市下跌。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknuk0873113.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:36:39.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285247",
+      "title": "以军误击联合国哨所致人死伤 以方披露初步调查结果",
+      "summary": "当地时间16日晚，以色列国防军发表声明说，以军总参谋长扎米尔当天主持召开初步调查会，宣布成立一个由准将级高级军官领导的调查委员会，对当天早些时候以军炮弹意外击中联合国部队设施并造成人员伤亡的事件展开深入调查。初步调查结果显示，隶属于以军第810旅的一支预备役炮兵连发射的一枚炮弹偏离目标，击中了该联合国部队设施。（央视新闻）",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1641343.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:36:25.000Z",
+      "codes": []
+    },
+    {
+      "id": "em-kuaixun-202612173957258747",
+      "title": "美国财长贝森特表示：美国股市大跌是两个因素共同作用的结果 希望美联储不要过度收紧政策",
+      "summary": "美国财长贝森特表示，美国股市大跌是两个因素共同作用的结果，希望美联储不要过度收紧政策。",
+      "url": "https://forex.eastmoney.com/a/202612173957258747.html",
+      "source": "东方财富快讯",
+      "publishedAt": "2026-12-17T03:35:45.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285245",
+      "title": "美国财长贝森特：股市下跌是两方面因素共同作用的结果。",
+      "summary": "美国财长贝森特：股市下跌是两方面因素共同作用的结果。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknue1042361.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:35:20.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285244",
+      "title": "美国财长贝森特：市场正在投票反对民主党议程。",
+      "summary": "美国财长贝森特：市场正在投票反对民主党议程。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1640711.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:35:11.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285243",
+      "title": "美国财长贝森特：希望美联储不要过度紧缩。",
+      "summary": "美国财长贝森特：希望美联储不要过度紧缩。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1640578.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:34:57.000Z",
+      "codes": []
+    },
+    {
+      "id": "em-kuaixun-202612173957258453",
+      "title": "美国中期选举余波未平 石油行业高管担忧能源政策转向",
+      "summary": "【美国中期选举余波未平 石油行业高管担忧能源政策转向】周三（12月16日），达拉斯联储公布的第四季度能源调查显示，随着民主党在中期选举中大获全胜，部分美国页岩油气企业高管担忧能源政策生变，明年的经营计划也因此面临更多不确定性。",
+      "url": "https://futures.eastmoney.com/a/202612173957258453.html",
+      "source": "东方财富快讯·期货商品",
+      "publishedAt": "2026-12-17T03:33:26.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285241",
+      "title": "美国财长贝森特：今年美国经济增长并非仅靠人工智能，而是呈现均衡态势。",
+      "summary": "美国财长贝森特：今年美国经济增长并非仅靠人工智能，而是呈现均衡态势。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknue1040908.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:32:18.000Z",
+      "codes": [
+        "931071",
+        "159363"
+      ]
+    },
+    {
+      "id": "sina-live-5285238",
+      "title": "摩托罗拉旗下D-Fend获得美国国防部为期三年、金额最高达2亿美元的合同。",
+      "summary": "摩托罗拉旗下D-Fend获得美国国防部为期三年、金额最高达2亿美元的合同。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1639168.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:31:53.000Z",
+      "codes": []
+    },
+    {
+      "id": "em-kuaixun-202612173957258375",
+      "title": "美国财长贝森特表示：美国2026年经济增长率将达到3%",
+      "summary": "美国财长贝森特表示，美国2026年经济增长率将达到3%。",
+      "url": "https://finance.eastmoney.com/a/202612173957258375.html",
+      "source": "东方财富快讯",
+      "publishedAt": "2026-12-17T03:31:48.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285237",
+      "title": "美国财长贝森特：同意沃伦参议员关于降低物价的观点。",
+      "summary": "美国财长贝森特：同意沃伦参议员关于降低物价的观点。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1639075.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:31:41.000Z",
+      "codes": []
+    },
+    {
+      "id": "em-kuaixun-202612173957258231",
+      "title": "国际原油期货结算价收涨约3%",
+      "summary": "国际原油期货结算价收涨约3%。WTI原油期货1月合约结算价报78.34美元/桶，涨幅2.97%。",
+      "url": "https://finance.eastmoney.com/a/202612173957258231.html",
+      "source": "东方财富快讯",
+      "publishedAt": "2026-12-17T03:31:19.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285236",
+      "title": "WTI原油期货结算价为每桶78.34美元，上涨2.26美元，涨幅2.97%。",
+      "summary": "WTI原油期货结算价为每桶78.34美元，上涨2.26美元，涨幅2.97%。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1638719.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:31:04.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285235",
+      "title": "美国财长贝森特：与沃伦参议员在财政部共进早餐。",
+      "summary": "美国财长贝森特：与沃伦参议员在财政部共进早餐。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknty6660337.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:30:49.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285234",
+      "title": "美国财长贝森特：伊朗战争是“为长期利益而采取的短期行动”。",
+      "summary": "美国财长贝森特：伊朗战争是“为长期利益而采取的短期行动”。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1637769.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:28:53.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285233",
+      "title": "美国财长贝森特：美国2026年经济增长率将达到3%。",
+      "summary": "美国财长贝森特：美国2026年经济增长率将达到3%。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknue1039187.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:28:36.000Z",
+      "codes": []
+    },
+    {
+      "id": "em-kuaixun-202612173957258145",
+      "title": "美国财长贝森特表示：G20峰会明年将在爱丁堡举行",
+      "summary": "美国财长贝森特表示，G20峰会明年将在爱丁堡举行。",
+      "url": "https://finance.eastmoney.com/a/202612173957258145.html",
+      "source": "东方财富快讯",
+      "publishedAt": "2026-12-17T03:28:20.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285232",
+      "title": "意大利禁止15岁以下未成年人独立开设社媒账号",
+      "summary": "意大利议会参议院当地时间12月16日以106票赞成、62票反对、1票弃权的表决结果，最终通过公共安全法案，对未成年人使用社交媒体作出限制。根据新规，未成年人须年满15岁方可独立注册社交媒体及视频分享平台的个人账号。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknue1038900.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:27:55.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285231",
+      "title": "美国财长贝森特：G20峰会将于明年在爱丁堡举行。",
+      "summary": "美国财长贝森特：G20峰会将于明年在爱丁堡举行。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknty6659130.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:26:51.000Z",
+      "codes": []
+    },
+    {
+      "id": "em-kuaixun-202612173957258077",
+      "title": "意大利通过新规 禁止15岁以下未成年人独立开设社媒账号",
+      "summary": "【意大利通过新规 禁止15岁以下未成年人独立开设社媒账号】意大利议会参议院当地时间12月16日以106票赞成、62票反对、1票弃权的表决结果，最终通过公共安全法案，对未成年人使用社交媒体作出限制。根据新规，未成年人须年满15岁方可独立注册社交媒体及视频分享平台的个人账号。年满13岁但未满15岁的未成年人，仅可通过与父母一方账号关联的账号使用上述平台。而未满13岁的未成年人则不得开设个人账号或使用与父母账号关联的账号。新规要求相关平台核验用户年龄，通信监管部门须在法律生效后9个月内制定具体实施办法。违规平台如未在收到整改通知后20天内完成整改，将面临被封禁的处罚。",
+      "url": "https://finance.eastmoney.com/a/202612173957258077.html",
+      "source": "东方财富快讯",
+      "publishedAt": "2026-12-17T03:26:43.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285227",
+      "title": "美国财长贝森特：美国担任七国集团轮值主席国期间将继续聚焦通过增长化解债务问题。",
+      "summary": "美国财长贝森特：美国担任七国集团轮值主席国期间将继续聚焦通过增长化解债务问题。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknty6658835.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:26:01.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285226",
+      "title": "加拿大总理卡尼与Anthropic首席执行官阿莫代伊、OpenAI首席执行官奥特曼就人工智能发展速度进行了交谈。",
+      "summary": "加拿大总理卡尼与Anthropic首席执行官阿莫代伊、OpenAI首席执行官奥特曼就人工智能发展速度进行了交谈。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1636332.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:25:34.000Z",
+      "codes": [
+        "931071",
+        "159363"
+      ]
+    },
+    {
+      "id": "sina-live-5285225",
+      "title": "美国财长贝森特在迈阿密出席活动并发表讲话。",
+      "summary": "美国财长贝森特在迈阿密出席活动并发表讲话。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknty6658405.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:24:54.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285224",
+      "title": "乌克兰总统泽连斯基：我们向往欧洲、法国、意大利和英国，那里的人们可以按自己想要的方式生活。我们不愿投向俄罗斯，这是我们的",
+      "summary": "乌克兰总统泽连斯基：我们向往欧洲、法国、意大利和英国，那里的人们可以按自己想要的方式生活。我们不愿投向俄罗斯，这是我们的选择。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknty6658365.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:24:45.000Z",
+      "codes": []
+    },
+    {
+      "id": "em-kuaixun-202612173957258642",
+      "title": "Anthropic再谋170亿美元融资 拟用于采购英伟达芯片",
+      "summary": "【Anthropic再谋170亿美元融资 拟用于采购英伟达芯片】最新消息显示，Anthropic正与多家贷款机构展开谈判，计划通过债务融资筹集约170亿美元，用于采购英伟达的芯片。",
+      "url": "https://finance.eastmoney.com/a/202612173957258642.html",
+      "source": "东方财富快讯",
+      "publishedAt": "2026-12-17T03:23:08.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285223",
+      "title": "荷兰首相耶滕：俄罗斯正在输掉这场冲突，与此同时每天都有大量无辜民众伤亡。",
+      "summary": "荷兰首相耶滕：俄罗斯正在输掉这场冲突，与此同时每天都有大量无辜民众伤亡。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1635107.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:23:00.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285222",
+      "title": "乌克兰总统泽连斯基：乌克兰将坚守前线，这一点毋庸置疑。最重要的是我们的人民能够坚持住，我们的孩子能够生存下来，这才是关键",
+      "summary": "乌克兰总统泽连斯基：乌克兰将坚守前线，这一点毋庸置疑。最重要的是我们的人民能够坚持住，我们的孩子能够生存下来，这才是关键所在。无论面临多大困难，我们的士兵都将坚守阵地。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknuk0868096.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:21:51.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285221",
+      "title": "荷兰首相耶滕：我们将与乌克兰站在一起，直到这场冲突的最后时刻，我们需要为其提供资金，以便他们能够继续保护本国公民。",
+      "summary": "荷兰首相耶滕：我们将与乌克兰站在一起，直到这场冲突的最后时刻，我们需要为其提供资金，以便他们能够继续保护本国公民。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1634550.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:21:29.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285218",
+      "title": "乌克兰总统泽连斯基：未来，作为欧盟一部分的乌克兰军队将拥有100或150架法国“阵风”战机。我认为每一位法国政客都应去该",
+      "summary": "乌克兰总统泽连斯基：未来，作为欧盟一部分的乌克兰军队将拥有100或150架法国“阵风”战机。我认为每一位法国政客都应去该公司询问，这对法国经济意味着多少数十亿欧元的收益，以及创造了多少个就业岗位。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknue1034991.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:18:58.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285216",
+      "title": "英国海事贸易行动办公室（UKMTO）证实，一艘油轮在亚丁湾、吉布提海岸附近的曼德海峡附近遭不明弹体击中后沉没，造成多名船",
+      "summary": "英国海事贸易行动办公室（UKMTO）证实，一艘油轮在亚丁湾、吉布提海岸附近的曼德海峡附近遭不明弹体击中后沉没，造成多名船员死亡。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknty6654355.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:13:49.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285215",
+      "title": "乌克兰总统泽连斯基：我们正与法国总统马克龙讨论反弹道导弹系统。我们将拥有一套比美国“爱国者”更便宜且为欧洲制造的系统。我",
+      "summary": "乌克兰总统泽连斯基：我们正与法国总统马克龙讨论反弹道导弹系统。我们将拥有一套比美国“爱国者”更便宜且为欧洲制造的系统。我们将共同拥有该系统，而非简单出售。最重要的是，我们将保护欧洲。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknty6654241.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:13:36.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285214",
+      "title": "安理会就下任联合国秘书长遴选举行第11轮意向性投票",
+      "summary": "当地时间12月16日下午，安理会就下一任联合国秘书长遴选举行第11轮意向性投票。本轮投票由安理会12月轮值主席国利比里亚主持。本次将再次使用彩色选票，以区分安理会五个常任理事国和十个非常任理事国的选票。（央视新闻）",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknue1031964.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:13:27.000Z",
+      "codes": [],
+      "alsoIn": [
+        "东方财富快讯"
+      ]
+    },
+    {
+      "id": "sina-live-5285213",
+      "title": "大众汽车集团批准在佐治亚州建设价值40亿美元的奥迪工厂。",
+      "summary": "大众汽车集团批准在佐治亚州建设价值40亿美元的奥迪工厂。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknty6653814.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:13:00.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285212",
+      "title": "乌克兰总统泽连斯基：如果加拿大希望成为当今欧洲的一部分，那很好。乌克兰也必须被接纳。",
+      "summary": "乌克兰总统泽连斯基：如果加拿大希望成为当今欧洲的一部分，那很好。乌克兰也必须被接纳。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknuk0863936.d.html",
+      "source": "新浪财经7x24·公司",
+      "publishedAt": "2026-12-17T03:12:06.000Z",
+      "codes": []
+    },
+    {
+      "id": "em-kuaixun-202612173957257771",
+      "title": "德银：2027年美元“出现回调似乎是合理的”",
+      "summary": "【德银：2027年美元“出现回调似乎是合理的”】德意志银行表示，尽管该行维持对2027年美元的总体看涨观点，但预计美元会出现一定程度的回调。外汇宏观策略师Tim Baker在一份报告中指出，美元的表现已显著跑赢美国及全球股市，同时相对于利率利差而言，美元估值也显得偏高。因此，他补充道：“尽管我们预计美元在2027年上半年将保持韧性，但出现一定程度的回调似乎是合理的。”",
+      "url": "https://forex.eastmoney.com/a/202612173957257771.html",
+      "source": "东方财富快讯",
+      "publishedAt": "2026-12-17T03:10:52.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285211",
+      "title": "皮尤研究中心数据显示：截至6月，49%的美国成年人曾使用过AI聊天机器人，高于2024年的33%；搜索仍是最常见的应用场",
+      "summary": "皮尤研究中心数据显示：截至6月，49%的美国成年人曾使用过AI聊天机器人，高于2024年的33%；搜索仍是最常见的应用场景，工作任务紧随其后。",
+      "url": "",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T03:10:50.000Z",
+      "codes": [
+        "159363",
+        "300024",
+        "159530"
+      ]
+    },
+    {
+      "id": "sina-live-5285210",
+      "title": "乌克兰总统泽连斯基：没有任何一个国家能够单独抵御俄罗斯的进攻，欧洲也没有任何一个国家具备这种能力。但是，如果团结起来，就",
+      "summary": "乌克兰总统泽连斯基：没有任何一个国家能够单独抵御俄罗斯的进攻，欧洲也没有任何一个国家具备这种能力。但是，如果团结起来，就没有哪个俄罗斯能够吞下这样一个欧洲。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1628463.d.html",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T03:10:32.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285208",
+      "title": "美国众议院道德委员会认定，众议员亨利·库利亚尔因接受外国实体以向其妻子支付报酬形式提供的60万美元不当礼物，违反了众议院",
+      "summary": "美国众议院道德委员会认定，众议员亨利·库利亚尔因接受外国实体以向其妻子支付报酬形式提供的60万美元不当礼物，违反了众议院规则。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1627499.d.html",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T03:09:10.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285206",
+      "title": "伊朗外交部发言人巴加埃：美国已至少14次承认五个波斯湾国家及约旦参与了对伊朗的侵略行为，这些国家必须承担法律责任并支付赔",
+      "summary": "伊朗外交部发言人巴加埃：美国已至少14次承认五个波斯湾国家及约旦参与了对伊朗的侵略行为，这些国家必须承担法律责任并支付赔偿，伊朗提出的七项条件是恢复地区安全的关键。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknuk0860849.d.html",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T03:07:21.000Z",
+      "codes": []
+    },
+    {
+      "id": "em-kuaixun-202612173957256368",
+      "title": "在岸人民币兑美元较周二夜盘收盘跌110点",
+      "summary": "【在岸人民币兑美元较周二夜盘收盘跌110点】在岸人民币兑美元（CNY）北京时间03:00收报6.7130元，较周二夜盘收盘跌110点。成交量628.82亿美元。",
+      "url": "https://forex.eastmoney.com/a/202612173957256368.html",
+      "source": "东方财富快讯",
+      "publishedAt": "2026-12-17T03:05:21.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285204",
+      "title": "乌克兰总统泽连斯基：我认为曾有人试图暗杀我。我不愿透露细节，因为在一个有士兵牺牲的国家，我不应频繁谈论针对我生命的企图。",
+      "summary": "乌克兰总统泽连斯基：我认为曾有人试图暗杀我。我不愿透露细节，因为在一个有士兵牺牲的国家，我不应频繁谈论针对我生命的企图。我们的相关部门正在处理此事，情报机构深知保留总统职位的重要性，这也关乎国家的韧性。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknue1026630.d.html",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T03:05:14.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285203",
+      "title": "加拿大与美国贸易谈判将在未来几天继续进行。",
+      "summary": "加拿大与美国贸易谈判将在未来几天继续进行。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknue1025612.d.html",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T03:03:34.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285199",
+      "title": "美国司法部称网络安全事件影响了“旧系统”，正在调查该事件，服务未中断。",
+      "summary": "美国司法部称网络安全事件影响了“旧系统”，正在调查该事件，服务未中断。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekhna6775330.d.html",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T02:54:26.000Z",
+      "codes": []
+    },
     {
       "id": "em-kuaixun-202612173957256180",
       "title": "美股走高 标普500指数、纳指涨超1%",
@@ -49,6 +1311,15 @@
       "codes": []
     },
     {
+      "id": "sina-live-5285191",
+      "title": "美国财长贝森特将于当地时间下午2点在迈阿密论坛发表讲话。",
+      "summary": "美国财长贝森特将于当地时间下午2点在迈阿密论坛发表讲话。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekhmz1746492.d.html",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T02:44:29.000Z",
+      "codes": []
+    },
+    {
       "id": "em-kuaixun-202612173957256063",
       "title": "标普将Icahn Enterprises信用评级从B+下调至B-",
       "summary": "标普将Icahn Enterprises信用评级从B+下调至B-。",
@@ -58,12 +1329,30 @@
       "codes": []
     },
     {
+      "id": "sina-live-5285189",
+      "title": "惠誉评级称，2026年11月美国私人信贷违约率降至5.8%，美国11月违约活动放缓，但2027年信用风险上升。",
+      "summary": "惠誉评级称，2026年11月美国私人信贷违约率降至5.8%，美国11月违约活动放缓，但2027年信用风险上升。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekhnh1145128.d.html",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T02:38:11.000Z",
+      "codes": []
+    },
+    {
       "id": "em-kuaixun-202612173957255882",
       "title": "惠誉评级称：2026年11月美国私人信贷违约率降至5.8%",
       "summary": "惠誉评级称，2026年11月美国私人信贷违约率降至5.8%，美国11月违约活动放缓，但2027年信用风险上升。",
       "url": "https://finance.eastmoney.com/a/202612173957255882.html",
       "source": "东方财富快讯",
       "publishedAt": "2026-12-17T02:37:38.000Z",
+      "codes": []
+    },
+    {
+      "id": "em-kuaixun-202612163957187935",
+      "title": "美国四州检察长起诉OpenAI等AI巨头 要求暂停高风险模型开发",
+      "summary": "【美国四州检察长起诉OpenAI等AI巨头 要求暂停高风险模型开发】美国多州政府正试图通过司法途径，加强对前沿AI（人工智能）研发过程的安全监管。当地时间12月16日，据外媒报道，美国四个州的总检察长已对多家主要AI公司提起诉讼，其中包括OpenAI、Anthropic、谷歌、Meta和SpaceX。这起在罗得岛州联邦法院提出的诉讼指出，在上述公司能够证明其模型开发过程符合安全要求之前，他们需要暂停训练和开发新的AI模型，并让独立第三方进入企业内部监督。",
+      "url": "https://finance.eastmoney.com/a/202612163957187935.html",
+      "source": "东方财富快讯",
+      "publishedAt": "2026-12-17T02:33:57.000Z",
       "codes": []
     },
     {
@@ -85,12 +1374,41 @@
       "codes": []
     },
     {
+      "id": "sina-live-5285180",
+      "title": "美国参议院多数党领袖图恩就伊朗战争资金限制问题表示，目前没有可行的推进路径。",
+      "summary": "美国参议院多数党领袖图恩就伊朗战争资金限制问题表示，目前没有可行的推进路径。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekhnh1137704.d.html",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T02:21:53.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285179",
+      "title": "市场消息：美国参议员布朗当选下一任农业委员会主席。",
+      "summary": "市场消息：美国参议员布朗当选下一任农业委员会主席。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekhmz1735295.d.html",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T02:19:40.000Z",
+      "codes": [
+        "012724"
+      ]
+    },
+    {
       "id": "em-kuaixun-202612173957255562",
       "title": "周三（12月16日） 美联储隔夜逆回购协议（RRP）使用规模为98.71亿美元",
       "summary": "周三（12月16日），美联储隔夜逆回购协议（RRP）使用规模为98.71亿美元。",
       "url": "https://forex.eastmoney.com/a/202612173957255562.html",
       "source": "东方财富快讯",
       "publishedAt": "2026-12-17T02:16:43.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285178",
+      "title": "周三（12月16日），美联储隔夜逆回购协议（RRP）使用规模为98.71亿美元（交易对手23家），上个交易日报3.32亿",
+      "summary": "周三（12月16日），美联储隔夜逆回购协议（RRP）使用规模为98.71亿美元（交易对手23家），上个交易日报3.32亿美元。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekhnh1135119.d.html",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T02:16:17.000Z",
       "codes": []
     },
     {
@@ -103,12 +1421,32 @@
       "codes": []
     },
     {
+      "id": "sina-live-5285177",
+      "title": "美国财长贝森特：在G20领导人会议上，我与英国财政大臣希利会面，继续讨论加强我们的经济伙伴关系。我们讨论了英国的长期愿景",
+      "summary": "美国财长贝森特：在G20领导人会议上，我与英国财政大臣希利会面，继续讨论加强我们的经济伙伴关系。我们讨论了英国的长期愿景和财政前景，以及我们的G20和G7主席国如何推动增长、增强市场韧性和金融创新。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekhnh1133654.d.html",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T02:14:11.000Z",
+      "codes": [
+        "159949"
+      ]
+    },
+    {
       "id": "em-kuaixun-202612173957254030",
       "title": "谷歌沉浸式音频概览测试版已上线Gemini Notebook",
       "summary": "谷歌沉浸式音频概览测试版已上线Gemini Notebook。",
       "url": "https://finance.eastmoney.com/a/202612173957254030.html",
       "source": "东方财富快讯",
       "publishedAt": "2026-12-17T02:09:02.000Z",
+      "codes": []
+    },
+    {
+      "id": "em-kuaixun-202612173957254529",
+      "title": "沪深北交易所：加强逆周期调节 积极推动中长期资金入市",
+      "summary": "【沪深北交易所：加强逆周期调节 积极推动中长期资金入市】近日，上交所党委、深交所党委、全国股转公司（北交所）党委分别召开会议，传达学习贯彻中央经济工作会议精神，落实国务院常务会议和全国金融系统工作会议要求，按照中国证监会党委部署，研究贯彻落实举措。",
+      "url": "https://finance.eastmoney.com/a/202612173957254529.html",
+      "source": "东方财富快讯",
+      "publishedAt": "2026-12-17T02:04:12.000Z",
       "codes": []
     },
     {
@@ -139,12 +1477,51 @@
       "codes": []
     },
     {
+      "id": "sina-live-5285171",
+      "title": "头显需求枯竭后，苹果缩减Vision Pro销售规模，员工说“就像一款死掉的产品”",
+      "summary": "苹果公司正在缩减其Vision Pro头显的销售规模，目前消费者已无法通过公司在线商店下单并在美国99%的零售门店提取该设备。苹果已大幅放缓新一代Vision Pro硬件的开发，取消了针对该设备的部分软件项目，并将工程师重新分配至包括智能眼镜和Siri AI助手在内的高优先级产品上。苹果零售店员工表示，库存减少且近期或未来均无补货计划，这表明公司目前打算在耗尽现有库存后便停止销售该头显。一位要求匿名的零售员工呼应了多位同事的说法：“老实说，它感觉就像一款死掉的产品。我几乎听不到任何人谈论它。偶尔会有顾客进来想看看演示。”另一位员工表示：“在过去三个月里，我亲眼看到真正只有一个人要求看演示。”这位要求匿名讨论敏感问题的员工说，原本用于推广 Vision Pro 的展示台已被重新用于展示新款HomeView智能家居中枢。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekhmz1722788.d.html",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T02:00:43.000Z",
+      "codes": [
+        "159363",
+        "399996"
+      ]
+    },
+    {
+      "id": "em-kuaixun-202612163957165964",
+      "title": "天普股份发风险提示称股价严重偏离基本面 此前公司及实控人同遭证监会立案",
+      "summary": "【天普股份发风险提示称股价严重偏离基本面 此前公司及实控人同遭证监会立案】12月16日，天普股份（605255.SH）股价跌停，收盘报48.50元/股。当晚，公司披露股票交易风险提示性公告称，短期公司股价短期波动较大，12月14日跌停、12月15日上涨5.87%、12月16日再度跌停。",
+      "url": "https://finance.eastmoney.com/a/202612163957165964.html",
+      "source": "东方财富快讯",
+      "publishedAt": "2026-12-17T02:00:00.000Z",
+      "codes": []
+    },
+    {
       "id": "em-kuaixun-202612173957252224",
       "title": "头显需求枯竭后 苹果缩减Vision Pro销售规模",
       "summary": "【头显需求枯竭后 苹果缩减Vision Pro销售规模】苹果公司正在缩减其Vision Pro头显的销售规模，目前消费者已无法通过公司在线商店下单并在美国99%的零售门店提取该设备。苹果已大幅放缓新一代Vision Pro硬件的开发，取消了针对该设备的部分软件项目，并将工程师重新分配至包括智能眼镜和Siri AI助手在内的高优先级产品上。",
       "url": "https://finance.eastmoney.com/a/202612173957252224.html",
       "source": "东方财富快讯",
       "publishedAt": "2026-12-17T01:59:41.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285169",
+      "title": "俄罗斯副总理诺瓦克与科威特石油部长讨论能源合作。",
+      "summary": "俄罗斯副总理诺瓦克与科威特石油部长讨论能源合作。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekhnn0961548.d.html",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T01:58:08.000Z",
+      "codes": []
+    },
+    {
+      "id": "em-kuaixun-202612173957251932",
+      "title": "机构研判2027年银行板块投资机遇：盈利增速趋谨慎 红利逻辑有资金和估值支撑",
+      "summary": "【机构研判2027年银行板块投资机遇：盈利增速趋谨慎 红利逻辑有资金和估值支撑】2026年，A股银行板块在震荡市中凸显配置价值，区域城商行与国有大行形成两条上涨主线，工、农、中、建四大行总市值一度突破10万亿元。与此同时，银行经营逻辑也在发生变化——信贷投放“降速提质”，“开门红”从规模冲刺转向资产管理规模（AUM）与客户综合贡献，零售风险出清仍在推进。",
+      "url": "https://finance.eastmoney.com/a/202612173957251932.html",
+      "source": "东方财富快讯",
+      "publishedAt": "2026-12-17T01:58:07.000Z",
       "codes": []
     },
     {
@@ -166,21 +1543,63 @@
       "codes": []
     },
     {
-      "id": "em-kuaixun-202612173957251427",
+      "id": "sina-live-5285165",
       "title": "泽连斯基拒绝前往莫斯科谈判 提出多个替代会晤地点",
-      "summary": "【泽连斯基拒绝前往莫斯科谈判 提出多个替代会晤地点】乌克兰总统泽连斯基当地时间12月16日在接受法国方面采访时，拒绝了俄罗斯总统普京提出的前往莫斯科举行谈判的邀请。泽连斯基表示，俄罗斯、乌克兰和白俄罗斯均不适合作为双方会晤的地点。",
-      "url": "https://finance.eastmoney.com/a/202612173957251427.html",
-      "source": "东方财富快讯",
-      "publishedAt": "2026-12-17T01:57:07.000Z",
+      "summary": "当地时间12月16日，乌克兰总统泽连斯基在接受法国方面采访时，拒绝了俄罗斯总统普京提出的前往莫斯科举行谈判的邀请。泽连斯基表示，俄罗斯、乌克兰和白俄罗斯均不适合作为双方会晤的地点。他认为，邀请普京前往基辅谈判同样不现实，乌方无法保证其安全。泽连斯基表示，双方可以选择瑞士、沙特阿拉伯、阿联酋、卡塔尔、土耳其等国举行会晤，法国和美国也可以作为会晤地点。泽连斯基还呼吁举行三方会晤，并邀请欧洲方面参与，以明确究竟谁愿意结束冲突。（央视新闻）",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekhnn0960989.d.html",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T01:56:16.000Z",
+      "codes": [],
+      "alsoIn": [
+        "东方财富快讯"
+      ]
+    },
+    {
+      "id": "sina-live-5285160",
+      "title": "欧盟领导人陆续抵达布鲁塞尔，参加与到访的印度总理莫迪举行的简短晚间会议及晚宴。",
+      "summary": "欧盟领导人陆续抵达布鲁塞尔，参加与到访的印度总理莫迪举行的简短晚间会议及晚宴。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekhna6749478.d.html",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T01:54:08.000Z",
       "codes": []
     },
     {
-      "id": "em-kuaixun-202612173957250825",
+      "id": "sina-live-5285159",
+      "title": "以色列总理艾森科特首次与法国总统马克龙通话。",
+      "summary": "以色列总理艾森科特首次与法国总统马克龙通话。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekhnn0959038.d.html",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T01:50:45.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285155",
       "title": "伊朗称四艘油轮在霍尔木兹海峡附近海域爆炸起火",
       "summary": "【伊朗称四艘油轮在霍尔木兹海峡附近海域爆炸起火】伊朗伊斯兰革命卫队海军当地时间16日表示，当天下午，四艘油轮在霍尔木兹海峡东西两侧海域发生爆炸并起火。其中两艘油轮在该海峡以东进行原油“船对船”转运作业时遭遇爆炸；另有两艘船只在海峡西侧海域发生剧烈爆炸并引发大火。",
       "url": "https://finance.eastmoney.com/a/202612173957250825.html",
       "source": "东方财富快讯",
       "publishedAt": "2026-12-17T01:47:35.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285154",
+      "title": "市场消息：美国国会议员们发布人工智能（AI）安全立法草案。",
+      "summary": "市场消息：美国国会议员们发布人工智能（AI）安全立法草案。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekhmz1716047.d.html",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T01:45:52.000Z",
+      "codes": [
+        "931071",
+        "159363"
+      ]
+    },
+    {
+      "id": "sina-live-5285152",
+      "title": "市场消息：美国正调查G20峰会后多拉尔附近出现的未经授权无人机。",
+      "summary": "市场消息：美国正调查G20峰会后多拉尔附近出现的未经授权无人机。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekhnh1116564.d.html",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T01:43:30.000Z",
       "codes": []
     },
     {
@@ -211,6 +1630,27 @@
       "codes": []
     },
     {
+      "id": "sina-live-5285145",
+      "title": "这份原则文件要求：美国数据中心开发商须向工人支付现行标准工资，并优先聘用工会劳工。先进人工智能模型在向公众发布前必须通过",
+      "summary": "这份原则文件要求：美国数据中心开发商须向工人支付现行标准工资，并优先聘用工会劳工。先进人工智能模型在向公众发布前必须通过独立安全测试。美国政府应禁止企业使用人工智能驱动的监控定价。对人工智能系统征收代币费用可产生税收收入。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekhna6741936.d.html",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T01:32:51.000Z",
+      "codes": [
+        "931071",
+        "159363"
+      ]
+    },
+    {
+      "id": "em-kuaixun-202612163957108373",
+      "title": "存储涨价周期明年或见顶 摩根大通为何仍看好后市？",
+      "summary": "【存储涨价周期明年或见顶 摩根大通为何仍看好后市？】①摩根大通预计，存储芯片涨价周期将于2027年上半年见顶，NAND率先面临降价压力；②长期供货协议、HBM产能挤占及潜在供应限制，有望支撑存储行业维持较高的跨周期盈利水平；③五大存储厂商未来两年或向股东返还9230亿美元，但盈利持续性仍待验证。",
+      "url": "https://finance.eastmoney.com/a/202612163957108373.html",
+      "source": "东方财富快讯",
+      "publishedAt": "2026-12-17T01:29:54.000Z",
+      "codes": []
+    },
+    {
       "id": "em-kuaixun-202612173957248227",
       "title": "法院文件显示：谷歌将支付10亿美元罚款 并提供人工智能控制功能",
       "summary": "法院文件显示，谷歌将支付10亿美元罚款，并在与美国联邦贸易委员会的和解中向学校和家长提供人工智能控制功能。",
@@ -220,12 +1660,51 @@
       "codes": []
     },
     {
-      "id": "em-kuaixun-202612173957246335",
-      "title": "美国银行散户客户仍然不愿意抄底",
-      "summary": "美国银行散户客户仍然不愿意抄底。",
-      "url": "https://bank.eastmoney.com/a/202612173957246335.html",
-      "source": "东方财富快讯",
-      "publishedAt": "2026-12-17T01:12:17.000Z",
+      "id": "sina-live-5285140",
+      "title": "法院文件显示，谷歌将与美国联邦贸易委员会达成和解，支付10亿美元罚款，并向学校和家长提供人工智能控制权限。",
+      "summary": "法院文件显示，谷歌将与美国联邦贸易委员会达成和解，支付10亿美元罚款，并向学校和家长提供人工智能控制权限。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekhna6739590.d.html",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T01:25:36.000Z",
+      "codes": [
+        "931071",
+        "159363"
+      ]
+    },
+    {
+      "id": "sina-live-5285139",
+      "title": "俄罗斯国防部：莫斯科时间8:00至20:00期间，值班防空部队在别尔哥罗德、布良斯克、库尔斯克和利佩茨克地区上空击落20",
+      "summary": "俄罗斯国防部：莫斯科时间8:00至20:00期间，值班防空部队在别尔哥罗德、布良斯克、库尔斯克和利佩茨克地区上空击落20架乌克兰固定翼无人机。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekhnh1104952.d.html",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T01:16:44.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285138",
+      "title": "乌克兰总统泽连斯基支持在假期后延长停火。",
+      "summary": "乌克兰总统泽连斯基支持在假期后延长停火。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekhmz1703285.d.html",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T01:16:25.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285133",
+      "title": "乌克兰总统泽连斯基表示，可以在乌克兰、俄罗斯和白俄罗斯以外的地方与俄罗斯总统普京会面。",
+      "summary": "乌克兰总统泽连斯基表示，可以在乌克兰、俄罗斯和白俄罗斯以外的地方与俄罗斯总统普京会面。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekhna6734524.d.html",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T01:11:56.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285132",
+      "title": "欧盟理事会发言人表示，乌克兰总统泽连斯基将于周三晚间在布鲁塞尔向欧盟领导人发表讲话。",
+      "summary": "欧盟理事会发言人表示，乌克兰总统泽连斯基将于周三晚间在布鲁塞尔向欧盟领导人发表讲话。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekhmz1700025.d.html",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T01:10:05.000Z",
       "codes": []
     },
     {
@@ -236,6 +1715,27 @@
       "source": "东方财富快讯·期货商品",
       "publishedAt": "2026-12-17T01:08:34.000Z",
       "codes": []
+    },
+    {
+      "id": "sina-live-5285128",
+      "title": "乌克兰总统泽连斯基表示，俄罗斯总统普京提出的在莫斯科举行会谈的建议不可接受。",
+      "summary": "乌克兰总统泽连斯基表示，俄罗斯总统普京提出的在莫斯科举行会谈的建议不可接受。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekhmz1699122.d.html",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T01:07:59.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285127",
+      "title": "美国银行散户客户仍然不愿意抄底。",
+      "summary": "美国银行散户客户仍然不愿意抄底。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekhnh1100517.d.html",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T01:07:47.000Z",
+      "codes": [],
+      "alsoIn": [
+        "东方财富快讯"
+      ]
     },
     {
       "id": "em-kuaixun-202612173957245254",
@@ -256,6 +1756,15 @@
       "codes": []
     },
     {
+      "id": "sina-live-5285119",
+      "title": "伊朗伊斯兰革命卫队称，周三在霍尔木兹海峡有四艘油轮触雷。",
+      "summary": "伊朗伊斯兰革命卫队称，周三在霍尔木兹海峡有四艘油轮触雷。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekhnh1096202.d.html",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T01:00:16.000Z",
+      "codes": []
+    },
+    {
       "id": "em-kuaixun-202612173957244689",
       "title": "国内部分金属期货夜盘收盘 主力合约大面积飘红",
       "summary": "截至01:00，国内部分金属期货夜盘收盘，主力合约大面积飘红。涨幅方面，沪铅涨0.88%，国际铜涨0.59%，沪铜涨0.56%，氧化铝涨0.49%，沪锌涨0.46%，铸造铝涨0.32%，不锈钢涨0.26%，沪锡涨0.04%；跌幅方面，沪镍跌0.59%，沪铝跌0.08%。",
@@ -265,12 +1774,56 @@
       "codes": []
     },
     {
+      "id": "sina-live-5285117",
+      "title": "市场消息：美国司法部遭人工智能驱动的网络攻击浪潮。",
+      "summary": "市场消息：美国司法部遭人工智能驱动的网络攻击浪潮。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekhnh1095457.d.html",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T00:58:02.000Z",
+      "codes": [
+        "931071",
+        "159363",
+        "000977",
+        "600756"
+      ]
+    },
+    {
       "id": "em-kuaixun-202612173957244570",
       "title": "据悉 摩根大通、美国银行将为日本出资的纽约芯片工厂提供合计210亿美元融资",
       "summary": "【据悉 摩根大通、美国银行将为日本出资的纽约芯片工厂提供合计210亿美元融资】据报道，摩根大通、美国银行将为日本出资的纽约芯片工厂提供合计210亿美元融资。日本贸易保险（NEXI）将为摩根大通和美国银行在该融资中的份额提供担保，以最大限度降低损失风险。",
       "url": "https://finance.eastmoney.com/a/202612173957244570.html",
       "source": "东方财富快讯",
       "publishedAt": "2026-12-17T00:58:02.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285116",
+      "title": "日本贸易保险（NEXI）将为摩根大通和美国银行在该融资中的份额提供担保，以最大限度降低损失风险。预计将很快宣布向特殊目的",
+      "summary": "日本贸易保险（NEXI）将为摩根大通和美国银行在该融资中的份额提供担保，以最大限度降低损失风险。预计将很快宣布向特殊目的载体发放首笔贷款。融资预计将由美国贷款方与国有日本国际协力银行平均分担。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekhmz1693218.d.html",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T00:56:05.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285115",
+      "title": "市场消息：摩根大通、美国银行将为日本出资的纽约芯片工厂提供合计 210 亿美元融资。两家公司将参与纽约州两座半导体工厂的",
+      "summary": "市场消息：摩根大通、美国银行将为日本出资的纽约芯片工厂提供合计 210 亿美元融资。两家公司将参与纽约州两座半导体工厂的贷款项目，该项目属于日本在关税协议下承诺的对美5500亿美元投资的一部分。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekhmz1692905.d.html",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T00:54:34.000Z",
+      "codes": [
+        "159558",
+        "159352"
+      ]
+    },
+    {
+      "id": "sina-live-5285113",
+      "title": "英国政府：对一种广泛使用的美国塑料产品进口征收最高 48.16% 的临时反倾销税。",
+      "summary": "英国政府：对一种广泛使用的美国塑料产品进口征收最高 48.16% 的临时反倾销税。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekhnn0936179.d.html",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T00:51:27.000Z",
       "codes": []
     },
     {
@@ -310,12 +1863,68 @@
       "codes": []
     },
     {
+      "id": "em-kuaixun-202612173957241335",
+      "title": "苹果再度加码“本土制造” 这次给了美光一笔85亿美元大单",
+      "summary": "【苹果再度加码“本土制造” 这次给了美光一笔85亿美元大单】周三（12月16日），苹果宣布与美光科技达成一系列战略协议，涉及约85亿美元的采购承诺，双方将合作开发用于苹果自研5G基带芯片的专用内存。",
+      "url": "https://finance.eastmoney.com/a/202612173957241335.html",
+      "source": "东方财富快讯",
+      "publishedAt": "2026-12-17T00:32:25.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285107",
+      "title": "欧洲STOXX 600指数初步收跌0.91%，报628.92点。欧元STOXX 50指数初步收跌1.01%，报5947.",
+      "summary": "欧洲STOXX 600指数初步收跌0.91%，报628.92点。欧元STOXX 50指数初步收跌1.01%，报5947.76点。富时泛欧绩优300指数初步收跌0.9%，报2502.82点。",
+      "url": "",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T00:32:23.000Z",
+      "codes": [
+        "159352"
+      ]
+    },
+    {
+      "id": "sina-live-5285106",
+      "title": "乌克兰方面消息：俄军袭击了赫梅利尼茨基州卡缅涅茨-波多利斯基区的一处能源设施。",
+      "summary": "乌克兰方面消息：俄军袭击了赫梅利尼茨基州卡缅涅茨-波多利斯基区的一处能源设施。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekaek1216251.d.html",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T00:32:10.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285105",
+      "title": "美国财政部拍卖四个月期国债，得标利率4.365%，投标倍数3.14。",
+      "summary": "美国财政部拍卖四个月期国债，得标利率4.365%，投标倍数3.14。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekaek1216154.d.html",
+      "source": "新浪财经7x24·政策",
+      "publishedAt": "2026-12-17T00:31:58.000Z",
+      "codes": []
+    },
+    {
       "id": "em-kuaixun-202612173957240913",
       "title": "欧盟2035年燃油车“禁售令” 迎来重大调整",
       "summary": "【欧盟2035年燃油车“禁售令” 迎来重大调整】据央视财经报道，当地时间12月15日，欧洲议会表决通过一项提案，放宽欧盟对汽车制造商零排放车辆销量占比的要求，为2035年“禁售燃油车”目标松绑。",
       "url": "https://finance.eastmoney.com/a/202612173957240913.html",
       "source": "东方财富快讯",
       "publishedAt": "2026-12-17T00:31:51.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285103",
+      "title": "北约秘书长吕特将于周四在布鲁塞尔会见乌克兰总统泽连斯基。",
+      "summary": "北约秘书长吕特将于周四在布鲁塞尔会见乌克兰总统泽连斯基。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekaeq1059185.d.html",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T00:27:41.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5285099",
+      "title": "联合国秘书长古特雷斯：完成加沙和平计划两个阶段至关重要。",
+      "summary": "联合国秘书长古特雷斯：完成加沙和平计划两个阶段至关重要。",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekaeq1058191.d.html",
+      "source": "新浪财经7x24·国际",
+      "publishedAt": "2026-12-17T00:24:04.000Z",
       "codes": []
     },
     {
@@ -1829,6 +3438,18 @@
       "codes": []
     },
     {
+      "id": "sina-live-5285055",
+      "title": "报道：美国议员剔除AI监管立法草案，建议设立类似FDA的独立机构监管AI行业",
+      "summary": "据媒体报道，美国俄亥俄州民主党众议员格雷格・兰兹曼将提交立法草案，计划设立独立联邦委员会，专门监管通用人工智能（AI）大模型。这项法案名为《联邦AI监管者法案》（FAIR Act，Federal AI Regulator Act）。委员会由总统提名的五名委员组成，有权发放、吊销模型牌照、处以民事罚款，并移送案件启动刑事追责。 该提案出台背景：国会议员与科技高管都呼吁给AI加上更强约束；OpenAI CEO周二正在华盛顿游说，支持新建联邦机构监管这项技术。",
+      "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkekaek1189825.d.html",
+      "source": "新浪财经7x24·政策",
+      "publishedAt": "2026-12-16T23:36:04.000Z",
+      "codes": [
+        "159363",
+        "931071"
+      ]
+    },
+    {
       "id": "em-kuaixun-202612163957226655",
       "title": "国际足联维持2030年世界杯48支参赛队规模",
       "summary": "【国际足联维持2030年世界杯48支参赛队规模】国际足联已决定维持由西班牙、葡萄牙和摩洛哥联合主办的2030年男足世界杯采用48支参赛队的规模方案。2030年适逢首届男足世界杯举办一百周年。根据国际足联此前确定的整体方案，本届世界杯主体赛事由西班牙、葡萄牙和摩洛哥三国联合承办，同时将在首届世界杯举办地乌拉圭以及阿根廷、巴拉圭分别举行一场百年纪念揭幕战，以纪念世界杯百年历史。",
@@ -1926,6 +3547,17 @@
       "source": "东方财富快讯",
       "publishedAt": "2026-12-16T23:14:25.000Z",
       "codes": []
+    },
+    {
+      "id": "sina-live-5285022",
+      "title": "王毅谈习近平主席赴美国出席二十国集团领导人第二十一次峰会",
+      "summary": "2026年12月13日至16日，国家主席习近平应邀赴美国出席二十国集团（G20）领导人第二十一次峰会。行程结束之际，中共中央政治局委员、外交部长王毅向随行记者介绍此访情况。王毅说，继今年9月成功对美国进行国事访问后，时隔不到3个月，习近平主席再次跨越太平洋，赴美国迈阿密出席G20峰会并同特朗普总统举行年内第4次会晤。迈阿密3天时间里，习近平主席密集出席一系列重要多双边活动，把脉世界经济，促进大国互动，共商全球治理，共谋发展合作，充分彰显了以人类前途为怀、以人民福祉为念的世界级领袖担当。习近平主席此访牵动全球目光，国内外舆论普遍认为中国在世界经济承压时传递信心，在国际分歧加剧时凝聚共识，在全球治理变革时坚守公道，在地缘冲突延宕时守护和平，成为应对全球性挑战、维护世界稳定繁荣的中坚力量。（央视新闻）",
+      "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkekaek1177868.d.html",
+      "source": "新浪财经7x24·政策",
+      "publishedAt": "2026-12-16T23:08:37.000Z",
+      "codes": [
+        "601099"
+      ]
     },
     {
       "id": "em-kuaixun-202612163957212536",
@@ -2039,44 +3671,8 @@
       "title": "美债收益率在股市回落之际小幅走低 2年期收益率降至4.65%",
       "summary": "美债收益率在股市回落之际小幅走低，2年期收益率降至4.65%。",
       "url": "https://bond.eastmoney.com/a/202612163957202371.html",
-      "source": "东方财富快讯",
+      "source": "东方财富快讯·宏观",
       "publishedAt": "2026-12-16T22:53:03.000Z",
-      "codes": []
-    },
-    {
-      "id": "em-kuaixun-202612163957202049",
-      "title": "墨西哥主要股指跌幅扩大至1%",
-      "summary": "墨西哥主要股指跌幅扩大至1%。",
-      "url": "https://finance.eastmoney.com/a/202612163957202049.html",
-      "source": "东方财富快讯",
-      "publishedAt": "2026-12-16T22:51:03.000Z",
-      "codes": []
-    },
-    {
-      "id": "em-kuaixun-202612163957194338",
-      "title": "欧佩克秘书长表示：预计不会出现任何石油过剩 并明确否认存在过剩可能",
-      "summary": "欧佩克秘书长表示，预计不会出现任何石油过剩，并明确否认存在过剩可能。",
-      "url": "https://finance.eastmoney.com/a/202612163957194338.html",
-      "source": "东方财富快讯",
-      "publishedAt": "2026-12-16T22:42:58.000Z",
-      "codes": []
-    },
-    {
-      "id": "em-kuaixun-202612163957194723",
-      "title": "途牛第三季度净收入同比增长4.6%",
-      "summary": "【途牛第三季度净收入同比增长4.6%】12月16日，途牛公司公布截至2026年9月30日止第三季度未经审计财务业绩：净收入为人民币2.114亿元，同比增长4.6%；归属于途牛公司普通股股东的净利润为人民币1080万元，上年同期为人民币1980万元。该公司对2026年第四季度净收入的预期区间为人民币1.235亿元至1.297亿元，同比增长0%至5%。",
-      "url": "https://finance.eastmoney.com/a/202612163957194723.html",
-      "source": "东方财富快讯",
-      "publishedAt": "2026-12-16T22:41:38.000Z",
-      "codes": []
-    },
-    {
-      "id": "em-kuaixun-202612163957191712",
-      "title": "伊拉克称多艘油轮遭不明来源无人机袭击",
-      "summary": "【伊拉克称多艘油轮遭不明来源无人机袭击】当地时间16日，据伊拉克武装部队总司令办公室声明，来源不明的无人机对伊拉克领海内石油装载区域的多艘油轮发动了袭击，包括与伊拉克国家石油营销组织（SOMO）签订合同的油轮等。",
-      "url": "https://finance.eastmoney.com/a/202612163957191712.html",
-      "source": "东方财富快讯",
-      "publishedAt": "2026-12-16T22:41:24.000Z",
       "codes": []
     },
     {
@@ -2084,17 +3680,8 @@
       "title": "美股云计算服务商延续昨日升势：CoreWeave升逾7% 甲骨文升逾5%",
       "summary": "美股云计算服务商延续昨日升势，Cerebras Systems升逾11%，CoreWeave升逾7%，甲骨文升逾5%，NEBIUS、IREN升逾3%。",
       "url": "https://finance.eastmoney.com/a/202612163957192838.html",
-      "source": "东方财富快讯",
+      "source": "东方财富快讯·宏观",
       "publishedAt": "2026-12-16T22:40:27.000Z",
-      "codes": []
-    },
-    {
-      "id": "em-kuaixun-202612163957191443",
-      "title": "俄罗斯计划将粮食出口零关税政策延长至2027年第一季度",
-      "summary": "俄罗斯计划将粮食出口零关税政策延长至2027年第一季度。",
-      "url": "https://finance.eastmoney.com/a/202612163957191443.html",
-      "source": "东方财富快讯",
-      "publishedAt": "2026-12-16T22:37:03.000Z",
       "codes": []
     },
     {
@@ -2102,17 +3689,8 @@
       "title": "美联储理事米歇尔·鲍曼表示：不会反对调整或弃用点阵图",
       "summary": "美联储理事米歇尔·鲍曼表示，不会反对调整或弃用点阵图。",
       "url": "https://forex.eastmoney.com/a/202612163957187874.html",
-      "source": "东方财富快讯",
+      "source": "东方财富快讯·宏观",
       "publishedAt": "2026-12-16T22:34:42.000Z",
-      "codes": []
-    },
-    {
-      "id": "em-kuaixun-202612163957188541",
-      "title": "美国“恐怖数据”零增长背后：油价大跌掩盖消费强劲 加息压力难消",
-      "summary": "【美国“恐怖数据”零增长背后：油价大跌掩盖消费强劲 加息压力难消】当地时间周三，美国商务部公布的数据显示，美国11月零售销售额环比持平，符合市场预期，前值由增长0.2%上修至0.3%。",
-      "url": "https://forex.eastmoney.com/a/202612163957188541.html",
-      "source": "东方财富快讯",
-      "publishedAt": "2026-12-16T22:34:36.000Z",
       "codes": []
     },
     {
@@ -2120,17 +3698,8 @@
       "title": "美国最高法院将审理美国总统特朗普针对卡罗尔案8300万美元赔偿判决提出的上诉",
       "summary": "美国最高法院将审理美国总统特朗普针对卡罗尔案8300万美元赔偿判决提出的上诉。",
       "url": "https://finance.eastmoney.com/a/202612163957188665.html",
-      "source": "东方财富快讯",
+      "source": "东方财富快讯·宏观",
       "publishedAt": "2026-12-16T22:33:38.000Z",
-      "codes": []
-    },
-    {
-      "id": "em-kuaixun-202612163957187798",
-      "title": "纳斯达克中国金龙指数跌0.51%",
-      "summary": "【纳斯达克中国金龙指数跌0.51%】12月16日盘初，纳斯达克中国金龙指数跌0.51%，爱奇艺跌9.69%，理想汽车跌2.89%。",
-      "url": "https://finance.eastmoney.com/a/202612163957187798.html",
-      "source": "东方财富快讯",
-      "publishedAt": "2026-12-16T22:33:33.000Z",
       "codes": []
     },
     {
@@ -2138,17 +3707,8 @@
       "title": "美股光通信板块走强",
       "summary": "美股光通信板块走强，Ciena科技涨超6%，迈威尔科技、Lumentum、Applied Optoelectronics涨超5%。",
       "url": "https://finance.eastmoney.com/a/202612163957188441.html",
-      "source": "东方财富快讯",
+      "source": "东方财富快讯·宏观",
       "publishedAt": "2026-12-16T22:32:44.000Z",
-      "codes": []
-    },
-    {
-      "id": "em-kuaixun-202612163957183032",
-      "title": "美股纳指高开近1% 芯片股走强 费城半导体指数大涨5%",
-      "summary": "【美股纳指高开近1% 芯片股走强 费城半导体指数大涨5%】美股三大指数开盘涨跌不一，道琼斯指数跌0.22%，标普500指数涨0.48%，纳斯达克综合指数涨0.98%。芯片股集体走强，费城半导体指数涨5.28%，Cerebras涨超8%，希捷科技、ARM、AMD涨超7%，美光科技涨超6%，西部数据涨超5%。美股“科技七巨头”普涨，苹果股价下跌0.39%，谷歌-C股价上涨0.11%，微软股价上涨0.17%，英伟达股价上涨2.68%，亚马逊股价下跌0.93%，Meta股价上涨1%，特斯拉股价上涨0.76%。",
-      "url": "https://finance.eastmoney.com/a/202612163957183032.html",
-      "source": "东方财富快讯",
-      "publishedAt": "2026-12-16T22:30:06.000Z",
       "codes": []
     },
     {
@@ -2156,7 +3716,7 @@
       "title": "美国制造业产值三个月来首次下降 逊于经济学家预期",
       "summary": "【美国制造业产值三个月来首次下降 逊于经济学家预期】美国11月制造业产值三个月来首次下降，打断了今年以来美国制造业的复苏势头。美联储周三公布的数据显示，制造业产值下降0.2%，前一个月经修正后为增长0.4%。经济学家预测中值为增长0.1%。与上年同期相比，制造业产值增长2%。包括采矿业和公用事业在内的工业总产值下降0.1%。公用事业产值下降2.2%，采矿业产值增长2.1%。",
       "url": "https://finance.eastmoney.com/a/202612163957179654.html",
-      "source": "东方财富快讯",
+      "source": "东方财富快讯·宏观",
       "publishedAt": "2026-12-16T22:28:00.000Z",
       "codes": []
     },
@@ -2165,26 +3725,8 @@
       "title": "美联储理事米歇尔·鲍曼：应给予能源市场足够时间进行调整",
       "summary": "美联储理事米歇尔·鲍曼表示，应给予能源市场足够时间进行调整，并在再次加息前密切关注经济状况。",
       "url": "https://finance.eastmoney.com/a/202612163957177146.html",
-      "source": "东方财富快讯",
+      "source": "东方财富快讯·宏观",
       "publishedAt": "2026-12-16T22:25:06.000Z",
-      "codes": []
-    },
-    {
-      "id": "em-kuaixun-202612163957171942",
-      "title": "美光与苹果将为苹果的5G调制解调器开发内存解决方案",
-      "summary": "【美光与苹果将为苹果的5G调制解调器开发内存解决方案】美光科技与苹果公司宣布扩大双方合作关系。美光科技计划投资超过10亿美元，扩大其位于美国弗吉尼亚州马纳萨斯工厂的产能。该工厂预计将于2028年启动生产，并持续运营至2030年以后。",
-      "url": "https://finance.eastmoney.com/a/202612163957171942.html",
-      "source": "东方财富快讯",
-      "publishedAt": "2026-12-16T22:18:06.000Z",
-      "codes": []
-    },
-    {
-      "id": "em-kuaixun-202612163957171115",
-      "title": "美光股价涨超6.5%",
-      "summary": "美光股价迅速扩大涨幅，超过6.5%。",
-      "url": "https://finance.eastmoney.com/a/202612163957171115.html",
-      "source": "东方财富快讯",
-      "publishedAt": "2026-12-16T22:17:37.000Z",
       "codes": []
     },
     {
@@ -2192,17 +3734,8 @@
       "title": "美国11月份工业产值下降0.1% 预估为0.1%",
       "summary": "【美国11月份工业产值下降0.1% 预估为0.1%】美国11月份工业产值下降0.1%，预估为0.1%。美国11月制造业产值环比下降0.2%，预期增长0.1%。",
       "url": "https://finance.eastmoney.com/a/202612163957174035.html",
-      "source": "东方财富快讯",
+      "source": "东方财富快讯·宏观",
       "publishedAt": "2026-12-16T22:15:42.000Z",
-      "codes": []
-    },
-    {
-      "id": "em-kuaixun-202612163957168516",
-      "title": "罗马尼亚击落入侵其领空的空中目标",
-      "summary": "【罗马尼亚击落入侵其领空的空中目标】罗马尼亚国防部16日发布新闻公报称，该国战斗机于15日晚击落了一个入侵该国领空的空中目标。",
-      "url": "https://finance.eastmoney.com/a/202612163957168516.html",
-      "source": "东方财富快讯",
-      "publishedAt": "2026-12-16T22:15:20.000Z",
       "codes": []
     },
     {
@@ -2210,17 +3743,8 @@
       "title": "美联储理事鲍曼：美国最大的银行虽然面临人工智能风险 但资本充足",
       "summary": "【美联储理事鲍曼：美国最大的银行虽然面临人工智能风险 但资本充足】美联储理事鲍曼表示，美国最大的银行虽然面临人工智能风险，但资本充足。更具限制性的政策可能会减缓人工智能的建设速度。人工智能融资对金融稳定构成风险。",
       "url": "https://finance.eastmoney.com/a/202612163957162348.html",
-      "source": "东方财富快讯",
+      "source": "东方财富快讯·宏观",
       "publishedAt": "2026-12-16T22:06:54.000Z",
-      "codes": []
-    },
-    {
-      "id": "em-kuaixun-202612163957146991",
-      "title": "哥本哈根、曼彻斯特成为2029年国际奥委会全会候选举办地",
-      "summary": "【哥本哈根、曼彻斯特成为2029年国际奥委会全会候选举办地】国际奥委会执行委员会16日宣布，提名丹麦哥本哈根与英国曼彻斯特为2029年国际奥委会全会候选举办城市。最终举办地将在2027年4月29日至5月1日于多米尼加共和国蓬塔卡纳举行的第147次国际奥委会全会上投票确定。",
-      "url": "https://finance.eastmoney.com/a/202612163957146991.html",
-      "source": "东方财富快讯·期货商品",
-      "publishedAt": "2026-12-16T22:05:14.000Z",
       "codes": []
     },
     {
@@ -2228,17 +3752,8 @@
       "title": "苹果公司：Apple Home Collection（苹果家居系列）自今日起正式发售",
       "summary": "【苹果公司：Apple Home Collection（苹果家居系列）自今日起正式发售】苹果公司宣布，Apple Home Collection（苹果家居系列）自今日起正式发售。",
       "url": "https://finance.eastmoney.com/a/202612163957168883.html",
-      "source": "东方财富快讯",
+      "source": "东方财富快讯·宏观",
       "publishedAt": "2026-12-16T22:03:43.000Z",
-      "codes": []
-    },
-    {
-      "id": "em-kuaixun-202612163957144842",
-      "title": "欧盟10月自俄罗斯进口天然气金额创5月以来新高 达15.6亿欧元",
-      "summary": "【欧盟10月自俄罗斯进口天然气金额创5月以来新高 达15.6亿欧元】欧盟统计局数据显示，今年10月，欧盟自俄罗斯进口天然气金额创今年5月以来新高，达15.6亿欧元。10月，欧盟自俄罗斯进口天然气金额环比增长22%，同比增长80%。其中，液化天然气（LNG）进口额达7.701亿欧元，创7月以来新高，环比增长50%，同比几乎翻番。",
-      "url": "https://finance.eastmoney.com/a/202612163957144842.html",
-      "source": "东方财富快讯",
-      "publishedAt": "2026-12-16T22:01:30.000Z",
       "codes": []
     },
     {
@@ -2246,17 +3761,8 @@
       "title": "美联储鲍曼表示降低通胀仍然是她的首要任务",
       "summary": "美联储鲍曼表示，降低通胀仍然是她的首要任务。",
       "url": "https://forex.eastmoney.com/a/202612163957145570.html",
-      "source": "东方财富快讯",
+      "source": "东方财富快讯·宏观",
       "publishedAt": "2026-12-16T22:00:58.000Z",
-      "codes": []
-    },
-    {
-      "id": "em-kuaixun-202612163957143275",
-      "title": "礼来：欧洲委员会批准口服减重药Foundayo 可用于体重管理及治疗成人2型糖尿病",
-      "summary": "【礼来：欧洲委员会批准口服减重药Foundayo 可用于体重管理及治疗成人2型糖尿病】礼来宣布，欧盟委员会已批准其口服GLP-1药物Foundayo（orforglipron），用于成人体重管理及2型糖尿病治疗。该药为每日一次口服小分子GLP-1受体激动剂，无需空腹服用，也没有饮水限制，是首款在欧盟获批同时用于肥胖症和2型糖尿病治疗的小分子GLP-1受体激动剂。",
-      "url": "https://finance.eastmoney.com/a/202612163957143275.html",
-      "source": "东方财富快讯",
-      "publishedAt": "2026-12-16T21:59:20.000Z",
       "codes": []
     },
     {
@@ -2264,35 +3770,26 @@
       "title": "AI公司Databricks融资40亿美元 估值达2360亿美元",
       "summary": "【AI公司Databricks融资40亿美元 估值达2360亿美元】12月16日，AI公司Databricks宣布完成40亿美元融资，估值达2360亿美元。本轮融资由TPG领投，其他投资者包括摩根大通资产管理、贝莱德、新加坡政府投资公司（GIC）、淡马锡等。",
       "url": "https://finance.eastmoney.com/a/202612163957143361.html",
-      "source": "东方财富快讯",
+      "source": "东方财富快讯·宏观",
       "publishedAt": "2026-12-16T21:58:53.000Z",
       "codes": []
     },
     {
-      "id": "em-kuaixun-202612163957139286",
-      "title": "英国海上贸易行动办公室：沙特附近海域一油轮起火",
-      "summary": "【英国海上贸易行动办公室：沙特附近海域一油轮起火】当地时间12月16日，英国海上贸易行动办公室通报称，一艘油轮在沙特阿拉伯拉斯海夫吉以东约96海里处发生事故。据通报，该油轮公司安全官报告称，船舶左舷后部遭不明投射物击中，导致发动机机舱起火。",
-      "url": "https://finance.eastmoney.com/a/202612163957139286.html",
-      "source": "东方财富快讯",
-      "publishedAt": "2026-12-16T21:57:07.000Z",
+      "id": "sina-roll-comos:nkektai7398336",
+      "title": "美国财长贝森特称美联储过于关注过去 暗示其政策令股市承压",
+      "summary": "美国财政部长斯科特·贝森特表示，美联储在制定利率政策时缺乏前瞻性，而对过度加息的担忧助推了近期的股市抛售。 “我希望美联储不要过度收紧货币政策，因为我们看到...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkektai7398336.shtml",
+      "source": "新浪财经·股市",
+      "publishedAt": "2026-12-16T21:56:56.000Z",
       "codes": []
     },
     {
-      "id": "em-kuaixun-202612163957139845",
-      "title": "美元刷新21个月高点 美国加息前景施压非美货币",
-      "summary": "【美元刷新21个月高点 美国加息前景施压非美货币】美元周三持续走强，市场对美联储继续加息的押注，叠加美联储官员的强硬表态，推动美元指数一度上涨0.4%，刷新21个月高点至106.25。",
-      "url": "https://forex.eastmoney.com/a/202612163957139845.html",
-      "source": "东方财富快讯·期货商品",
-      "publishedAt": "2026-12-16T21:56:19.000Z",
-      "codes": []
-    },
-    {
-      "id": "em-kuaixun-202612163957138362",
-      "title": "苹果国行iPhone支持地震预警",
-      "summary": "【苹果国行iPhone支持地震预警】苹果于12月15日正式推送iOS27.3系统更新。新版本支持公共预警系统的警报推送，包括地震、台风等预警信息。这意味着，国行iPhone终于实现了系统级公共灾害预警信息接收能力。",
-      "url": "https://finance.eastmoney.com/a/202612163957138362.html",
-      "source": "东方财富快讯",
-      "publishedAt": "2026-12-16T21:52:27.000Z",
+      "id": "sina-roll-comos:nkektai7396123",
+      "title": "12月17日收盘：纳指、标普500涨超1% 费城半导体指数大涨6%",
+      "summary": "周三美股三大指数在经历此前连续回调后企稳回升，收盘全线上涨。随着半导体与AI芯片板块迎来报复性大涨，市场买盘重新集结，带动纳斯达克综合指数领涨大盘...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkektai7396123.shtml",
+      "source": "新浪财经·股市",
+      "publishedAt": "2026-12-16T21:51:47.000Z",
       "codes": []
     },
     {
@@ -2300,44 +3797,8 @@
       "title": "捷普盘前涨超20% 第一财季营收及核心每股收益均超预期",
       "summary": "【捷普盘前涨超20% 第一财季营收及核心每股收益均超预期】捷普美股盘前涨超20%，现报285.41美元。公司公布2027财年第一财季业绩，营收125亿美元，高于市场预期的110.1亿美元；核心每股收益4.96美元，高于市场预期的4.05美元。公司称，客户需求加速、供应链执行改善、市场份额提升以及新增产能表现好于预期，推动业绩超出预期。",
       "url": "https://finance.eastmoney.com/a/202612163957136023.html",
-      "source": "东方财富快讯",
+      "source": "东方财富快讯·宏观",
       "publishedAt": "2026-12-16T21:51:01.000Z",
-      "codes": []
-    },
-    {
-      "id": "em-kuaixun-202612163957132926",
-      "title": "存储芯片价格2028年或迎拐点 DRAM价格预计涨超300%",
-      "summary": "【存储芯片价格2028年或迎拐点 DRAM价格预计涨超300%】据央视财经，全球市场调研机构奥姆迪亚（Omdia）12月15日发布预测，受人工智能基础设施投资增速放缓、存储芯片产能持续扩张等因素影响，全球存储芯片市场或将在2028年进入供过于求的阶段，届时关键存储芯片价格预计将由涨转跌。",
-      "url": "https://finance.eastmoney.com/a/202612163957132926.html",
-      "source": "东方财富快讯",
-      "publishedAt": "2026-12-16T21:48:59.000Z",
-      "codes": []
-    },
-    {
-      "id": "em-kuaixun-202612163957135196",
-      "title": "金价承压遇上金店关门潮 黄金的投资逻辑变了吗？",
-      "summary": "【金价承压遇上金店关门潮 黄金的投资逻辑变了吗？】近日，中国证券报·中证金牛座记者发现，在深圳的一个商场里，三年前开业的一家金店不知何时已离开，“店里人们俯身挑选玻璃柜里的金饰”的热闹场景也不复存在。",
-      "url": "https://forex.eastmoney.com/a/202612163957135196.html",
-      "source": "东方财富快讯·期货商品",
-      "publishedAt": "2026-12-16T21:47:26.000Z",
-      "codes": []
-    },
-    {
-      "id": "em-kuaixun-202612163957133794",
-      "title": "博柏利股价跌幅扩大 一度跌6.3%",
-      "summary": "博柏利（Burberry）股价跌幅扩大，一度跌6.3%。",
-      "url": "https://finance.eastmoney.com/a/202612163957133794.html",
-      "source": "东方财富快讯",
-      "publishedAt": "2026-12-16T21:47:09.000Z",
-      "codes": []
-    },
-    {
-      "id": "em-kuaixun-202612163957129972",
-      "title": "地平线发布具身智能体框架HoloAgent-1",
-      "summary": "【地平线发布具身智能体框架HoloAgent-1】12月16日，地平线机器人实验室发布HoloAgent-1。据介绍，HoloAgent-1将大模型的决策能力贯穿任务执行全过程，依据执行反馈动态调整计划与分工，首次在统一的机器人智能体（Robot-Use Agent，RUA）框架下，贯通导航与操作、单机执行与异构多机协作、仿真验证与真机部署。",
-      "url": "https://finance.eastmoney.com/a/202612163957129972.html",
-      "source": "东方财富快讯",
-      "publishedAt": "2026-12-16T21:44:09.000Z",
       "codes": []
     },
     {
@@ -2395,57 +3856,79 @@
       "codes": []
     },
     {
-      "id": "em-kuaixun-202612163957106891",
-      "title": "美国11月零售销售环比持平 预估持平",
-      "summary": "美国11月零售销售环比持平，预估持平，前值为0.2%。",
-      "url": "https://finance.eastmoney.com/a/202612163957106891.html",
-      "source": "东方财富快讯·宏观",
-      "publishedAt": "2026-12-16T21:30:46.000Z",
+      "id": "sina-roll-comos:nkekntx1677198",
+      "title": "美国债市：国债长端领跌 收益率曲线趋陡 美股和油价上涨削弱避险需求",
+      "summary": "美国国债收跌，长端跌幅最大，推动收益率曲线趋陡。油价从数月低点反弹，美股上涨，削弱了避险需求，助长了美债跌势。交易员表示...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekntx1677198.shtml",
+      "source": "新浪财经·股市",
+      "publishedAt": "2026-12-16T20:51:32.000Z",
       "codes": []
     },
     {
-      "id": "em-kuaixun-202612163957101568",
-      "title": "美财长贝森特向马克龙表达对数字服务税的担忧",
-      "summary": "美财长贝森特向马克龙表达对数字服务税的担忧。",
-      "url": "https://finance.eastmoney.com/a/202612163957101568.html",
-      "source": "东方财富快讯·宏观",
-      "publishedAt": "2026-12-16T21:20:55.000Z",
+      "id": "sina-live-5284709",
+      "title": "今年11月中国企业信用指数总体保持高位运行态势",
+      "summary": "市场监管总局今天（16日）公布，今年11月中国企业信用指数为161.72，全国企业信用水平总体保持高位运行态势。全国企业信用指数短期波动。11月，中国企业信用指数较10月下降2.36点。从月度趋势看，在经历10月较明显上升后出现短期回调。与上月相比，新移出经营异常名录企业数量增多，信用修复机制持续释放效能，企业信用水平总体平稳。行业企业信用指数窄幅调整。今年11月，信用指数排名前五的行业依次为金融业，制造业，水利、环境和公共设施管理业，建筑业，电力、热力、燃气及水生产和供应业。与上月相比，建筑业指数增幅最大，指数排名今年以来首次进入前五。水利、环境和公共设施管理业指数排名连续两月稳步上升，行业信用水平持续改善。（央视新闻）",
+      "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeivwn1194151.d.html",
+      "source": "新浪财经7x24·政策",
+      "publishedAt": "2026-12-16T20:40:21.000Z",
+      "codes": [
+        "159352"
+      ]
+    },
+    {
+      "id": "sina-roll-comos:nkeknty6692045",
+      "title": "塔斯尼姆：伊朗革命卫队宣布霍尔木兹海峡新管理方案 称四艘油轮起火",
+      "summary": "伊朗半官方媒体塔斯尼姆通讯社援引伊朗伊斯兰革命卫队海军的声明报道，革命卫队海军表示，已在霍尔木兹海峡启动“新一阶段的海上交通管理、智能监测和管控”。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkeknty6692045.shtml",
+      "source": "新浪财经·股市",
+      "publishedAt": "2026-12-16T20:37:10.000Z",
       "codes": []
     },
     {
-      "id": "em-kuaixun-202612163957097917",
-      "title": "赛富时：网络购物者通过AI开启购物旅程的比例达20% AI导流量增长93%",
-      "summary": "【赛富时：网络购物者通过AI开启购物旅程的比例达20% AI导流量增长93%】Salesforce（赛富时）宣布扩大Marketing Cloud产品组合，并援引2026年网络购物旺季（Cyber Week）数据称，五分之一的购物者通过AI开启购物旅程，品牌获得的AI推荐流量同比增长93%。AI推荐流量的转化率达到自然搜索流量的2.2倍。",
-      "url": "https://finance.eastmoney.com/a/202612163957097917.html",
-      "source": "东方财富快讯·宏观",
-      "publishedAt": "2026-12-16T21:10:18.000Z",
+      "id": "sina-roll-comos:nkeknum7499195",
+      "title": "美国民主党众议员要求就英伟达芯片问题对卢特尼克展开调查",
+      "summary": "声明显示，美国众议院两名民主党议员要求对商务部长卢特尼克展开调查。 众议员Gabe Amo和Sydney Kamlager-Dove致函美国商务部代理监察长Duane Townsend。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkeknum7499195.shtml",
+      "source": "新浪财经·股市",
+      "publishedAt": "2026-12-16T20:11:02.000Z",
       "codes": []
     },
     {
-      "id": "em-kuaixun-202612163957066074",
-      "title": "摩根士丹利将通用动力公司的评级从“增持”下调至“减持”",
-      "summary": "【摩根士丹利将通用动力公司的评级从“增持”下调至“减持”】摩根士丹利将通用动力公司的评级从“增持”下调至“减持”，并将目标价从480美元下调至400美元。",
-      "url": "https://finance.eastmoney.com/a/202612163957066074.html",
-      "source": "东方财富快讯·宏观",
-      "publishedAt": "2026-12-16T20:45:26.000Z",
+      "id": "sina-live-5284623",
+      "title": "12月16日《新闻联播》主要内容",
+      "summary": "今天《新闻联播》主要内容有： 1.习近平继续出席二十国集团领导人第二十一次峰会； 2.习近平出席美国总统举行的晚宴； 3.习近平会见巴西总统； 4.习近平对高校思想政治工作作出重要指示强调 实施新时代立德树人工程 努力培养合格的社会主义建设者和接班人 丁薛祥出席全国高校思想政治工作会议并讲话； 5.央视快评：坚持不懈用党的创新理论铸魂育人； 6.《求是》杂志发表习近平总书记重要文章《扎扎实实建设现代化产业体系》； 7.习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统致慰问电； 8.人民日报评论员文章：统筹好近中远期发展——论学习贯彻中央经济工作会议精神； 9.李强在安徽、河南调研； 10.学习贯彻党的二十届五中全会精神中央宣讲团在澳门宣讲； 11.农工党十七届五中全会在京开幕； 12.国内联播快讯： （1）民政部加大冰冻雨雪天气临时遇困人员救助保障； （2）会宁地震灾区28所中小学校已恢复线下教学； （3）130多种罕见病用药纳入国家医保目录； （4）贺岁档票房破9亿元 岁末电影市场热度全开； （5）明天起多地将再次出现雨雪冰冻天气过程； 13.共享机遇 共创繁荣——国际人士高度评价习近平主席在二十国集团领导人第二十一次峰会上的重要讲话； 14.国际联播快讯： （1）俄乌启动迄今最大规模换俘行动； （2）也门胡塞武装称袭击沙特境内多个目标； （3）法国对元宇宙公司处以2.75亿欧元罚款。",
+      "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeirqs4603274.d.html",
+      "source": "新浪财经7x24·政策",
+      "publishedAt": "2026-12-16T19:46:50.000Z",
+      "codes": [
+        "159949"
+      ]
+    },
+    {
+      "id": "sina-roll-comos:nkeknue1079966",
+      "title": "美联储鲍曼称降通胀仍是首要任务 警告就业市场比数据所示疲弱",
+      "summary": "美联储负责监管事务的副主席米歇尔·鲍曼表示，遏制由能源冲击和人工智能热潮引发的持续通胀仍然是她的首要任务。她同时警告称，美国劳动力市场的状况比低失业率所显示的要...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkeknue1079966.shtml",
+      "source": "新浪财经·股市",
+      "publishedAt": "2026-12-16T19:40:17.000Z",
       "codes": []
     },
     {
-      "id": "em-kuaixun-202612163957065528",
-      "title": "美股指数期货涨幅扩大 纳斯达克100指数期货涨约1.5%",
-      "summary": "【美股指数期货涨幅扩大 纳斯达克100指数期货涨约1.5%】美股指数期货涨幅扩大，道琼斯指数期货涨0.19%，标普500指数期货涨0.72%，纳斯达克100指数期货涨1.46%。美股盘前的热门股票中，美光科技涨4.67%，SK海力士涨4.96%，AMD涨5.38%，Arm涨5.22%，闪迪涨4.23%，西部数据涨4.63%，迈威尔科技涨4.71%，Lumentum涨4.57%，希捷科技涨4.20%。",
-      "url": "https://finance.eastmoney.com/a/202612163957065528.html",
-      "source": "东方财富快讯·宏观",
-      "publishedAt": "2026-12-16T20:43:28.000Z",
+      "id": "sina-roll-comos:nkekntx1679856",
+      "title": "三星电子大幅加码在美芯片制造投资 规模最高可达1330亿美元",
+      "summary": "三星电子计划在美国新建芯片制造设施，投资规模最高可达1330亿美元，远超此前承诺的逾370亿美元。 这家韩国公司在声明中表示，其中约750亿美元将用于在德克萨斯州泰勒市再...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekntx1679856.shtml",
+      "source": "新浪财经·股市",
+      "publishedAt": "2026-12-16T19:10:19.000Z",
       "codes": []
     },
     {
-      "id": "em-kuaixun-202612163957062142",
-      "title": "超威半导体美股盘前涨超5%",
-      "summary": "超威半导体美股盘前涨超5%，现报436.954美元。",
-      "url": "https://finance.eastmoney.com/a/202612163957062142.html",
-      "source": "东方财富快讯·宏观",
-      "publishedAt": "2026-12-16T20:42:16.000Z",
+      "id": "sina-roll-comos:nkekntx1679158",
+      "title": "Databricks以2360亿美元估值融资40亿美元",
+      "summary": "软件公司Databricks Inc．在新一轮融资中筹集40亿美元资金，估值达到2360亿美元，进一步巩固了其作为全球估值最高的初创企业之一的地位。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekntx1679158.shtml",
+      "source": "新浪财经·股市",
+      "publishedAt": "2026-12-16T19:00:55.000Z",
       "codes": []
     },
     {
@@ -2453,7 +3936,7 @@
       "title": "苹果缩减Vision Pro头显销售 上市不到三年已乏人问津",
       "summary": "上市不到三年，苹果公司正在缩减售价3699美元的Vision Pro头显的销售。公司曾对这款产品寄予厚望，希望其重要性能够比肩iPhone。",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekhmz1750431.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T18:53:34.000Z",
       "codes": []
     },
@@ -2462,7 +3945,7 @@
       "title": "民主党参议员沃伦将出任参议院银行委员会主席",
       "summary": "美股参议院民主党领袖查克·舒默在电子邮件声明中表示，民主党参议员伊丽莎白·沃伦将出任参议院银行委员会下一任主席。 参议员Ron Wyden将担任参议院财政委员会主席。",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekhnh1151279.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T18:51:58.000Z",
       "codes": []
     },
@@ -2471,7 +3954,7 @@
       "title": "谷歌因涉嫌侵犯儿童隐私将支付10亿美元与FTC和解",
       "summary": "谷歌将支付10亿美元，与美国联邦贸易委员会（FTC）就其涉嫌违反儿童隐私保护法的指控达成和解。FTC指控谷歌未经家长同意，便默认启用Gemini聊天机器人。",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekhmz1749514.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T18:51:23.000Z",
       "codes": []
     },
@@ -2480,16 +3963,40 @@
       "title": "纽约汇市：美元延续涨势 兑所有其他G-10货币走高",
       "summary": "美元延续近期涨势，美联储议息会议后的上涨动能以及围绕AI主题交易的乐观情绪持续推动美元买盘。 美元指数上涨0.5%至1272.73，创20个月新高...",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekhmz1748844.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T18:50:00.000Z",
       "codes": []
+    },
+    {
+      "id": "sina-live-5284392",
+      "title": "崔东树： 当前车市的核心支撑已转向置换存量 ",
+      "summary": "乘联分会崔东树发文称，12月开局车市呈现“同比承压、环比企稳”的弱修复特征。目前大盘仍处于高基数压制，但在底部震荡中透露出企稳信号。核心拖累与支撑：首购受阻，置换托底。国际油价高位回落叠加近期国内油价下降，导致燃油车消费环比稍有改善。同时，受各年龄段消费分化影响，年轻群体首购增量暂时受阻。当前车市的核心支撑已转向置换存量，以旧换新、报废更新政策及地方补贴有效托住了基本盘。",
+      "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeirqq1202512.d.html",
+      "source": "新浪财经7x24·数据",
+      "publishedAt": "2026-12-16T17:58:18.000Z",
+      "codes": []
+    },
+    {
+      "id": "sina-live-5284387",
+      "title": "万联证券郦彬：A股中长期配置价值有望稳步提升",
+      "summary": "万联证券研究所所长郦彬近日表示，中央经济工作会议关于产业与改革的表述密度提高，改革清单更为具体，同时统筹发展和安全，资本市场稳市部署一脉相承，制度红利有望持续释放，市场风险偏好有望改善，A股中长期配置价值有望稳步提升。在推动经济转型发展与产业升级方面，郦彬表示，中央经济工作会议提出畅通“科技、产业、金融”循环，完善适应科技创新规律的金融服务模式，核心是把金融资源从传统抵押逻辑转向技术价值识别，从而缓解科创企业融资约束、提升资本配置效率。同时，深入推进“人工智能+”行动，作为通用目的技术向全行业渗透，有望通过降本提效抬升中期潜在增速，整体政策方向正以结构性改革托举潜在增长中枢。此外，将深入整治“内卷式”竞争升级为坚持优质优价、强化优胜劣汰，有效解决大企业拖欠中小企业账款问题，并出台实施全国统一大市场建设“一个条例、三张清单”，指向重建行业定价秩序。",
+      "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeirqq1200445.d.html",
+      "source": "新浪财经7x24·政策",
+      "publishedAt": "2026-12-16T17:55:52.000Z",
+      "codes": [
+        "512890",
+        "159558",
+        "159949",
+        "931071",
+        "159363"
+      ]
     },
     {
       "id": "sina-roll-comos:nkekhnn0946238",
       "title": "欧洲股市延续跌势 欧元区经济活动意外放缓",
       "summary": "欧洲股市连续第五个交易日下跌，此前公布的综合采购经理指数（PMI）显示欧元区经济活动意外放缓。 斯托克欧洲600指数下跌0.9%，汽车股跌幅最大。",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekhnn0946238.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T17:13:35.000Z",
       "codes": []
     },
@@ -2498,7 +4005,7 @@
       "title": "环球影业将在奥兰多Epic Universe园区引入Sphere场馆",
       "summary": "核心要点环球目的地与体验（Universal Destinations & Experiences）和 Sphere 娱乐宣布，计划在奥兰多开发一座新场馆。此前，Sphere 已于 2023 年在拉斯维加斯开业...",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekhmz1696058.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T17:02:42.000Z",
       "codes": []
     },
@@ -2507,7 +4014,7 @@
       "title": "OpenAI最早或于明年2月公开IPO文件 春季可能上市",
       "summary": "OpenAI部分高管已讨论最早明年2月下旬公开首次公开募股（IPO）文件，为可能的春季上市铺路。 相关计划仍存在变数，OpenAI正在研究不同的上市方案和时间安排。",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekhmz1694208.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T16:58:52.000Z",
       "codes": []
     },
@@ -2516,7 +4023,7 @@
       "title": "考克斯预测2027年销量缓慢增长，通用、福特美国市场份额下滑",
       "summary": "核心要点考克斯汽车（Cox Automotive）预测，2027 年美国新车销量将达到 1620 万辆，略高于 2026 年预估的 1608 万辆。2026 年，现代汽车（含起亚）和本田预计各自提升 0...",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekhnh1094729.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T16:56:09.000Z",
       "codes": []
     },
@@ -2525,7 +4032,7 @@
       "title": "欧洲债市：德国和英国10年期国债持稳 收益率曲线进一步趋陡",
       "summary": "德国国债涨跌互现，收益率曲线趋陡，天然气价格大跌及美国12月PMI数据弱于预期推动短债上涨，而科技股走强背景下，长债下跌。法国国债下跌，结束连续四天的涨势...",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekhnn0937721.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T16:55:46.000Z",
       "codes": []
     },
@@ -2534,7 +4041,7 @@
       "title": "谷歌发布最强网络安全AI模型，竞品实验室权衡黑客风险",
       "summary": "核心要点谷歌全新 Gemini Titanium 模型用于发现软件漏洞、测试漏洞是否可被利用，并编写修复补丁。谷歌史上最大收购标的 Wiz 使用 Titanium...",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekhnn0937179.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T16:53:46.000Z",
       "codes": []
     },
@@ -2543,7 +4050,7 @@
       "title": "穆迪下调评级且周二股价暴跌后，布雷特・伊坎退出伊坎企业",
       "summary": "卡尔・伊坎之子布雷特・伊坎于周二辞去 伊坎企业（IEP）、其子公司伊坎资本有限合伙（Icahn Capital LP），以及投资基金伊坎伙伴有限合伙（Icahn Partners...",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekhnn0936227.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T16:51:33.000Z",
       "codes": []
     },
@@ -2561,7 +4068,7 @@
       "title": "摩根大通将Palantir列为2027年首选安全软件标的",
       "summary": "摩根大通认为，安全软件行业将在 2027 年迎来大年，而 Palantir（PLTR） 位列该行推荐名单首位。 摩根大通给予该股 “超配” 评级，目标价为 262 美元。",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekhnn0934836.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T16:47:24.000Z",
       "codes": []
     },
@@ -2570,7 +4077,7 @@
       "title": "BTIG认为黄金、白银仍有反弹空间",
       "summary": "周二黄金上涨。在地缘政治不确定性持续的背景下，避险需求仍在；白银也在历史高位附近震荡。 BTIG 技术策略师乔纳森・克林斯基在周二的研报中写道...",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekhnh1091188.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T16:45:46.000Z",
       "codes": []
     },
@@ -2579,7 +4086,7 @@
       "title": "Anthropic联手Arm开发软件标准 助力AI智能体远程操控实体设备",
       "summary": "Anthropic正与Arm Holdings Plc合作开发一项软件标准，让Claude等人工智能工具能够更好地与机器人、科研、制造业及其他领域的硬件设备协同工作...",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekaec1819235.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T16:41:58.000Z",
       "codes": []
     },
@@ -2588,7 +4095,7 @@
       "title": "Anthropic寻求融资170亿美元采购英伟达芯片 高盛和黑石正参与磋商",
       "summary": "Anthropic正与贷款机构洽谈筹集约170亿美元资金，用于购买英伟达芯片。这将是英伟达今年早些时候宣布的5000亿美元合作计划下的首笔此类交易。",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekaee6851975.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T16:38:32.000Z",
       "codes": []
     },
@@ -2606,7 +4113,7 @@
       "title": "国际WELL建筑研究院宣布重大科技合作，打造更健康的建筑",
       "summary": "核心要点国际 WELL 建筑研究院（IWBI）宣布与 50 家科技及检测企业建立全新合作关系。IWBI 以 WELL 标准闻名，该标准对空气质量、水质等多项健康指标设定了等级要求。",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekaeq1057722.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T16:22:52.000Z",
       "codes": []
     },
@@ -2615,7 +4122,7 @@
       "title": "建筑商警告楼市陷入停滞或将拖累2027年经济，房企信心跌至15年低点",
       "summary": "核心要点12 月住宅建筑商信心不及分析师预期，跌至 15 年新低。当前房屋销售状况指标走弱，购房看房人流量、未来销售预期维持不变。",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekaek1209717.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T16:15:31.000Z",
       "codes": []
     },
@@ -2624,7 +4131,7 @@
       "title": "三星加码德州投资至1330亿美元，再新建三座晶圆厂",
       "summary": "核心要点三星宣布，德州总投资额由 370 亿美元上调至 1330 亿美元，新增三座芯片晶圆厂。加上泰勒市已经在建的两座先进制程工厂，新厂代表三星在美国芯片制造布局的重大扩...",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekaee6834543.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T16:00:48.000Z",
       "codes": []
     },
@@ -2633,7 +4140,7 @@
       "title": "意法半导体扩大与亚马逊云科技合作 再签数十亿美元供应协议",
       "summary": "意法半导体扩大了与亚马逊云科技（AWS）的合作关系，与这家美国科技公司签署第二份价值数十亿美元的供应协议，为人工智能数据中心提供激光器。",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkekaec1796914.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T15:55:52.000Z",
       "codes": []
     },
@@ -2642,7 +4149,7 @@
       "title": "苹果一边升级Siri吸引用户，一边给Siri AI设置用量上限",
       "summary": "核心要点苹果将在 iOS 27.3 里对高阶 Siri 与 Apple Intelligence 功能加入每日用量限额；付费 iCloud + 订阅用户享有更高额度。",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkekaee6832403.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T15:54:15.000Z",
       "codes": []
     },
@@ -2660,7 +4167,7 @@
       "title": "EIA：上周美国原油库存减少207.4万桶 预估中值为增加217万桶",
       "summary": "美国能源信息管理局（EIA）库存报告还显示，上周其他变动如下： 汽油库存增加310.9万桶，预估为增加280万桶； 馏分油库存增加63.7万桶...",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkekaee6831124.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T15:50:03.000Z",
       "codes": []
     },
@@ -2669,7 +4176,7 @@
       "title": "美国住宅建筑商信心下降 追平15年来最低水平",
       "summary": "美国住宅建筑商信心降至15年来最低水平，抵押贷款利率和建筑材料成本高企的局面看来将持续至2027年。 根据周三公布的数据，美国全国住宅建筑商协会（NAHB）与富国编制的整...",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkekaeq1039461.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T15:42:29.000Z",
       "codes": [],
       "alsoIn": [
@@ -2690,7 +4197,7 @@
       "title": "AI监管法案提案：拟设立类似FDA的独立机构监管AI行业",
       "summary": "核心要点 俄亥俄州民主党众议员格雷格・兰兹曼将于周三提交立法草案，计划设立独立联邦委员会，专门监管通用人工智能大模型。 委员会由 5 名总统提名的委员组成...",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkekaek1188171.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T15:32:12.000Z",
       "codes": []
     },
@@ -2699,7 +4206,7 @@
       "title": "阿斯利康为何豪掷110亿美元押注肥胖赛道里一个极小细分领域",
       "summary": "核心要点阿斯利康拟收购 Rhythm 制药，将把罕见肥胖业务并入旗下罕见病事业部 Alexion。药企估算，Rhythm 核心药物 Imcivree 潜在患者仅数万人；而全球肥胖人群超 10 亿。",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkekaek1187226.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T15:30:05.000Z",
       "codes": []
     },
@@ -2708,7 +4215,7 @@
       "title": "因安全隐患，四州起诉Anthropic、OpenAI、Meta、SpaceX、Alphabet",
       "summary": "核心要点四名州总检察长对头部 AI 企业提起诉讼，指控它们竞相研发更强模型，却没有妥善处理现存安全风险。被告名单包含美国企业 Anthropic、OpenAI、Meta、谷歌、SpaceX...",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkekaeq1034329.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T15:27:23.000Z",
       "codes": []
     },
@@ -2717,7 +4224,7 @@
       "title": "民主党法案：完成乌克兰星链相关调查前，暂停SpaceX联邦政府资金",
       "summary": "核心要点众议院民主党议员提出一项法案：在完成针对乌克兰境内星链服务受限事件的调查前，冻结 SpaceX 新增政府拨款，暂停其新增发射许可审批。",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkekaek1185454.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T15:24:40.000Z",
       "codes": []
     },
@@ -2726,7 +4233,7 @@
       "title": "抵押贷款银行家协会：抵押贷款市场已经 “陷入停滞”",
       "summary": "核心要点额度不超过 832750 美元的合规贷款，30 年期固定抵押贷款平均合约利率从 7.35% 降至 7.32%。本周住房再融资申请数量环比下降 1%，较去年同期下滑 56%。",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkekaek1184336.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T15:21:41.000Z",
       "codes": []
     },
@@ -2735,7 +4242,7 @@
       "title": "政府投入数十亿美元，能否让飞行更安全、更高效？",
       "summary": "核心要点 美国交通部正向国会申请 501 亿美元资金，用于重建全美空域系统，使其运行更快、抗风险能力更强。 飞行本身依然属于高安全的交通方式；但本次资金申请的背景是：...",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkekaec1782064.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T15:19:31.000Z",
       "codes": []
     },
@@ -2744,7 +4251,7 @@
       "title": "美国12月住宅建筑商信心指数降至24 创2012年以来低点",
       "summary": "美国全国住宅建筑商协会（NAHB）/富国的数据显示，12月建筑商信心指数降至24，上月为25。创2012年4月以来最低水平。 26位经济学家的预测区间为23至28，预估中值为25。",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkekaec1781559.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T15:17:52.000Z",
       "codes": []
     },
@@ -2753,7 +4260,7 @@
       "title": "美债六年凛冬或迎曙光 5%收益率重燃华尔街配置热情",
       "summary": "华尔街各大资产管理机构正押注，美国债券市场持续多年的惨淡行情或终于接近尾声。 自两个月前美债收益率触及24年高点以来，贝莱德六年来首次转为看涨美国国债。",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkekaec1781247.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T15:17:11.000Z",
       "codes": []
     },
@@ -2771,7 +4278,7 @@
       "title": "美国航空多年来首次提高常旅客等级准入门槛，具体变化一览",
       "summary": "核心要点美国航空上调多项精英常旅客等级的达标门槛，为 2022 年之后首次上调。航司新增入门等级 “银鸟（Silverbird）”；同时下调无联名信用卡旅客的航班里程获取比例。",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkekaek1171046.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T14:57:50.000Z",
       "codes": []
     },
@@ -2780,7 +4287,7 @@
       "title": "美国12月份制造业采购经理指数初值报52.2 分析师预估54",
       "summary": "S&P Global发布12月份制造业采购经理指数初值。 指数从11月份的53.8下降至52.2； 上年同月51.8。 高于50表示扩张； 低于50表示萎缩。",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkekaee6804140.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T14:47:12.000Z",
       "codes": []
     },
@@ -2789,7 +4296,7 @@
       "title": "苹果宣布与美光达成85亿美元内存芯片交易",
       "summary": "核心要点苹果周三宣布与美光达成 85 亿美元合作协议，扶持美国本土内存芯片生产。全球内存供应短缺推高消费电子企业的成本。 受行业严重供给紧张的大背景影响...",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkekaeq1014062.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T14:45:37.000Z",
       "codes": []
     },
@@ -2798,7 +4305,7 @@
       "title": "美联储鲍曼称遏制通胀仍是首要任务 警告就业市场比数据所示疲弱",
       "summary": "美联储负责监管事务的副主席米歇尔·鲍曼表示，遏制能源价格冲击和人工智能投资热潮推动的持续通胀仍是她的首要任务，她同时警告称...",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkekaee6800827.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T14:42:33.000Z",
       "codes": []
     },
@@ -2807,7 +4314,7 @@
       "title": "美联储理事鲍曼警告：若AI不及预期，市场或将出现大幅回调",
       "summary": "美联储理事米歇尔・鲍曼周三发出警示：如果人工智能带来的回报不及预期，股市将遭受进一步冲击。 鲍曼在纽约一场活动的发言稿中表示：“倘若投资者认为超级智能（SI）相关投...",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkekaeq1009784.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T14:40:48.000Z",
       "codes": []
     },
@@ -2816,7 +4323,7 @@
       "title": "4连跌停！002630拉响退市警报",
       "summary": "据21财经雷达，12月16日盘后，*ST华西（SZ002630）公告称，公司股票于2026年12月16日收盘价为0.99元/股，低于1元。若公司股票连续二十个交易日的股票收盘价均低于1元...",
       "url": "https://finance.sina.com.cn/stock/s/2026-12-16/doc-inkekaek1164148.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T14:38:04.000Z",
       "codes": []
     },
@@ -2825,7 +4332,7 @@
       "title": "收盘价首次低于1元！ST华谊：存在可能因股价低于面值被终止上市风险",
       "summary": "昔日“影视一哥”华谊兄弟股票收盘价首次低于1元，触发面值退市风险提示。 12月16日晚间，华谊兄弟传媒股份有限公司（ST华谊，300027.SZ）公告称，2026年12月16日...",
       "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-16/doc-inkekaeq0999296.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·要闻",
       "publishedAt": "2026-12-16T14:35:57.000Z",
       "codes": []
     },
@@ -2834,7 +4341,7 @@
       "title": "美光与苹果达成85亿美元存储芯片合作协议 用于苹果自研5G调制解调器",
       "summary": "美光科技与苹果宣布扩大合作，共同开发将集成到苹果自研5G蜂窝调制解调器中的存储解决方案，涉及约85亿美元的直接资金承诺。",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkekaeq1004369.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T14:35:45.000Z",
       "codes": []
     },
@@ -2843,7 +4350,7 @@
       "title": "000826，锁定面值退市！今日还有一笔大宗入场",
       "summary": "12月16日，截至收盘，*ST启环（000826）股价跌停，报0.48元/股，该公司已经连续13个交易日收盘价低于1元，此后即便7个交易日连续涨停，*ST启环股价也不能站上1元。",
       "url": "https://finance.sina.com.cn/wm/2026-12-16/doc-inkekaee6798434.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T14:35:35.000Z",
       "codes": []
     },
@@ -2852,7 +4359,7 @@
       "title": "开盘：三大股指涨跌不一，标普500仍能维持年内正向收益",
       "summary": "周三，三大股指开盘涨跌不一，标普500正竭力保住 2026 年的年内正向收益。 道指跌0.19%，标普500指数涨0.51%，纳指涨0.80%。 前一交易日美股三大股指早盘冲高后再度收跌...",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkekaee6791370.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T14:31:33.000Z",
       "codes": []
     },
@@ -2861,7 +4368,7 @@
       "title": "四连板之后：峨眉山A的83.6亿元市值，与一份仍在滑落的三季报",
       "summary": "12月14日，峨眉山A（000888.SZ）盘中直线拉升涨停，晋级四连板，报15.86元/股，总市值升至约83.6亿元。本轮行情的起点是12月9日的首板涨停价11.92元，区间涨幅超过33%。",
       "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-16/doc-inkekaeq1005025.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·要闻",
       "publishedAt": "2026-12-16T14:29:00.000Z",
       "codes": []
     },
@@ -2870,7 +4377,7 @@
       "title": "美国商务部长敦促英国金融时报撤回有关美国政府希望入股三星的报道",
       "summary": "美国商务部长霍华德·卢特尼克敦促英国《金融时报》撤回一篇报道。该报道称，卢特尼克曾告诉韩国总统李在明，特朗普政府希望获得三星电子15%的股权。",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkeivwf1871059.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T14:27:11.000Z",
       "codes": []
     },
@@ -2879,7 +4386,7 @@
       "title": "特斯拉股价自一年前创下历史新高以来重挫25%",
       "summary": "截至周二收盘，特斯拉市值较一年前创下的历史高点已蒸发逾25%。 特斯拉股价势将录得四年来首次年度下跌，而标普500指数今年以来上涨0.7%。",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkeivwn1269036.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T14:21:41.000Z",
       "codes": []
     },
@@ -2893,48 +4400,12 @@
       "codes": []
     },
     {
-      "id": "sina-roll-comos:nkeivws1122778",
-      "title": "股价跌至0.63元，昔日头部民营房企将锁定退市！10余家A股公司股价跌破“1元”红线",
-      "summary": "来源：财联社 财联社12月16日讯，今日金科股份（000656）股价再度一字跌停，收盘报收0.63元/股，目前已连续第16个交易日收盘价低于1元，或将锁定强制退市。",
-      "url": "https://finance.sina.com.cn/stock/roll/2026-12-16/doc-inkeivws1122778.shtml",
-      "source": "新浪财经·财经",
-      "publishedAt": "2026-12-16T14:16:50.000Z",
-      "codes": []
-    },
-    {
       "id": "sina-roll-comos:nkeivwf1863340",
       "title": "特朗普谈英伟达与黄仁勋：我不想在任内经历一场大萧条",
       "summary": "美国总统特朗普认为，如果没有黄仁勋推动英伟达的人工智能热潮，美国可能陷入大萧条。 “英伟达当然伤害了经济……我看到了雷曼兄弟发生的事情。我看到雷曼拖垮了股市。",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkeivwf1863340.shtml",
-      "source": "新浪财经·财经",
+      "source": "新浪财经·股市",
       "publishedAt": "2026-12-16T14:14:12.000Z",
-      "codes": []
-    },
-    {
-      "id": "sina-roll-comos:nkeivwf1863329",
-      "title": "派珀・桑德勒首次覆盖研究Anthropic",
-      "summary": "AI 巨头 Anthropic（ANT）在派珀・桑德勒开启首次覆盖后股价上涨 4.3%；投行给出 170 美元目标价，较周二收盘价潜在上行空间 31.5%。",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkeivwf1863329.shtml",
-      "source": "新浪财经·财经",
-      "publishedAt": "2026-12-16T14:14:11.000Z",
-      "codes": []
-    },
-    {
-      "id": "sina-roll-comos:nkekaeq1003243",
-      "title": "又一国家级“小巨人”，成功闯关北交所IPO！",
-      "summary": "来源：北证资讯 12月16日，在北交所上市委员会2026年第90次审议会议上，中机试验装备股份有限公司（简称“中机试验”）顺利过会，迈出了登陆北交所的关键一步。",
-      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-16/doc-inkekaeq1003243.shtml",
-      "source": "新浪财经·财经",
-      "publishedAt": "2026-12-16T14:14:02.000Z",
-      "codes": []
-    },
-    {
-      "id": "sina-roll-comos:nkeivws1124048",
-      "title": "B站，忍不了大肥鱼",
-      "summary": "本文字数：2302|预计4分钟读完 鱼群入池，活人退场。 来源丨字母榜 作者丨彦飞 互联网内容社区正在集体“反AI”。哪怕是态度最开放的B站，也挥出了重拳。",
-      "url": "https://finance.sina.com.cn/stock/t/2026-12-16/doc-inkeivws1124048.shtml",
-      "source": "新浪财经·财经",
-      "publishedAt": "2026-12-16T14:13:58.000Z",
       "codes": []
     },
     {
@@ -6210,15 +7681,6 @@
       "codes": []
     },
     {
-      "id": "em-kuaixun-202612143954461535",
-      "title": "韩国五大交易所个人账户持有72.2万亿韩元加密资产 40至50岁人群占六成",
-      "summary": "【韩国五大交易所个人账户持有72.2万亿韩元加密资产 40至50岁人群占六成】12月14日，据韩联社报道，韩国国会政务委员会议员朴相赫提交的资料显示，截至2026年9至10月底，韩国五大韩元交易所（Upbit、Bithumb、Coinone、DigitalX、Gopax）个人账户约1,976万个，持有虚拟资产72.24万亿韩元，韩元存款5.38万亿韩元，每账户平均持有虚拟资产366万韩元。",
-      "url": "https://stock.eastmoney.com/a/202612143954461535.html",
-      "source": "东方财富快讯·外汇债券",
-      "publishedAt": "2026-12-14T08:59:03.000Z",
-      "codes": []
-    },
-    {
       "id": "em-kuaixun-202612143954458018",
       "title": "年末流动性吃紧！美联储今起重启“购债”",
       "summary": "【年末流动性吃紧！美联储今起重启“购债”】美联储上周五(12月11日)表示，在未来一个月的窗口期里将购入约100亿美元的短期国库券，这将是该联储自8月初以来的首次此类购债操作。目前，美联储决策者正寻求充实银行准备金，以防范年底可能出现的资金面失调。",
@@ -6432,15 +7894,6 @@
       "url": "https://forex.eastmoney.com/a/202612113952809996.html",
       "source": "东方财富快讯·美国·美联储",
       "publishedAt": "2026-12-11T07:27:17.000Z",
-      "codes": []
-    },
-    {
-      "id": "em-kuaixun-202612113952757726",
-      "title": "周四（12月10日） 美联储隔夜逆回购协议（RRP）使用规模为26.45亿美元",
-      "summary": "周四（12月10日），美联储隔夜逆回购协议（RRP）使用规模为26.45亿美元。",
-      "url": "https://forex.eastmoney.com/a/202612113952757726.html",
-      "source": "东方财富快讯·美国·美联储",
-      "publishedAt": "2026-12-11T02:18:38.000Z",
       "codes": []
     },
     {
