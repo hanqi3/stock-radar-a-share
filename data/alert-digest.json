@@ -1,74 +1,74 @@
 {
  "date": "2026-12-16",
- "generatedAt": "2026-12-16T03:59:21.223Z",
- "limitUpCount": 32,
- "limitDownCount": 24,
- "advancers": 2273,
- "decliners": 3118,
+ "generatedAt": "2026-12-16T07:01:11.121Z",
+ "limitUpCount": 38,
+ "limitDownCount": 39,
+ "advancers": 1519,
+ "decliners": 3924,
  "items": [
   {
    "code": "300152",
    "name": "*ST动力",
    "changePct": 20.51,
-   "anomalyScore": 98.3,
+   "anomalyScore": 97.76,
    "trendScore": 1.48,
    "signalType": "涨停"
   },
   {
    "code": "603370",
    "name": "华新精科",
-   "changePct": -6.48,
-   "anomalyScore": 97.48,
+   "changePct": -6.37,
+   "anomalyScore": 97.32,
    "trendScore": 99.39,
    "signalType": "跌停附近"
   },
   {
-   "code": "301287",
-   "name": "康力源",
-   "changePct": 8.52,
-   "anomalyScore": 97.47,
-   "trendScore": 99.06,
-   "signalType": "强势拉升"
-  },
-  {
    "code": "603778",
    "name": "ST国晟",
-   "changePct": -9.43,
-   "anomalyScore": 97.23,
+   "changePct": -9.76,
+   "anomalyScore": 97.24,
    "trendScore": 0.48,
    "signalType": "跌停"
   },
   {
-   "code": "300278",
-   "name": "华昌达",
-   "changePct": 7.75,
-   "anomalyScore": 97.1,
-   "trendScore": 88.83,
+   "code": "301287",
+   "name": "康力源",
+   "changePct": 8.22,
+   "anomalyScore": 96.56,
+   "trendScore": 99.06,
    "signalType": "强势拉升"
   },
   {
-   "code": "920023",
-   "name": "*ST田野",
-   "changePct": 27.91,
-   "anomalyScore": 96.88,
-   "trendScore": 0.93,
-   "signalType": "涨停附近"
+   "code": "002467",
+   "name": "二六三",
+   "changePct": 10.08,
+   "anomalyScore": 96.35,
+   "trendScore": 96.04,
+   "signalType": "涨停"
+  },
+  {
+   "code": "001259",
+   "name": "利仁科技",
+   "changePct": -9.84,
+   "anomalyScore": 96.22,
+   "trendScore": 89.53,
+   "signalType": "跌停附近"
   },
   {
    "code": "001212",
    "name": "中旗新材",
    "changePct": 10,
-   "anomalyScore": 96.69,
+   "anomalyScore": 95.75,
    "trendScore": 87.54,
    "signalType": "涨停"
   },
   {
-   "code": "603316",
-   "name": "诚邦股份",
-   "changePct": 4.91,
-   "anomalyScore": 96.52,
-   "trendScore": 88.75,
-   "signalType": "强势拉升"
+   "code": "603119",
+   "name": "浙江荣泰",
+   "changePct": 7.97,
+   "anomalyScore": 95.73,
+   "trendScore": 93.98,
+   "signalType": "涨停附近"
   }
  ],
  "watch": [],
