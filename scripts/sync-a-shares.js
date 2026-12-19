@@ -2,6 +2,11 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { inferBoard, inferExchange } from "../lib/boards.js";
+import {
+  fetchReferenceNames,
+  referenceFromStocks,
+  repairStockNames
+} from "../lib/name-repair.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
@@ -508,13 +513,58 @@ async function resolveUniverse(providers = PROVIDERS) {
 // Entry point
 // ---------------------------------------------------------------------------
 
+async function readOptionalJson(file) {
+  try {
+    return JSON.parse(await fs.readFile(file, "utf8"));
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Build the code -> official short name dictionary used to undo snapshot
+ * truncation. cninfo's A-share list is authoritative for the whole universe;
+ * the previous snapshot and flow.json only stand in when it is unreachable.
+ */
+async function loadNameReferences() {
+  const reference = new Map();
+
+  const previous = await readOptionalJson(OUT_FILE);
+  if (Array.isArray(previous)) {
+    for (const [code, name] of referenceFromStocks(previous)) {
+      if (!reference.has(code)) reference.set(code, name);
+    }
+  }
+  const flow = await readOptionalJson(path.join(DATA_DIR, "flow.json"));
+  const flowStocks = Array.isArray(flow?.stocks) ? flow.stocks : [];
+  for (const [code, name] of referenceFromStocks(flowStocks)) {
+    if (!reference.has(code)) reference.set(code, name);
+  }
+
+  try {
+    const official = await fetchReferenceNames();
+    for (const [code, name] of official) reference.set(code, name);
+    return { reference, source: `cninfo (${official.size} names)` };
+  } catch (error) {
+    console.warn(`WARN: cninfo reference unavailable (${error.message}); using ${reference.size} local fallback names`);
+    return { reference, source: `local fallback (${reference.size} names)` };
+  }
+}
+
 async function main() {
   await fs.mkdir(DATA_DIR, { recursive: true });
 
-  const { provider, stocks, sourceUrl, reportedTotal } = await resolveUniverse();
+  const { provider, stocks: rawStocks, sourceUrl, reportedTotal } = await resolveUniverse();
 
-  if (stocks.length < MIN_EXPECTED_STOCKS) {
-    throw new Error(`Refusing to write ${stocks.length} stocks (minimum ${MIN_EXPECTED_STOCKS})`);
+  if (rawStocks.length < MIN_EXPECTED_STOCKS) {
+    throw new Error(`Refusing to write ${rawStocks.length} stocks (minimum ${MIN_EXPECTED_STOCKS})`);
+  }
+
+  const { reference, source: referenceSource } = await loadNameReferences();
+  const { stocks, changes } = repairStockNames(rawStocks, reference);
+  console.log(`Reference names: ${referenceSource}; restored ${changes.length} shortened name(s)`);
+  for (const change of changes.slice(0, 20)) {
+    console.log(`  ${change.code}: ${change.from} -> ${change.to}`);
   }
 
   const updatedAt = new Date().toISOString();
@@ -545,6 +595,8 @@ export {
   collectUniverse,
   resolveUniverse,
   normalizeStock,
+  loadNameReferences,
+  repairStockNames,
   inferExchange,
   inferBoard,
   sinaNormalize,
