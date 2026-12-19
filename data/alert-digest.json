@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "generatedAt": "2026-12-19T10:44:23.769Z",
+ "generatedAt": "2026-12-19T18:09:06.314Z",
  "limitUpCount": 64,
  "limitDownCount": 27,
  "advancers": 1631,
@@ -35,7 +35,7 @@
    "name": "统联精密",
    "changePct": 7.13,
    "anomalyScore": 96.99,
-   "trendScore": 96.26,
+   "trendScore": 96.27,
    "signalType": "强势拉升"
   },
   {
@@ -51,7 +51,7 @@
    "name": "中创环保",
    "changePct": 20.03,
    "anomalyScore": 96.82,
-   "trendScore": 82.29,
+   "trendScore": 82.3,
    "signalType": "涨停"
   },
   {
