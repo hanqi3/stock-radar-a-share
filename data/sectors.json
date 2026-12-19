@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T18:48:34.545Z",
+  "generatedAt": "2026-12-19T10:36:30.261Z",
   "source": "sina",
   "sourceLabel": "Sina Finance market centre node tree",
   "sourceUrl": "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodes",
@@ -2928,7 +2928,7 @@
     {
       "id": "sw_qc",
       "name": "汽车",
-      "count": 327,
+      "count": 328,
       "members": [
         "000030",
         "000338",
@@ -3230,6 +3230,7 @@
         "920059",
         "920079",
         "920086",
+        "920097",
         "920106",
         "920136",
         "920146",
@@ -48821,6 +48822,12 @@
     "920096": {
       "industries": [
         "sw_jxsb"
+      ],
+      "concepts": []
+    },
+    "920097": {
+      "industries": [
+        "sw_qc"
       ],
       "concepts": []
     },

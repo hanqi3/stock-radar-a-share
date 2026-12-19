@@ -1,88 +1,88 @@
 {
- "date": "2026-12-17",
- "generatedAt": "2026-12-17T11:19:50.496Z",
- "limitUpCount": 53,
- "limitDownCount": 36,
- "advancers": 2725,
- "decliners": 2613,
+ "date": "2026-12-19",
+ "generatedAt": "2026-12-19T10:44:23.769Z",
+ "limitUpCount": 64,
+ "limitDownCount": 27,
+ "advancers": 1631,
+ "decliners": 3725,
  "items": [
   {
-   "code": "920876",
-   "name": "慧为智能",
-   "changePct": 30,
-   "anomalyScore": 99.23,
-   "trendScore": 95.63,
-   "signalType": "涨停"
+   "code": "920097",
+   "name": "N泓毅股份",
+   "changePct": 22.24,
+   "anomalyScore": 98.68,
+   "trendScore": 15.88,
+   "signalType": "涨停附近"
   },
   {
-   "code": "300638",
-   "name": "广和通",
+   "code": "300518",
+   "name": "新迅达",
    "changePct": 19.99,
-   "anomalyScore": 97.95,
-   "trendScore": 94.02,
+   "anomalyScore": 98.3,
+   "trendScore": 85.87,
    "signalType": "涨停"
   },
   {
-   "code": "600156",
-   "name": "华升股份",
-   "changePct": -8.52,
-   "anomalyScore": 97.55,
-   "trendScore": 2.54,
-   "signalType": "跌停附近"
-  },
-  {
-   "code": "300608",
-   "name": "思特奇",
-   "changePct": 20,
-   "anomalyScore": 97.55,
-   "trendScore": 97.11,
-   "signalType": "涨停"
-  },
-  {
-   "code": "301210",
-   "name": "金杨精密",
-   "changePct": 19.99,
-   "anomalyScore": 97.42,
-   "trendScore": 98.01,
-   "signalType": "涨停"
-  },
-  {
-   "code": "300068",
-   "name": "ST南都",
-   "changePct": -20.11,
-   "anomalyScore": 97.27,
-   "trendScore": 1.25,
+   "code": "002630",
+   "name": "*ST华西",
+   "changePct": -10.11,
+   "anomalyScore": 97.71,
+   "trendScore": 1.16,
    "signalType": "跌停"
   },
   {
    "code": "688210",
    "name": "统联精密",
-   "changePct": 15.54,
-   "anomalyScore": 97.19,
-   "trendScore": 93.69,
-   "signalType": "涨停附近"
+   "changePct": 7.13,
+   "anomalyScore": 96.99,
+   "trendScore": 96.26,
+   "signalType": "强势拉升"
   },
   {
-   "code": "300421",
-   "name": "力星股份",
-   "changePct": 7.92,
-   "anomalyScore": 96.68,
-   "trendScore": 93.73,
+   "code": "000586",
+   "name": "汇源通信",
+   "changePct": 10.04,
+   "anomalyScore": 96.98,
+   "trendScore": 91.16,
+   "signalType": "涨停"
+  },
+  {
+   "code": "300056",
+   "name": "中创环保",
+   "changePct": 20.03,
+   "anomalyScore": 96.82,
+   "trendScore": 82.29,
+   "signalType": "涨停"
+  },
+  {
+   "code": "300050",
+   "name": "世纪鼎利",
+   "changePct": 10.64,
+   "anomalyScore": 96.7,
+   "trendScore": 80.53,
    "signalType": "强势拉升"
+  },
+  {
+   "code": "920575",
+   "name": "*ST康乐",
+   "changePct": -23.9,
+   "anomalyScore": 96.51,
+   "trendScore": 2.74,
+   "signalType": "跌停附近"
   }
  ],
  "watch": [],
  "previous": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "codes": [
-   "300508",
-   "603778",
-   "300027",
+   "920876",
+   "300638",
+   "600156",
    "300608",
-   "002467",
-   "603119",
-   "688360",
-   "300977"
+   "301210",
+   "300068",
+   "688210",
+   "300421"
   ]
  }
 }
