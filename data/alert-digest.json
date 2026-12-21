@@ -1,79 +1,79 @@
 {
- "date": "2026-12-20",
- "generatedAt": "2026-12-20T10:28:34.371Z",
- "limitUpCount": 64,
- "limitDownCount": 27,
- "advancers": 1631,
- "decliners": 3725,
+ "date": "2026-12-21",
+ "generatedAt": "2026-12-21T12:21:17.593Z",
+ "limitUpCount": 107,
+ "limitDownCount": 20,
+ "advancers": 4713,
+ "decliners": 777,
  "items": [
   {
-   "code": "920097",
-   "name": "N泓毅股份",
-   "changePct": 22.24,
-   "anomalyScore": 98.68,
-   "trendScore": 15.88,
+   "code": "300921",
+   "name": "南凌科技",
+   "changePct": 20.03,
+   "anomalyScore": 98.66,
+   "trendScore": 92.84,
+   "signalType": "涨停"
+  },
+  {
+   "code": "002045",
+   "name": "国光电器",
+   "changePct": 10.03,
+   "anomalyScore": 98.14,
+   "trendScore": 98.98,
+   "signalType": "涨停"
+  },
+  {
+   "code": "920953",
+   "name": "国子软件",
+   "changePct": 22.91,
+   "anomalyScore": 98.01,
+   "trendScore": 93.51,
    "signalType": "涨停附近"
   },
   {
-   "code": "300518",
-   "name": "新迅达",
-   "changePct": 19.99,
-   "anomalyScore": 98.3,
-   "trendScore": 85.87,
+   "code": "688435",
+   "name": "英方软件",
+   "changePct": 16.31,
+   "anomalyScore": 97.85,
+   "trendScore": 96.27,
+   "signalType": "涨停附近"
+  },
+  {
+   "code": "300465",
+   "name": "高伟达",
+   "changePct": 20.04,
+   "anomalyScore": 97.34,
+   "trendScore": 91.67,
    "signalType": "涨停"
   },
   {
-   "code": "002630",
-   "name": "*ST华西",
-   "changePct": -10.11,
-   "anomalyScore": 97.71,
-   "trendScore": 1.16,
-   "signalType": "跌停"
-  },
-  {
-   "code": "688210",
-   "name": "统联精密",
-   "changePct": 7.13,
-   "anomalyScore": 96.99,
-   "trendScore": 96.26,
-   "signalType": "强势拉升"
-  },
-  {
-   "code": "000586",
-   "name": "汇源通信",
-   "changePct": 10.04,
-   "anomalyScore": 96.98,
-   "trendScore": 91.16,
+   "code": "300229",
+   "name": "拓尔思",
+   "changePct": 20,
+   "anomalyScore": 97.01,
+   "trendScore": 92.9,
    "signalType": "涨停"
   },
   {
-   "code": "300056",
-   "name": "中创环保",
-   "changePct": 20.03,
-   "anomalyScore": 96.82,
-   "trendScore": 82.29,
-   "signalType": "涨停"
+   "code": "300100",
+   "name": "双林股份",
+   "changePct": 14.26,
+   "anomalyScore": 96.39,
+   "trendScore": 98,
+   "signalType": "涨停附近"
   },
   {
-   "code": "300050",
-   "name": "世纪鼎利",
-   "changePct": 10.64,
-   "anomalyScore": 96.7,
-   "trendScore": 80.53,
-   "signalType": "强势拉升"
-  },
-  {
-   "code": "920575",
-   "name": "*ST康乐",
-   "changePct": -23.9,
-   "anomalyScore": 96.51,
-   "trendScore": 2.74,
-   "signalType": "跌停附近"
+   "code": "688556",
+   "name": "高测股份",
+   "changePct": 14.87,
+   "anomalyScore": 95.78,
+   "trendScore": 89.13,
+   "signalType": "涨停附近"
   }
  ],
  "watch": [],
  "previous": {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "codes": [
    "920097",
    "300518",
