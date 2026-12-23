@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "generatedAt": "2026-12-23T11:53:20.680Z",
+ "generatedAt": "2026-12-23T16:03:29.565Z",
  "limitUpCount": 39,
  "limitDownCount": 46,
  "advancers": 717,
@@ -11,7 +11,7 @@
    "name": "N优邦科技",
    "changePct": 194.94,
    "anomalyScore": 100,
-   "trendScore": 26.89,
+   "trendScore": 26.9,
    "signalType": "涨停"
   },
   {
@@ -51,14 +51,14 @@
    "name": "奥普光电",
    "changePct": 9.8,
    "anomalyScore": 97.44,
-   "trendScore": 97.68,
+   "trendScore": 97.67,
    "signalType": "涨停附近"
   },
   {
    "code": "301655",
    "name": "绿控传动",
    "changePct": 19.98,
-   "anomalyScore": 97.21,
+   "anomalyScore": 97.2,
    "trendScore": 92.48,
    "signalType": "涨停"
   },
