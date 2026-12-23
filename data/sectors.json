@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T20:08:48.591Z",
+  "generatedAt": "2026-12-23T11:45:21.168Z",
   "source": "sina",
   "sourceLabel": "Sina Finance market centre node tree",
   "sourceUrl": "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodes",
@@ -635,7 +635,7 @@
     {
       "id": "sw_dz",
       "name": "电子",
-      "count": 521,
+      "count": 522,
       "members": [
         "000020",
         "000021",
@@ -895,6 +895,7 @@
         "301628",
         "301629",
         "301630",
+        "301639",
         "301660",
         "301666",
         "301678",
@@ -28424,6 +28425,12 @@
     "301638": {
       "industries": [
         "sw_jsj"
+      ],
+      "concepts": []
+    },
+    "301639": {
+      "industries": [
+        "sw_dz"
       ],
       "concepts": []
     },
@@ -65424,5 +65431,5 @@
       ]
     }
   },
-  "notes": "Industries are the Sina 申万行业 (sw_*) board family (all 31 kept even when empty); concepts are gn_* boards (chgn_* only with --include-hot-concepts). count is the deduplicated member count; membership maps each 6-digit code to its board ids. A board with count 0 is still listed in Sina's node tree but reports no members (retired id)."
+  "notes": "Industries are the Sina 申万行业 (sw_*) board family (all 31 kept even when empty); concepts are gn_* boards (chgn_* only with --include-hot-concepts). count is the deduplicated member count; membership maps each 6-digit code to its board ids. A board with count 0 is still listed in Sina's node tree but reports no members (retired id). 2 request(s) failed and those boards may be short of members: gn_4Ggn, gn_wgg"
 }

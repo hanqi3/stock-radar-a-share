@@ -1,88 +1,88 @@
 {
- "date": "2026-12-22",
- "generatedAt": "2026-12-22T12:06:26.273Z",
- "limitUpCount": 44,
- "limitDownCount": 31,
- "advancers": 1080,
- "decliners": 4404,
+ "date": "2026-12-23",
+ "generatedAt": "2026-12-23T11:53:20.680Z",
+ "limitUpCount": 39,
+ "limitDownCount": 46,
+ "advancers": 717,
+ "decliners": 4814,
  "items": [
+  {
+   "code": "301639",
+   "name": "N优邦科技",
+   "changePct": 194.94,
+   "anomalyScore": 100,
+   "trendScore": 26.89,
+   "signalType": "涨停"
+  },
   {
    "code": "301259",
    "name": "艾布鲁",
-   "changePct": -10.03,
-   "anomalyScore": 97.87,
-   "trendScore": 0.81,
-   "signalType": "快速回撤"
-  },
-  {
-   "code": "002045",
-   "name": "国光电器",
-   "changePct": -9.99,
-   "anomalyScore": 97.65,
-   "trendScore": 98.78,
-   "signalType": "跌停"
+   "changePct": -18.06,
+   "anomalyScore": 98.91,
+   "trendScore": 0.71,
+   "signalType": "跌停附近"
   },
   {
    "code": "688130",
    "name": "*ST晶华",
-   "changePct": -8.55,
-   "anomalyScore": 97.31,
-   "trendScore": 0.18,
+   "changePct": -20.09,
+   "anomalyScore": 98.44,
+   "trendScore": 0.26,
+   "signalType": "跌停"
+  },
+  {
+   "code": "920575",
+   "name": "*ST康乐",
+   "changePct": -17.93,
+   "anomalyScore": 98.28,
+   "trendScore": 0.8,
    "signalType": "快速回撤"
   },
   {
-   "code": "688435",
-   "name": "英方软件",
-   "changePct": 9.72,
-   "anomalyScore": 97,
-   "trendScore": 98.46,
-   "signalType": "强势拉升"
+   "code": "300056",
+   "name": "中创环保",
+   "changePct": 19.96,
+   "anomalyScore": 98.18,
+   "trendScore": 98.43,
+   "signalType": "涨停"
+  },
+  {
+   "code": "002338",
+   "name": "奥普光电",
+   "changePct": 9.8,
+   "anomalyScore": 97.44,
+   "trendScore": 97.68,
+   "signalType": "涨停附近"
+  },
+  {
+   "code": "301655",
+   "name": "绿控传动",
+   "changePct": 19.98,
+   "anomalyScore": 97.21,
+   "trendScore": 92.48,
+   "signalType": "涨停"
   },
   {
    "code": "002368",
    "name": "太极股份",
-   "changePct": 8.38,
-   "anomalyScore": 96.91,
-   "trendScore": 98.79,
-   "signalType": "涨停附近"
-  },
-  {
-   "code": "301368",
-   "name": "丰立智能",
-   "changePct": 11.34,
-   "anomalyScore": 96.79,
-   "trendScore": 98.7,
-   "signalType": "强势拉升"
-  },
-  {
-   "code": "300320",
-   "name": "海达股份",
-   "changePct": 14.03,
-   "anomalyScore": 96.61,
-   "trendScore": 94.14,
-   "signalType": "涨停附近"
-  },
-  {
-   "code": "688215",
-   "name": "瑞晟智能",
-   "changePct": 14.51,
-   "anomalyScore": 96.08,
-   "trendScore": 96.38,
+   "changePct": 7.56,
+   "anomalyScore": 96.73,
+   "trendScore": 99.46,
    "signalType": "涨停附近"
   }
  ],
  "watch": [],
  "previous": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "codes": [
-   "300921",
+   "301259",
    "002045",
-   "920953",
+   "688130",
    "688435",
-   "300465",
-   "300229",
-   "300100",
-   "688556"
+   "002368",
+   "301368",
+   "300320",
+   "688215"
   ]
  }
 }
