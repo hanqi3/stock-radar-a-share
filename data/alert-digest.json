@@ -1,88 +1,88 @@
 {
- "date": "2026-12-23",
- "generatedAt": "2026-12-23T19:53:59.969Z",
- "limitUpCount": 39,
- "limitDownCount": 46,
- "advancers": 717,
- "decliners": 4814,
+ "date": "2026-12-24",
+ "generatedAt": "2026-12-24T11:59:15.759Z",
+ "limitUpCount": 67,
+ "limitDownCount": 38,
+ "advancers": 2943,
+ "decliners": 2382,
  "items": [
   {
    "code": "301639",
-   "name": "N优邦科技",
-   "changePct": 194.94,
-   "anomalyScore": 100,
-   "trendScore": 26.89,
-   "signalType": "涨停"
-  },
-  {
-   "code": "301259",
-   "name": "艾布鲁",
-   "changePct": -18.06,
-   "anomalyScore": 98.91,
-   "trendScore": 0.71,
-   "signalType": "跌停附近"
-  },
-  {
-   "code": "688130",
-   "name": "*ST晶华",
-   "changePct": -20.09,
-   "anomalyScore": 98.44,
-   "trendScore": 0.26,
+   "name": "C优邦科技",
+   "changePct": -22.72,
+   "anomalyScore": 99.73,
+   "trendScore": 1.47,
    "signalType": "跌停"
   },
   {
-   "code": "920575",
-   "name": "*ST康乐",
-   "changePct": -17.93,
-   "anomalyScore": 98.28,
-   "trendScore": 0.8,
-   "signalType": "快速回撤"
-  },
-  {
-   "code": "300056",
-   "name": "中创环保",
-   "changePct": 19.96,
-   "anomalyScore": 98.18,
-   "trendScore": 98.43,
-   "signalType": "涨停"
-  },
-  {
-   "code": "002338",
-   "name": "奥普光电",
-   "changePct": 9.8,
-   "anomalyScore": 97.44,
-   "trendScore": 97.68,
+   "code": "920906",
+   "name": "舜宇精工",
+   "changePct": 28.32,
+   "anomalyScore": 99.03,
+   "trendScore": 97.35,
    "signalType": "涨停附近"
   },
   {
-   "code": "301655",
-   "name": "绿控传动",
-   "changePct": 19.98,
-   "anomalyScore": 97.21,
-   "trendScore": 92.48,
+   "code": "301160",
+   "name": "翔楼新材",
+   "changePct": 20,
+   "anomalyScore": 98.25,
+   "trendScore": 90,
    "signalType": "涨停"
   },
   {
-   "code": "002368",
-   "name": "太极股份",
-   "changePct": 7.56,
-   "anomalyScore": 96.73,
-   "trendScore": 99.46,
+   "code": "300488",
+   "name": "恒锋工具",
+   "changePct": 19.16,
+   "anomalyScore": 97.95,
+   "trendScore": 99.16,
+   "signalType": "涨停附近"
+  },
+  {
+   "code": "000573",
+   "name": "粤宏远A",
+   "changePct": 9.04,
+   "anomalyScore": 97.82,
+   "trendScore": 99.15,
+   "signalType": "涨停附近"
+  },
+  {
+   "code": "301550",
+   "name": "斯菱智驱",
+   "changePct": 20,
+   "anomalyScore": 97.8,
+   "trendScore": 97.54,
+   "signalType": "涨停"
+  },
+  {
+   "code": "300953",
+   "name": "震裕科技",
+   "changePct": 17.88,
+   "anomalyScore": 97.73,
+   "trendScore": 97.84,
+   "signalType": "涨停附近"
+  },
+  {
+   "code": "300674",
+   "name": "宇信科技",
+   "changePct": 15.52,
+   "anomalyScore": 97.66,
+   "trendScore": 99.38,
    "signalType": "涨停附近"
   }
  ],
  "watch": [],
  "previous": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "codes": [
+   "301639",
    "301259",
-   "002045",
    "688130",
-   "688435",
-   "002368",
-   "301368",
-   "300320",
-   "688215"
+   "920575",
+   "300056",
+   "002338",
+   "301655",
+   "002368"
   ]
  }
 }
