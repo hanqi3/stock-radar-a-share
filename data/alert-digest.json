@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "generatedAt": "2026-12-24T11:59:15.759Z",
+ "generatedAt": "2026-12-24T15:56:58.984Z",
  "limitUpCount": 67,
  "limitDownCount": 38,
  "advancers": 2943,
@@ -59,7 +59,7 @@
    "name": "震裕科技",
    "changePct": 17.88,
    "anomalyScore": 97.73,
-   "trendScore": 97.84,
+   "trendScore": 97.83,
    "signalType": "涨停附近"
   },
   {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:53:55.184Z",
+  "generatedAt": "2026-12-24T15:51:38.808Z",
   "source": "sina-hq",
   "count": 44,
   "note": "Overseas benchmarks and commodities quoted by Sina hq.sinajs.cn.",
@@ -12,7 +12,7 @@
       "price": 3583.72,
       "change": 5.1,
       "changePct": 0.14,
-      "updatedAt": "2026-12-24T11:53:56.729Z"
+      "updatedAt": "2026-12-24T15:51:39.424Z"
     },
     {
       "symbol": "s_sz399001",
@@ -22,7 +22,7 @@
       "price": 10478.06,
       "change": 40.77,
       "changePct": 0.39,
-      "updatedAt": "2026-12-24T11:53:56.729Z"
+      "updatedAt": "2026-12-24T15:51:39.424Z"
     },
     {
       "symbol": "s_sz399006",
@@ -32,7 +32,7 @@
       "price": 2238.04,
       "change": 10.72,
       "changePct": 0.48,
-      "updatedAt": "2026-12-24T11:53:56.729Z"
+      "updatedAt": "2026-12-24T15:51:39.424Z"
     },
     {
       "symbol": "s_sh000688",
@@ -42,7 +42,7 @@
       "price": 1263.06,
       "change": 16.85,
       "changePct": 1.35,
-      "updatedAt": "2026-12-24T11:53:56.729Z"
+      "updatedAt": "2026-12-24T15:51:39.424Z"
     },
     {
       "symbol": "s_sh000300",
@@ -52,7 +52,7 @@
       "price": 3929.5,
       "change": 0.05,
       "changePct": 0,
-      "updatedAt": "2026-12-24T11:53:56.729Z"
+      "updatedAt": "2026-12-24T15:51:39.424Z"
     },
     {
       "symbol": "s_sh000016",
@@ -62,7 +62,7 @@
       "price": 2759.22,
       "change": -5.42,
       "changePct": -0.2,
-      "updatedAt": "2026-12-24T11:53:56.729Z"
+      "updatedAt": "2026-12-24T15:51:39.424Z"
     },
     {
       "symbol": "s_sz399905",
@@ -72,7 +72,7 @@
       "price": 6411.65,
       "change": 34.95,
       "changePct": 0.55,
-      "updatedAt": "2026-12-24T11:53:56.729Z"
+      "updatedAt": "2026-12-24T15:51:39.424Z"
     },
     {
       "symbol": "s_bj899050",
@@ -82,97 +82,97 @@
       "price": 796.15,
       "change": 14.33,
       "changePct": 1.83,
-      "updatedAt": "2026-12-24T11:53:56.729Z"
+      "updatedAt": "2026-12-24T15:51:39.424Z"
     },
     {
       "symbol": "gb_dji",
       "name": "道琼斯",
       "group": "美洲",
       "digits": 2,
-      "price": 50106.46,
-      "change": 325.23,
-      "changePct": 0.65,
-      "updatedAt": "2026-12-23T21:35:25.000Z"
+      "price": 50509.82,
+      "change": 403.36,
+      "changePct": 0.81,
+      "updatedAt": "2026-12-24T15:51:27.000Z"
     },
     {
       "symbol": "gb_ixic",
       "name": "纳斯达克",
       "group": "美洲",
       "digits": 2,
-      "price": 25028.96,
-      "change": 282.98,
-      "changePct": 1.14,
-      "updatedAt": "2026-12-24T01:17:03.000Z"
+      "price": 25226.57,
+      "change": 197.6,
+      "changePct": 0.79,
+      "updatedAt": "2026-12-24T15:51:36.000Z"
     },
     {
       "symbol": "gb_inx",
       "name": "标普500",
       "group": "美洲",
       "digits": 2,
-      "price": 7378.44,
-      "change": 60.37,
-      "changePct": 0.82,
-      "updatedAt": "2026-12-23T21:31:44.000Z"
+      "price": 7431.22,
+      "change": 52.78,
+      "changePct": 0.72,
+      "updatedAt": "2026-12-24T15:51:27.000Z"
     },
     {
       "symbol": "gb_ndx",
       "name": "纳斯达克100",
       "group": "美洲",
       "digits": 2,
-      "price": 27865.04,
-      "change": 336.79,
-      "changePct": 1.22,
-      "updatedAt": "2026-12-24T01:17:11.000Z"
+      "price": 28084.63,
+      "change": 219.59,
+      "changePct": 0.79,
+      "updatedAt": "2026-12-24T15:51:36.000Z"
     },
     {
       "symbol": "gb_sox",
       "name": "费城半导体",
       "group": "美洲",
       "digits": 2,
-      "price": 9831.26,
-      "change": 168.63,
-      "changePct": 1.75,
-      "updatedAt": "2026-12-24T01:18:34.000Z"
+      "price": 9842.4,
+      "change": 11.13,
+      "changePct": 0.11,
+      "updatedAt": "2026-12-24T15:51:36.000Z"
     },
     {
       "symbol": "gb_nvda",
       "name": "英伟达",
       "group": "美股龙头",
       "digits": 2,
-      "price": 140.81,
-      "change": 5.88,
-      "changePct": 4.36,
-      "updatedAt": "2026-12-24T11:53:53.000Z"
+      "price": 142.41,
+      "change": 1.59,
+      "changePct": 1.13,
+      "updatedAt": "2026-12-24T15:51:36.000Z"
     },
     {
       "symbol": "gb_aapl",
       "name": "苹果",
       "group": "美股龙头",
       "digits": 2,
-      "price": 342.43,
-      "change": 0.89,
-      "changePct": 0.26,
-      "updatedAt": "2026-12-24T11:52:33.000Z"
+      "price": 344.69,
+      "change": 2.26,
+      "changePct": 0.66,
+      "updatedAt": "2026-12-24T15:51:36.000Z"
     },
     {
       "symbol": "gb_tsm",
       "name": "台积电",
       "group": "美股龙头",
       "digits": 2,
-      "price": 349.85,
-      "change": 2.76,
-      "changePct": 0.8,
-      "updatedAt": "2026-12-24T11:53:27.000Z"
+      "price": 350.56,
+      "change": 0.71,
+      "changePct": 0.2,
+      "updatedAt": "2026-12-24T15:51:36.000Z"
     },
     {
       "symbol": "gb_baba",
       "name": "阿里巴巴",
       "group": "美股龙头",
       "digits": 2,
-      "price": 85.12,
-      "change": 0.47,
-      "changePct": 0.56,
-      "updatedAt": "2026-12-24T11:53:51.000Z"
+      "price": 85.83,
+      "change": 0.71,
+      "changePct": 0.83,
+      "updatedAt": "2026-12-24T15:51:35.000Z"
     },
     {
       "symbol": "int_nikkei",
@@ -182,7 +182,7 @@
       "price": 44946.64,
       "change": -408.35,
       "changePct": -0.9,
-      "updatedAt": "2026-12-24T11:53:56.729Z"
+      "updatedAt": "2026-12-24T15:51:39.424Z"
     },
     {
       "symbol": "rt_hkHSI",
@@ -212,47 +212,47 @@
       "price": 9284.83,
       "change": 70.85,
       "changePct": 0.77,
-      "updatedAt": "2026-12-24T11:53:56.729Z"
+      "updatedAt": "2026-12-24T15:51:39.424Z"
     },
     {
       "symbol": "hf_CHA50CFD",
       "name": "富时中国A50期货",
       "group": "亚太欧洲",
       "digits": 2,
-      "price": 12692.55,
-      "change": 2.55,
-      "changePct": 0.02,
-      "updatedAt": "2026-12-24T11:53:24.000Z"
+      "price": 12711.8,
+      "change": 21.8,
+      "changePct": 0.17,
+      "updatedAt": "2026-12-24T15:51:38.000Z"
     },
     {
       "symbol": "DINIW",
       "name": "美元指数",
       "group": "外汇",
       "digits": 3,
-      "price": 106.247,
-      "change": -0.08,
-      "changePct": -0.08,
-      "updatedAt": "2026-12-24T11:53:50.000Z"
+      "price": 106.071,
+      "change": -0.257,
+      "changePct": -0.24,
+      "updatedAt": "2026-12-24T15:51:34.000Z"
     },
     {
       "symbol": "fx_susdcnh",
       "name": "离岸人民币",
       "group": "外汇",
       "digits": 4,
-      "price": 6.6829,
-      "change": -0.0251,
-      "changePct": -0.37,
-      "updatedAt": "2026-12-24T11:53:50.000Z"
+      "price": 6.6805,
+      "change": -0.0275,
+      "changePct": -0.41,
+      "updatedAt": "2026-12-24T15:51:30.000Z"
     },
     {
       "symbol": "fx_susdcny",
       "name": "在岸人民币",
       "group": "外汇",
       "digits": 4,
-      "price": 6.6786,
-      "change": -0.0254,
+      "price": 6.6785,
+      "change": -0.0255,
       "changePct": -0.38,
-      "updatedAt": "2026-12-24T11:53:01.000Z"
+      "updatedAt": "2026-12-24T15:51:01.000Z"
     },
     {
       "symbol": "fx_susdjpy",
@@ -262,187 +262,187 @@
       "price": 161.96,
       "change": 0.13,
       "changePct": 0.08,
-      "updatedAt": "2026-12-24T11:53:49.000Z"
+      "updatedAt": "2026-12-24T15:51:31.000Z"
     },
     {
       "symbol": "fx_seurcnh",
       "name": "欧元离岸人民币",
       "group": "外汇",
       "digits": 4,
-      "price": 7.1385,
-      "change": -0.0216,
-      "changePct": -0.3,
-      "updatedAt": "2026-12-24T11:53:51.000Z"
+      "price": 7.1523,
+      "change": -0.0078,
+      "changePct": -0.1,
+      "updatedAt": "2026-12-24T15:51:31.000Z"
     },
     {
       "symbol": "fx_sgbpusd",
       "name": "英镑美元",
       "group": "外汇",
       "digits": 4,
-      "price": 1.2777,
-      "change": 0.0027,
-      "changePct": 0.21,
-      "updatedAt": "2026-12-24T11:53:51.000Z"
+      "price": 1.2797,
+      "change": 0.0047,
+      "changePct": 0.37,
+      "updatedAt": "2026-12-24T15:51:32.000Z"
     },
     {
       "symbol": "fx_saudcnh",
       "name": "澳元离岸人民币",
       "group": "外汇",
       "digits": 4,
-      "price": 4.3554,
-      "change": -0.0114,
-      "changePct": -0.26,
-      "updatedAt": "2026-12-24T11:52:59.000Z"
+      "price": 4.3592,
+      "change": -0.0076,
+      "changePct": -0.17,
+      "updatedAt": "2026-12-24T15:51:01.000Z"
     },
     {
       "symbol": "fx_susdchf",
       "name": "美元瑞郎",
       "group": "外汇",
       "digits": 4,
-      "price": 0.865,
-      "change": 0.0001,
-      "changePct": 0.01,
-      "updatedAt": "2026-12-24T11:53:49.000Z"
+      "price": 0.862,
+      "change": -0.0029,
+      "changePct": -0.34,
+      "updatedAt": "2026-12-24T15:51:32.000Z"
     },
     {
       "symbol": "fx_susdhkd",
       "name": "美元港元",
       "group": "外汇",
       "digits": 4,
-      "price": 7.8379,
-      "change": 0.0029,
-      "changePct": 0.04,
-      "updatedAt": "2026-12-24T11:53:50.000Z"
+      "price": 7.8387,
+      "change": 0.0037,
+      "changePct": 0.05,
+      "updatedAt": "2026-12-24T15:51:21.000Z"
     },
     {
       "symbol": "fx_susdkrw",
       "name": "美元韩元",
       "group": "外汇",
       "digits": 2,
-      "price": 1333.45,
-      "change": -4.1,
-      "changePct": -0.31,
-      "updatedAt": "2026-12-24T11:53:43.000Z"
+      "price": 1334.13,
+      "change": -3.42,
+      "changePct": -0.26,
+      "updatedAt": "2026-12-24T15:51:22.000Z"
     },
     {
       "symbol": "hf_GC",
       "name": "纽约黄金",
       "group": "商品",
       "digits": 2,
-      "price": 3660.33,
-      "change": 41.73,
-      "changePct": 1.15,
-      "updatedAt": "2026-12-24T11:53:54.000Z"
+      "price": 3653.57,
+      "change": 34.97,
+      "changePct": 0.97,
+      "updatedAt": "2026-12-24T15:51:35.000Z"
     },
     {
       "symbol": "hf_SI",
       "name": "纽约白银",
       "group": "商品",
       "digits": 2,
-      "price": 42.63,
-      "change": 0.82,
-      "changePct": 1.97,
-      "updatedAt": "2026-12-24T11:53:45.000Z"
+      "price": 42.79,
+      "change": 0.98,
+      "changePct": 2.34,
+      "updatedAt": "2026-12-24T15:51:36.000Z"
     },
     {
       "symbol": "hf_CL",
       "name": "纽约原油",
       "group": "商品",
       "digits": 2,
-      "price": 81.15,
-      "change": -0.14,
-      "changePct": -0.17,
-      "updatedAt": "2026-12-24T11:53:54.000Z"
+      "price": 80.9,
+      "change": -0.39,
+      "changePct": -0.48,
+      "updatedAt": "2026-12-24T15:51:38.000Z"
     },
     {
       "symbol": "hf_OIL",
       "name": "布伦特原油",
       "group": "商品",
       "digits": 2,
-      "price": 88.37,
-      "change": -0.08,
-      "changePct": -0.09,
-      "updatedAt": "2026-12-24T11:53:54.000Z"
+      "price": 88.07,
+      "change": -0.38,
+      "changePct": -0.43,
+      "updatedAt": "2026-12-24T15:51:35.000Z"
     },
     {
       "symbol": "hf_HG",
       "name": "美铜",
       "group": "商品",
       "digits": 2,
-      "price": 551.42,
-      "change": 4.27,
-      "changePct": 0.78,
-      "updatedAt": "2026-12-24T11:53:44.000Z"
+      "price": 552.33,
+      "change": 5.18,
+      "changePct": 0.95,
+      "updatedAt": "2026-12-24T15:51:37.000Z"
     },
     {
       "symbol": "hf_CAD",
       "name": "伦铜",
       "group": "商品",
       "digits": 2,
-      "price": 12016.74,
-      "change": 117.24,
-      "changePct": 0.99,
-      "updatedAt": "2026-12-24T11:53:20.000Z"
+      "price": 12028.57,
+      "change": -32.43,
+      "changePct": -0.27,
+      "updatedAt": "2026-12-24T15:51:07.000Z"
     },
     {
       "symbol": "hf_AHD",
       "name": "伦铝",
       "group": "商品",
       "digits": 2,
-      "price": 2637.92,
-      "change": 15.42,
-      "changePct": 0.59,
-      "updatedAt": "2026-12-24T11:53:40.000Z"
+      "price": 2602.45,
+      "change": -1.05,
+      "changePct": -0.04,
+      "updatedAt": "2026-12-24T15:51:26.000Z"
     },
     {
       "symbol": "hf_NG",
       "name": "美国天然气",
       "group": "商品",
       "digits": 3,
-      "price": 2.344,
-      "change": -0.026,
-      "changePct": -1.1,
-      "updatedAt": "2026-12-24T11:53:17.000Z"
+      "price": 2.339,
+      "change": -0.031,
+      "changePct": -1.31,
+      "updatedAt": "2026-12-24T15:51:38.000Z"
     },
     {
       "symbol": "hf_S",
       "name": "美国大豆",
       "group": "商品",
       "digits": 2,
-      "price": 1282.81,
-      "change": -1.44,
-      "changePct": -0.11,
-      "updatedAt": "2026-12-24T11:53:52.000Z"
+      "price": 1281.72,
+      "change": -2.53,
+      "changePct": -0.2,
+      "updatedAt": "2026-12-24T15:51:13.000Z"
     },
     {
       "symbol": "hf_C",
       "name": "美国玉米",
       "group": "商品",
       "digits": 2,
-      "price": 446.72,
-      "change": -0.28,
-      "changePct": -0.06,
-      "updatedAt": "2026-12-24T11:53:55.000Z"
+      "price": 447.12,
+      "change": 0.12,
+      "changePct": 0.03,
+      "updatedAt": "2026-12-24T15:51:38.000Z"
     },
     {
       "symbol": "hf_W",
       "name": "美国小麦",
       "group": "商品",
       "digits": 2,
-      "price": 552.63,
-      "change": -0.62,
-      "changePct": -0.11,
-      "updatedAt": "2026-12-24T11:52:40.000Z"
+      "price": 551.27,
+      "change": -1.98,
+      "changePct": -0.36,
+      "updatedAt": "2026-12-24T15:51:20.000Z"
     },
     {
       "symbol": "hf_CT",
       "name": "美国棉花",
       "group": "商品",
       "digits": 2,
-      "price": 89,
-      "change": -0.45,
-      "changePct": -0.5,
-      "updatedAt": "2026-12-24T11:53:48.000Z"
+      "price": 88.87,
+      "change": -0.58,
+      "changePct": -0.65,
+      "updatedAt": "2026-12-24T15:51:20.000Z"
     }
   ]
 }
