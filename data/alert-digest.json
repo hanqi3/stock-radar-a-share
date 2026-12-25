@@ -1,88 +1,88 @@
 {
- "date": "2026-12-24",
- "generatedAt": "2026-12-24T15:56:58.984Z",
- "limitUpCount": 67,
- "limitDownCount": 38,
- "advancers": 2943,
- "decliners": 2382,
+ "date": "2026-12-25",
+ "generatedAt": "2026-12-25T11:52:17.253Z",
+ "limitUpCount": 32,
+ "limitDownCount": 119,
+ "advancers": 734,
+ "decliners": 4788,
  "items": [
   {
-   "code": "301639",
-   "name": "C优邦科技",
-   "changePct": -22.72,
-   "anomalyScore": 99.73,
-   "trendScore": 1.47,
-   "signalType": "跌停"
-  },
-  {
-   "code": "920906",
-   "name": "舜宇精工",
-   "changePct": 28.32,
-   "anomalyScore": 99.03,
-   "trendScore": 97.35,
-   "signalType": "涨停附近"
-  },
-  {
-   "code": "301160",
-   "name": "翔楼新材",
-   "changePct": 20,
-   "anomalyScore": 98.25,
-   "trendScore": 90,
+   "code": "688815",
+   "name": "N羲禾科技",
+   "changePct": 197.07,
+   "anomalyScore": 100,
+   "trendScore": 51.2,
    "signalType": "涨停"
   },
   {
-   "code": "300488",
-   "name": "恒锋工具",
-   "changePct": 19.16,
-   "anomalyScore": 97.95,
-   "trendScore": 99.16,
-   "signalType": "涨停附近"
-  },
-  {
-   "code": "000573",
-   "name": "粤宏远A",
-   "changePct": 9.04,
-   "anomalyScore": 97.82,
-   "trendScore": 99.15,
-   "signalType": "涨停附近"
-  },
-  {
-   "code": "301550",
-   "name": "斯菱智驱",
-   "changePct": 20,
-   "anomalyScore": 97.8,
-   "trendScore": 97.54,
+   "code": "002104",
+   "name": "恒宝股份",
+   "changePct": 9.99,
+   "anomalyScore": 97.87,
+   "trendScore": 98.72,
    "signalType": "涨停"
   },
   {
-   "code": "300953",
-   "name": "震裕科技",
-   "changePct": 17.88,
-   "anomalyScore": 97.73,
-   "trendScore": 97.83,
+   "code": "603221",
+   "name": "爱丽家居",
+   "changePct": 10.02,
+   "anomalyScore": 97.72,
+   "trendScore": 82.09,
+   "signalType": "涨停"
+  },
+  {
+   "code": "300340",
+   "name": "科恒股份",
+   "changePct": 20.03,
+   "anomalyScore": 97.52,
+   "trendScore": 93.04,
+   "signalType": "涨停"
+  },
+  {
+   "code": "001326",
+   "name": "联域股份",
+   "changePct": 9.74,
+   "anomalyScore": 96.72,
+   "trendScore": 82.81,
    "signalType": "涨停附近"
   },
   {
-   "code": "300674",
-   "name": "宇信科技",
-   "changePct": 15.52,
-   "anomalyScore": 97.66,
-   "trendScore": 99.38,
+   "code": "000985",
+   "name": "大庆华科",
+   "changePct": 10.02,
+   "anomalyScore": 96.28,
+   "trendScore": 97.15,
+   "signalType": "涨停"
+  },
+  {
+   "code": "688781",
+   "name": "视涯科技",
+   "changePct": -16.92,
+   "anomalyScore": 95.85,
+   "trendScore": 6.65,
+   "signalType": "跌停附近"
+  },
+  {
+   "code": "300066",
+   "name": "三川智慧",
+   "changePct": 15.03,
+   "anomalyScore": 95.75,
+   "trendScore": 91.99,
    "signalType": "涨停附近"
   }
  ],
  "watch": [],
  "previous": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "codes": [
    "301639",
-   "301259",
-   "688130",
-   "920575",
-   "300056",
-   "002338",
-   "301655",
-   "002368"
+   "920906",
+   "301160",
+   "300488",
+   "000573",
+   "301550",
+   "300953",
+   "300674"
   ]
  }
 }
