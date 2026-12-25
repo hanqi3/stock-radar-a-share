@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "generatedAt": "2026-12-25T11:52:17.253Z",
+ "generatedAt": "2026-12-25T16:01:27.879Z",
  "limitUpCount": 32,
  "limitDownCount": 119,
  "advancers": 734,
@@ -59,7 +59,7 @@
    "name": "视涯科技",
    "changePct": -16.92,
    "anomalyScore": 95.85,
-   "trendScore": 6.65,
+   "trendScore": 6.64,
    "signalType": "跌停附近"
   },
   {
