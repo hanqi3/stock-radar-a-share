@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T11:16:47.778Z",
+  "generatedAt": "2026-12-26T15:04:40.965Z",
   "source": "sina-hq",
   "count": 44,
   "note": "Overseas benchmarks and commodities quoted by Sina hq.sinajs.cn.",
@@ -12,7 +12,7 @@
       "price": 3557.74,
       "change": -25.99,
       "changePct": -0.73,
-      "updatedAt": "2026-12-26T11:16:50.125Z"
+      "updatedAt": "2026-12-26T15:04:41.963Z"
     },
     {
       "symbol": "s_sz399001",
@@ -22,7 +22,7 @@
       "price": 10310.05,
       "change": -168,
       "changePct": -1.6,
-      "updatedAt": "2026-12-26T11:16:50.125Z"
+      "updatedAt": "2026-12-26T15:04:41.963Z"
     },
     {
       "symbol": "s_sz399006",
@@ -32,7 +32,7 @@
       "price": 2189.33,
       "change": -48.71,
       "changePct": -2.18,
-      "updatedAt": "2026-12-26T11:16:50.125Z"
+      "updatedAt": "2026-12-26T15:04:41.963Z"
     },
     {
       "symbol": "s_sh000688",
@@ -42,7 +42,7 @@
       "price": 1234.62,
       "change": -28.44,
       "changePct": -2.25,
-      "updatedAt": "2026-12-26T11:16:50.125Z"
+      "updatedAt": "2026-12-26T15:04:41.963Z"
     },
     {
       "symbol": "s_sh000300",
@@ -52,7 +52,7 @@
       "price": 3902.84,
       "change": -26.66,
       "changePct": -0.68,
-      "updatedAt": "2026-12-26T11:16:50.125Z"
+      "updatedAt": "2026-12-26T15:04:41.963Z"
     },
     {
       "symbol": "s_sh000016",
@@ -62,7 +62,7 @@
       "price": 2751.7,
       "change": -7.51,
       "changePct": -0.27,
-      "updatedAt": "2026-12-26T11:16:50.125Z"
+      "updatedAt": "2026-12-26T15:04:41.963Z"
     },
     {
       "symbol": "s_sz399905",
@@ -72,7 +72,7 @@
       "price": 6317.77,
       "change": -93.88,
       "changePct": -1.46,
-      "updatedAt": "2026-12-26T11:16:50.125Z"
+      "updatedAt": "2026-12-26T15:04:41.963Z"
     },
     {
       "symbol": "s_bj899050",
@@ -82,7 +82,7 @@
       "price": 768.51,
       "change": -27.64,
       "changePct": -3.47,
-      "updatedAt": "2026-12-26T11:16:50.125Z"
+      "updatedAt": "2026-12-26T15:04:41.963Z"
     },
     {
       "symbol": "gb_dji",
@@ -182,7 +182,7 @@
       "price": 44946.64,
       "change": -408.35,
       "changePct": -0.9,
-      "updatedAt": "2026-12-26T11:16:50.125Z"
+      "updatedAt": "2026-12-26T15:04:41.963Z"
     },
     {
       "symbol": "rt_hkHSI",
@@ -212,7 +212,7 @@
       "price": 9284.83,
       "change": 70.85,
       "changePct": 0.77,
-      "updatedAt": "2026-12-26T11:16:50.125Z"
+      "updatedAt": "2026-12-26T15:04:41.963Z"
     },
     {
       "symbol": "hf_CHA50CFD",

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "generatedAt": "2026-12-26T11:22:06.916Z",
+ "generatedAt": "2026-12-26T15:10:01.000Z",
  "limitUpCount": 32,
  "limitDownCount": 119,
  "advancers": 734,
@@ -11,7 +11,7 @@
    "name": "N羲禾科技",
    "changePct": 197.07,
    "anomalyScore": 100,
-   "trendScore": 51.21,
+   "trendScore": 51.2,
    "signalType": "涨停"
   },
   {
