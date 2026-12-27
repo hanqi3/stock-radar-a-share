@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "generatedAt": "2026-12-27T15:38:59.928Z",
+ "generatedAt": "2026-12-27T18:48:56.720Z",
  "limitUpCount": 32,
  "limitDownCount": 119,
  "advancers": 734,
@@ -11,14 +11,14 @@
    "name": "N羲禾科技",
    "changePct": 197.07,
    "anomalyScore": 100,
-   "trendScore": 51.2,
+   "trendScore": 51.19,
    "signalType": "涨停"
   },
   {
    "code": "002104",
    "name": "恒宝股份",
    "changePct": 9.99,
-   "anomalyScore": 97.87,
+   "anomalyScore": 97.88,
    "trendScore": 98.72,
    "signalType": "涨停"
   },
@@ -27,7 +27,7 @@
    "name": "爱丽家居",
    "changePct": 10.02,
    "anomalyScore": 97.72,
-   "trendScore": 82.08,
+   "trendScore": 82.09,
    "signalType": "涨停"
   },
   {
@@ -42,7 +42,7 @@
    "code": "001326",
    "name": "联域股份",
    "changePct": 9.74,
-   "anomalyScore": 96.71,
+   "anomalyScore": 96.72,
    "trendScore": 82.81,
    "signalType": "涨停附近"
   },
@@ -50,7 +50,7 @@
    "code": "000985",
    "name": "大庆华科",
    "changePct": 10.02,
-   "anomalyScore": 96.27,
+   "anomalyScore": 96.28,
    "trendScore": 97.15,
    "signalType": "涨停"
   },
@@ -58,7 +58,7 @@
    "code": "688781",
    "name": "视涯科技",
    "changePct": -16.92,
-   "anomalyScore": 95.84,
+   "anomalyScore": 95.85,
    "trendScore": 6.65,
    "signalType": "跌停附近"
   },
