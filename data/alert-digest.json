@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "generatedAt": "2026-12-27T11:30:36.334Z",
+ "generatedAt": "2026-12-27T15:38:59.928Z",
  "limitUpCount": 32,
  "limitDownCount": 119,
  "advancers": 734,
@@ -11,7 +11,7 @@
    "name": "N羲禾科技",
    "changePct": 197.07,
    "anomalyScore": 100,
-   "trendScore": 51.21,
+   "trendScore": 51.2,
    "signalType": "涨停"
   },
   {
@@ -27,7 +27,7 @@
    "name": "爱丽家居",
    "changePct": 10.02,
    "anomalyScore": 97.72,
-   "trendScore": 82.09,
+   "trendScore": 82.08,
    "signalType": "涨停"
   },
   {
