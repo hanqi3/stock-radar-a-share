@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T13:36:17.514Z",
+  "generatedAt": "2026-12-28T19:18:35.351Z",
   "source": "sina",
   "sourceLabel": "Sina Finance market centre node tree",
   "sourceUrl": "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodes",
@@ -14616,6 +14616,51 @@
       ]
     },
     {
+      "id": "gn_bjgn",
+      "name": "白酒概念",
+      "count": 38,
+      "members": [
+        "000568",
+        "000596",
+        "000721",
+        "000799",
+        "000829",
+        "000858",
+        "000860",
+        "000888",
+        "000995",
+        "002183",
+        "002304",
+        "002342",
+        "002646",
+        "300755",
+        "600197",
+        "600199",
+        "600238",
+        "600257",
+        "600381",
+        "600519",
+        "600559",
+        "600655",
+        "600668",
+        "600696",
+        "600702",
+        "600766",
+        "600771",
+        "600779",
+        "600781",
+        "600809",
+        "603025",
+        "603101",
+        "603198",
+        "603299",
+        "603369",
+        "603589",
+        "603777",
+        "603919"
+      ]
+    },
+    {
       "id": "gn_gtk",
       "name": "钙钛矿",
       "count": 38,
@@ -17221,12 +17266,6 @@
     {
       "id": "gn_BCdc",
       "name": "BC电池",
-      "count": 0,
-      "members": []
-    },
-    {
-      "id": "gn_bjgn",
-      "name": "白酒概念",
       "count": 0,
       "members": []
     },
@@ -23910,7 +23949,9 @@
       "industries": [
         "sw_smls"
       ],
-      "concepts": []
+      "concepts": [
+        "gn_bjgn"
+      ]
     },
     "300756": {
       "industries": [
@@ -30473,6 +30514,7 @@
         "sw_spyl"
       ],
       "concepts": [
+        "gn_bjgn",
         "gn_cgjr",
         "gn_jrcg",
         "gn_rzrq"
@@ -30496,6 +30538,7 @@
         "sw_spyl"
       ],
       "concepts": [
+        "gn_bjgn",
         "gn_jjzc",
         "gn_rzrq"
       ]
@@ -30844,6 +30887,7 @@
         "sw_spyl"
       ],
       "concepts": [
+        "gn_bjgn",
         "gn_cgjr",
         "gn_hnzm",
         "gn_swrl",
@@ -31002,6 +31046,7 @@
         "sw_nlmy"
       ],
       "concepts": [
+        "gn_bjgn",
         "gn_czt",
         "gn_rzrq",
         "gn_scp1",
@@ -32128,6 +32173,7 @@
         "sw_spyl"
       ],
       "concepts": [
+        "gn_bjgn",
         "gn_gqjl",
         "gn_zmgn"
       ]
@@ -33195,6 +33241,7 @@
       ],
       "concepts": [
         "gn_QFIIzc",
+        "gn_bjgn",
         "gn_bxzc",
         "gn_jjzc",
         "gn_rzrq",
@@ -33541,6 +33588,7 @@
         "sw_spyl"
       ],
       "concepts": [
+        "gn_bjgn",
         "gn_rzrq",
         "gn_sbzc"
       ]
@@ -34540,6 +34588,7 @@
       ],
       "concepts": [
         "gn_QFIIzc",
+        "gn_bjgn",
         "gn_cgjr",
         "gn_dsn",
         "gn_hjgn",
@@ -34661,6 +34710,7 @@
         "sw_jzcl"
       ],
       "concepts": [
+        "gn_bjgn",
         "gn_cgjr",
         "gn_cxy",
         "gn_rzrq"
@@ -34928,6 +34978,7 @@
       "industries": [],
       "concepts": [
         "gn_bcgn",
+        "gn_bjgn",
         "gn_rzrq"
       ]
     },
@@ -34981,6 +35032,7 @@
         "sw_spyl"
       ],
       "concepts": [
+        "gn_bjgn",
         "gn_cytq",
         "gn_jjzc",
         "gn_rzrq",
@@ -35627,6 +35679,7 @@
     "600766": {
       "industries": [],
       "concepts": [
+        "gn_bjgn",
         "gn_hhsj",
         "gn_hjgn"
       ]
@@ -35678,6 +35731,7 @@
         "sw_yysw"
       ],
       "concepts": [
+        "gn_bjgn",
         "gn_zzgn"
       ]
     },
@@ -35752,6 +35806,7 @@
       ],
       "concepts": [
         "gn_QFIIzc",
+        "gn_bjgn",
         "gn_cytq",
         "gn_rzrq",
         "gn_wzbj",
@@ -35767,6 +35822,7 @@
     "600781": {
       "industries": [],
       "concepts": [
+        "gn_bjgn",
         "gn_shbd",
         "gn_zzgn"
       ]
@@ -36036,6 +36092,7 @@
         "sw_spyl"
       ],
       "concepts": [
+        "gn_bjgn",
         "gn_jjzc",
         "gn_rzrq"
       ]
@@ -39658,7 +39715,9 @@
       "industries": [
         "sw_jxsb"
       ],
-      "concepts": []
+      "concepts": [
+        "gn_bjgn"
+      ]
     },
     "603026": {
       "industries": [
@@ -40113,7 +40172,9 @@
       "industries": [
         "sw_smls"
       ],
-      "concepts": []
+      "concepts": [
+        "gn_bjgn"
+      ]
     },
     "603102": {
       "industries": [
@@ -40632,7 +40693,9 @@
       "industries": [
         "sw_spyl"
       ],
-      "concepts": []
+      "concepts": [
+        "gn_bjgn"
+      ]
     },
     "603199": {
       "industries": [
@@ -41119,7 +41182,9 @@
       "industries": [
         "sw_jchg"
       ],
-      "concepts": []
+      "concepts": [
+        "gn_bjgn"
+      ]
     },
     "603300": {
       "industries": [
@@ -41486,7 +41551,9 @@
       "industries": [
         "sw_spyl"
       ],
-      "concepts": []
+      "concepts": [
+        "gn_bjgn"
+      ]
     },
     "603370": {
       "industries": [
@@ -42078,7 +42145,9 @@
       "industries": [
         "sw_spyl"
       ],
-      "concepts": []
+      "concepts": [
+        "gn_bjgn"
+      ]
     },
     "603590": {
       "industries": [
@@ -42787,7 +42856,9 @@
       "industries": [
         "sw_spyl"
       ],
-      "concepts": []
+      "concepts": [
+        "gn_bjgn"
+      ]
     },
     "603778": {
       "industries": [
@@ -43306,7 +43377,9 @@
       "industries": [
         "sw_spyl"
       ],
-      "concepts": []
+      "concepts": [
+        "gn_bjgn"
+      ]
     },
     "603920": {
       "industries": [
@@ -52271,6 +52344,7 @@
         "sw_spyl"
       ],
       "concepts": [
+        "gn_bjgn",
         "gn_cytq",
         "gn_gqjl",
         "gn_jjzc",
@@ -52448,6 +52522,7 @@
         "sw_spyl"
       ],
       "concepts": [
+        "gn_bjgn",
         "gn_hBg",
         "gn_rzrq"
       ]
@@ -53359,6 +53434,7 @@
         "sw_shfw"
       ],
       "concepts": [
+        "gn_bjgn",
         "gn_sgn"
       ]
     },
@@ -53894,6 +53970,7 @@
         "sw_spyl"
       ],
       "concepts": [
+        "gn_bjgn",
         "gn_czt",
         "gn_jjzc",
         "gn_sbzc",
@@ -54143,6 +54220,7 @@
       ],
       "concepts": [
         "gn_bcgn",
+        "gn_bjgn",
         "gn_hwqc",
         "gn_pggn",
         "gn_whzx",
@@ -54280,6 +54358,7 @@
         "sw_spyl"
       ],
       "concepts": [
+        "gn_bjgn",
         "gn_bxzc",
         "gn_cytq",
         "gn_jjzc",
@@ -54302,6 +54381,7 @@
         "sw_spyl"
       ],
       "concepts": [
+        "gn_bjgn",
         "gn_bxzc",
         "gn_cgjr",
         "gn_stny",
@@ -54490,6 +54570,7 @@
         "sw_shfw"
       ],
       "concepts": [
+        "gn_bjgn",
         "gn_cytq",
         "gn_sbzc"
       ]
@@ -55346,6 +55427,7 @@
         "sw_spyl"
       ],
       "concepts": [
+        "gn_bjgn",
         "gn_sgn",
         "gn_stbk"
       ]
@@ -58128,6 +58210,7 @@
         "sw_smls"
       ],
       "concepts": [
+        "gn_bjgn",
         "gn_gqjl",
         "gn_jrgg",
         "gn_myyx",
@@ -59344,6 +59427,7 @@
         "sw_spyl"
       ],
       "concepts": [
+        "gn_bjgn",
         "gn_jjzc",
         "gn_rzrq"
       ]
@@ -59732,6 +59816,7 @@
       ],
       "concepts": [
         "gn_QFIIzc",
+        "gn_bjgn",
         "gn_gfjg",
         "gn_hgzb",
         "gn_jght",
@@ -62689,7 +62774,9 @@
       "industries": [
         "sw_spyl"
       ],
-      "concepts": []
+      "concepts": [
+        "gn_bjgn"
+      ]
     },
     "002647": {
       "industries": [
@@ -65351,5 +65438,5 @@
       ]
     }
   },
-  "notes": "Industries are the Sina 申万行业 (sw_*) board family (all 31 kept even when empty); concepts are gn_* boards (chgn_* only with --include-hot-concepts). count is the deduplicated member count; membership maps each 6-digit code to its board ids. A board with count 0 is still listed in Sina's node tree but reports no members (retired id). 1 request(s) failed and those boards may be short of members: gn_bjgn#1"
+  "notes": "Industries are the Sina 申万行业 (sw_*) board family (all 31 kept even when empty); concepts are gn_* boards (chgn_* only with --include-hot-concepts). count is the deduplicated member count; membership maps each 6-digit code to its board ids. A board with count 0 is still listed in Sina's node tree but reports no members (retired id). 2 request(s) failed and those boards may be short of members: sw_jydq, sw_ysjs"
 }

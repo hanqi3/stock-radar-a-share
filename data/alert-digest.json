@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generatedAt": "2026-12-28T13:44:09.277Z",
+ "generatedAt": "2026-12-28T19:26:18.043Z",
  "limitUpCount": 61,
  "limitDownCount": 67,
  "advancers": 2030,
@@ -18,7 +18,7 @@
    "code": "002235",
    "name": "安妮股份",
    "changePct": 10.05,
-   "anomalyScore": 97.4,
+   "anomalyScore": 97.39,
    "trendScore": 96.34,
    "signalType": "涨停"
   },
@@ -26,15 +26,15 @@
    "code": "002474",
    "name": "榕基软件",
    "changePct": 9.98,
-   "anomalyScore": 97.34,
-   "trendScore": 96.42,
+   "anomalyScore": 97.33,
+   "trendScore": 96.43,
    "signalType": "涨停"
   },
   {
    "code": "688152",
    "name": "麒麟信安",
    "changePct": 13.64,
-   "anomalyScore": 97.23,
+   "anomalyScore": 97.24,
    "trendScore": 94.68,
    "signalType": "涨停附近"
   },
@@ -66,7 +66,7 @@
    "code": "301053",
    "name": "远信工业",
    "changePct": 20.01,
-   "anomalyScore": 96.67,
+   "anomalyScore": 96.68,
    "trendScore": 80.45,
    "signalType": "涨停"
   }
