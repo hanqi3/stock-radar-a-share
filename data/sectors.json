@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T19:18:35.351Z",
+  "generatedAt": "2026-12-28T23:37:53.533Z",
   "source": "sina",
   "sourceLabel": "Sina Finance market centre node tree",
   "sourceUrl": "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodes",
@@ -7984,264 +7984,6 @@
       ]
     },
     {
-      "id": "gn_jrcg",
-      "name": "金融参股",
-      "count": 251,
-      "members": [
-        "000010",
-        "000021",
-        "000027",
-        "000031",
-        "000039",
-        "000060",
-        "000063",
-        "000155",
-        "000158",
-        "000159",
-        "000407",
-        "000419",
-        "000430",
-        "000505",
-        "000510",
-        "000513",
-        "000527",
-        "000530",
-        "000533",
-        "000538",
-        "000540",
-        "000541",
-        "000543",
-        "000547",
-        "000551",
-        "000553",
-        "000559",
-        "000562",
-        "000563",
-        "000564",
-        "000565",
-        "000568",
-        "000570",
-        "000573",
-        "000581",
-        "000584",
-        "000612",
-        "000615",
-        "000623",
-        "000625",
-        "000626",
-        "000627",
-        "000628",
-        "000652",
-        "000663",
-        "000666",
-        "000678",
-        "000685",
-        "000687",
-        "000702",
-        "000705",
-        "000712",
-        "000713",
-        "000720",
-        "000733",
-        "000748",
-        "000751",
-        "000755",
-        "000756",
-        "000768",
-        "000788",
-        "000791",
-        "000821",
-        "000826",
-        "000850",
-        "000876",
-        "000878",
-        "000897",
-        "000900",
-        "000917",
-        "000918",
-        "000920",
-        "000928",
-        "000930",
-        "000936",
-        "000953",
-        "000979",
-        "000988",
-        "000990",
-        "000996",
-        "002021",
-        "002091",
-        "002094",
-        "002111",
-        "002269",
-        "002277",
-        "002309",
-        "002321",
-        "002392",
-        "600004",
-        "600005",
-        "600018",
-        "600020",
-        "600052",
-        "600054",
-        "600056",
-        "600059",
-        "600063",
-        "600064",
-        "600066",
-        "600067",
-        "600068",
-        "600070",
-        "600079",
-        "600084",
-        "600095",
-        "600098",
-        "600101",
-        "600103",
-        "600106",
-        "600107",
-        "600108",
-        "600113",
-        "600116",
-        "600119",
-        "600120",
-        "600121",
-        "600122",
-        "600125",
-        "600128",
-        "600129",
-        "600133",
-        "600135",
-        "600136",
-        "600141",
-        "600145",
-        "600149",
-        "600151",
-        "600153",
-        "600156",
-        "600165",
-        "600166",
-        "600170",
-        "600171",
-        "600175",
-        "600177",
-        "600191",
-        "600196",
-        "600197",
-        "600200",
-        "600208",
-        "600221",
-        "600222",
-        "600228",
-        "600229",
-        "600231",
-        "600249",
-        "600252",
-        "600260",
-        "600266",
-        "600269",
-        "600273",
-        "600278",
-        "600287",
-        "600288",
-        "600291",
-        "600292",
-        "600302",
-        "600310",
-        "600325",
-        "600327",
-        "600331",
-        "600332",
-        "600339",
-        "600350",
-        "600360",
-        "600380",
-        "600382",
-        "600389",
-        "600395",
-        "600401",
-        "600415",
-        "600452",
-        "600467",
-        "600469",
-        "600475",
-        "600476",
-        "600483",
-        "600487",
-        "600498",
-        "600500",
-        "600505",
-        "600507",
-        "600510",
-        "600518",
-        "600530",
-        "600571",
-        "600580",
-        "600592",
-        "600593",
-        "600596",
-        "600604",
-        "600606",
-        "600611",
-        "600621",
-        "600622",
-        "600623",
-        "600635",
-        "600638",
-        "600639",
-        "600642",
-        "600644",
-        "600649",
-        "600650",
-        "600651",
-        "600652",
-        "600654",
-        "600655",
-        "600675",
-        "600677",
-        "600682",
-        "600689",
-        "600695",
-        "600704",
-        "600725",
-        "600726",
-        "600736",
-        "600739",
-        "600741",
-        "600744",
-        "600747",
-        "600750",
-        "600754",
-        "600755",
-        "600773",
-        "600785",
-        "600787",
-        "600802",
-        "600811",
-        "600812",
-        "600815",
-        "600823",
-        "600826",
-        "600832",
-        "600838",
-        "600851",
-        "600857",
-        "600865",
-        "600866",
-        "600877",
-        "600881",
-        "600884",
-        "600888",
-        "600896",
-        "600900",
-        "600981",
-        "601018",
-        "601107",
-        "601158",
-        "601188",
-        "601999"
-      ]
-    },
-    {
       "id": "gn_gfjg",
       "name": "国防军工",
       "count": 232,
@@ -9410,6 +9152,164 @@
         "603338",
         "603618",
         "603936"
+      ]
+    },
+    {
+      "id": "gn_jrcg",
+      "name": "金融参股",
+      "count": 151,
+      "members": [
+        "000623",
+        "000625",
+        "000626",
+        "000627",
+        "000628",
+        "000652",
+        "000663",
+        "000666",
+        "000678",
+        "000685",
+        "000687",
+        "000702",
+        "000705",
+        "000712",
+        "000713",
+        "000720",
+        "000733",
+        "000748",
+        "000751",
+        "000755",
+        "000756",
+        "000768",
+        "000788",
+        "000791",
+        "000821",
+        "000826",
+        "000850",
+        "000876",
+        "000878",
+        "000897",
+        "000900",
+        "000917",
+        "000918",
+        "000920",
+        "000928",
+        "000930",
+        "000936",
+        "000953",
+        "000979",
+        "000988",
+        "000990",
+        "000996",
+        "002021",
+        "002091",
+        "002094",
+        "002111",
+        "002269",
+        "002277",
+        "002309",
+        "002321",
+        "002392",
+        "600004",
+        "600005",
+        "600018",
+        "600020",
+        "600052",
+        "600054",
+        "600056",
+        "600059",
+        "600063",
+        "600064",
+        "600066",
+        "600067",
+        "600068",
+        "600070",
+        "600079",
+        "600084",
+        "600095",
+        "600098",
+        "600101",
+        "600103",
+        "600106",
+        "600107",
+        "600108",
+        "600113",
+        "600116",
+        "600119",
+        "600120",
+        "600121",
+        "600122",
+        "600125",
+        "600128",
+        "600129",
+        "600133",
+        "600135",
+        "600136",
+        "600141",
+        "600145",
+        "600149",
+        "600151",
+        "600153",
+        "600156",
+        "600165",
+        "600166",
+        "600170",
+        "600171",
+        "600175",
+        "600177",
+        "600191",
+        "600196",
+        "600197",
+        "600200",
+        "600208",
+        "600221",
+        "600222",
+        "600228",
+        "600229",
+        "600231",
+        "600249",
+        "600252",
+        "600260",
+        "600266",
+        "600269",
+        "600273",
+        "600278",
+        "600287",
+        "600288",
+        "600291",
+        "600292",
+        "600302",
+        "600310",
+        "600325",
+        "600327",
+        "600331",
+        "600332",
+        "600339",
+        "600350",
+        "600360",
+        "600380",
+        "600382",
+        "600389",
+        "600395",
+        "600401",
+        "600415",
+        "600452",
+        "600467",
+        "600469",
+        "600475",
+        "600476",
+        "600483",
+        "600487",
+        "600498",
+        "600500",
+        "600505",
+        "600507",
+        "600510",
+        "600518",
+        "600530",
+        "600571",
+        "600580",
+        "600592"
       ]
     },
     {
@@ -12182,79 +12082,6 @@
         "601218",
         "601558",
         "601727"
-      ]
-    },
-    {
-      "id": "gn_stbk",
-      "name": "ST板块",
-      "count": 66,
-      "members": [
-        "000033",
-        "000037",
-        "000403",
-        "000408",
-        "000504",
-        "000505",
-        "000511",
-        "000606",
-        "000611",
-        "000617",
-        "000622",
-        "000629",
-        "000633",
-        "000670",
-        "000691",
-        "000693",
-        "000717",
-        "000831",
-        "000856",
-        "000913",
-        "000933",
-        "000950",
-        "000962",
-        "000968",
-        "000995",
-        "002061",
-        "002069",
-        "002109",
-        "002173",
-        "002199",
-        "002289",
-        "002336",
-        "002379",
-        "002423",
-        "002513",
-        "002608",
-        "600091",
-        "600145",
-        "600212",
-        "600230",
-        "600234",
-        "600247",
-        "600265",
-        "600301",
-        "600306",
-        "600319",
-        "600339",
-        "600375",
-        "600390",
-        "600432",
-        "600520",
-        "600539",
-        "600546",
-        "600581",
-        "600603",
-        "600675",
-        "600701",
-        "600710",
-        "600721",
-        "600725",
-        "600732",
-        "600760",
-        "600806",
-        "600817",
-        "600866",
-        "601918"
       ]
     },
     {
@@ -17398,6 +17225,12 @@
     {
       "id": "gn_sczl",
       "name": "丝绸之路",
+      "count": 0,
+      "members": []
+    },
+    {
+      "id": "gn_stbk",
+      "name": "ST板块",
       "count": 0,
       "members": []
     },
@@ -29450,12 +29283,6 @@
         "gn_skgn"
       ]
     },
-    "600091": {
-      "industries": [],
-      "concepts": [
-        "gn_stbk"
-      ]
-    },
     "600093": {
       "industries": [],
       "concepts": [
@@ -29997,8 +29824,7 @@
       "industries": [],
       "concepts": [
         "gn_jrcg",
-        "gn_rzrq",
-        "gn_stbk"
+        "gn_rzrq"
       ]
     },
     "600146": {
@@ -30652,8 +30478,7 @@
       "concepts": [
         "gn_gykc",
         "gn_jnhb",
-        "gn_ldc",
-        "gn_stbk"
+        "gn_ldc"
       ]
     },
     "600213": {
@@ -30815,7 +30640,6 @@
         "gn_jaz",
         "gn_jjj",
         "gn_rzrq",
-        "gn_stbk",
         "gn_xaxq"
       ]
     },
@@ -30849,9 +30673,7 @@
       "industries": [
         "sw_jzzs"
       ],
-      "concepts": [
-        "gn_stbk"
-      ]
+      "concepts": []
     },
     "600235": {
       "industries": [
@@ -30961,7 +30783,6 @@
         "gn_cxgg",
         "gn_gfcl",
         "gn_skgn",
-        "gn_stbk",
         "gn_tmj",
         "gn_xhjj",
         "gn_yyq",
@@ -31113,7 +30934,6 @@
         "sw_nlmy"
       ],
       "concepts": [
-        "gn_stbk",
         "gn_xqzy",
         "gn_zSTg"
       ]
@@ -31456,8 +31276,7 @@
         "sw_ysjs"
       ],
       "concepts": [
-        "gn_rzrq",
-        "gn_stbk"
+        "gn_rzrq"
       ]
     },
     "600302": {
@@ -31494,8 +31313,7 @@
     "600306": {
       "industries": [],
       "concepts": [
-        "gn_cgjr",
-        "gn_stbk"
+        "gn_cgjr"
       ]
     },
     "600307": {
@@ -31617,7 +31435,6 @@
       ],
       "concepts": [
         "gn_hhsj",
-        "gn_stbk",
         "gn_zSTg"
       ]
     },
@@ -31808,7 +31625,6 @@
         "gn_cgjr",
         "gn_jaz",
         "gn_jrcg",
-        "gn_stbk",
         "gn_tzh",
         "gn_yqgg",
         "gn_zzgn"
@@ -32106,7 +31922,6 @@
       ],
       "concepts": [
         "gn_hdgn",
-        "gn_stbk",
         "gn_wjqy",
         "gn_yjys"
       ]
@@ -32255,7 +32070,6 @@
         "gn_cgjr",
         "gn_czt",
         "gn_ldc",
-        "gn_stbk",
         "gn_tsl",
         "gn_zczr",
         "gn_zzgn"
@@ -32556,7 +32370,6 @@
     "600432": {
       "industries": [],
       "concepts": [
-        "gn_stbk",
         "gn_xqzy"
       ]
     },
@@ -33253,7 +33066,6 @@
         "sw_jxsb"
       ],
       "concepts": [
-        "gn_stbk",
         "gn_wjqy"
       ]
     },
@@ -33426,9 +33238,7 @@
       "industries": [
         "sw_smls"
       ],
-      "concepts": [
-        "gn_stbk"
-      ]
+      "concepts": []
     },
     "600540": {
       "industries": [
@@ -33470,8 +33280,7 @@
         "gn_bxzc",
         "gn_myyx",
         "gn_rzrq",
-        "gn_sbzc",
-        "gn_stbk"
+        "gn_sbzc"
       ]
     },
     "600547": {
@@ -33792,9 +33601,7 @@
       "industries": [
         "sw_gt"
       ],
-      "concepts": [
-        "gn_stbk"
-      ]
+      "concepts": []
     },
     "600582": {
       "industries": [
@@ -33936,7 +33743,6 @@
       ],
       "concepts": [
         "gn_cgjr",
-        "gn_jrcg",
         "gn_zxsy"
       ]
     },
@@ -33972,7 +33778,6 @@
         "gn_cgl",
         "gn_djy",
         "gn_fcss",
-        "gn_jrcg",
         "gn_jrgg",
         "gn_skgn",
         "gn_yjys"
@@ -34052,7 +33857,6 @@
       "concepts": [
         "gn_shbd",
         "gn_skgn",
-        "gn_stbk",
         "gn_zzgn"
       ]
     },
@@ -34062,7 +33866,6 @@
       ],
       "concepts": [
         "gn_hBg",
-        "gn_jrcg",
         "gn_shbd",
         "gn_zzgn"
       ]
@@ -34084,7 +33887,6 @@
       ],
       "concepts": [
         "gn_cgjr",
-        "gn_jrcg",
         "gn_jrgg",
         "gn_rzrq",
         "gn_sgqgg",
@@ -34133,7 +33935,6 @@
         "gn_cgjr",
         "gn_dsn",
         "gn_hBg",
-        "gn_jrcg",
         "gn_jrgg",
         "gn_qszc",
         "gn_shbd",
@@ -34246,7 +34047,6 @@
       ],
       "concepts": [
         "gn_cgjr",
-        "gn_jrcg",
         "gn_sgqgg",
         "gn_shbd"
       ]
@@ -34257,7 +34057,6 @@
       ],
       "concepts": [
         "gn_hdhn",
-        "gn_jrcg",
         "gn_shbd"
       ]
     },
@@ -34269,7 +34068,6 @@
         "gn_cgjr",
         "gn_ckts",
         "gn_hBg",
-        "gn_jrcg",
         "gn_sgqgg",
         "gn_shbd"
       ]
@@ -34357,7 +34155,6 @@
         "gn_cgjr",
         "gn_fcss",
         "gn_hHg",
-        "gn_jrcg",
         "gn_shbd"
       ]
     },
@@ -34392,7 +34189,6 @@
       "concepts": [
         "gn_cgjr",
         "gn_gqgn",
-        "gn_jrcg",
         "gn_shbd"
       ]
     },
@@ -34404,7 +34200,6 @@
         "gn_cgjr",
         "gn_dsn",
         "gn_hBg",
-        "gn_jrcg",
         "gn_shbd",
         "gn_shzm",
         "gn_xtzc"
@@ -34441,7 +34236,6 @@
         "gn_fn",
         "gn_fngn",
         "gn_hdhn",
-        "gn_jrcg",
         "gn_rzrq",
         "gn_sbzc",
         "gn_shbd",
@@ -34468,7 +34262,6 @@
         "gn_cgjr",
         "gn_cytq",
         "gn_gfgn",
-        "gn_jrcg",
         "gn_rzrq",
         "gn_xny"
       ]
@@ -34514,7 +34307,6 @@
         "gn_cgjr",
         "gn_gfcl",
         "gn_jnhb",
-        "gn_jrcg",
         "gn_qszc",
         "gn_rzrq",
         "gn_shbd",
@@ -34529,7 +34321,6 @@
       "concepts": [
         "gn_cgjr",
         "gn_hBg",
-        "gn_jrcg",
         "gn_sgqgg",
         "gn_shbd",
         "gn_shzm"
@@ -34542,7 +34333,6 @@
       "concepts": [
         "gn_QFIIzc",
         "gn_cgjr",
-        "gn_jrcg",
         "gn_lszm",
         "gn_sgqgg",
         "gn_shbd",
@@ -34553,7 +34343,6 @@
       "industries": [],
       "concepts": [
         "gn_cgjr",
-        "gn_jrcg",
         "gn_shbd"
       ]
     },
@@ -34575,7 +34364,6 @@
       ],
       "concepts": [
         "gn_affw",
-        "gn_jrcg",
         "gn_qcdz",
         "gn_sgqgg",
         "gn_shbd",
@@ -34592,7 +34380,6 @@
         "gn_cgjr",
         "gn_dsn",
         "gn_hjgn",
-        "gn_jrcg",
         "gn_rzrq",
         "gn_sbzc",
         "gn_sgqgg",
@@ -34751,11 +34538,9 @@
       "concepts": [
         "gn_cgjr",
         "gn_dsn",
-        "gn_jrcg",
         "gn_rzrq",
         "gn_sgqgg",
         "gn_shbd",
-        "gn_stbk",
         "gn_tdlz"
       ]
     },
@@ -34776,7 +34561,6 @@
       "concepts": [
         "gn_gfjg",
         "gn_jght",
-        "gn_jrcg",
         "gn_zczr",
         "gn_zzgn"
       ]
@@ -34825,7 +34609,6 @@
       "concepts": [
         "gn_cgjr",
         "gn_cxy",
-        "gn_jrcg",
         "gn_yjyj",
         "gn_zzgn"
       ]
@@ -34896,7 +34679,6 @@
       "concepts": [
         "gn_cgjr",
         "gn_hBg",
-        "gn_jrcg",
         "gn_jygn",
         "gn_sgqgg",
         "gn_shbd",
@@ -34968,7 +34750,6 @@
       "concepts": [
         "gn_cgjr",
         "gn_hBg",
-        "gn_jrcg",
         "gn_shbd",
         "gn_shzm",
         "gn_zr"
@@ -35021,7 +34802,6 @@
       "industries": [],
       "concepts": [
         "gn_gxbj",
-        "gn_stbk",
         "gn_zjqrgn",
         "gn_znjq",
         "gn_zzgn"
@@ -35058,7 +34838,6 @@
       "concepts": [
         "gn_cgjr",
         "gn_gqgn",
-        "gn_jrcg",
         "gn_zzgn"
       ]
     },
@@ -35106,7 +34885,6 @@
       "concepts": [
         "gn_TOPCon",
         "gn_gfgn",
-        "gn_stbk",
         "gn_zzgn"
       ]
     },
@@ -35219,7 +34997,6 @@
         "gn_CROgn",
         "gn_CXOgn",
         "gn_cxy",
-        "gn_stbk",
         "gn_zzgn"
       ]
     },
@@ -35255,8 +35032,6 @@
       ],
       "concepts": [
         "gn_cgjr",
-        "gn_jrcg",
-        "gn_stbk",
         "gn_zczr"
       ]
     },
@@ -35268,7 +35043,6 @@
         "gn_cgjr",
         "gn_gfcl",
         "gn_hBg",
-        "gn_jrcg",
         "gn_xhjj",
         "gn_zczr"
       ]
@@ -35328,8 +35102,7 @@
       "concepts": [
         "gn_dsn",
         "gn_shbd",
-        "gn_shzm",
-        "gn_stbk"
+        "gn_shzm"
       ]
     },
     "600733": {
@@ -35378,7 +35151,6 @@
       "concepts": [
         "gn_cgjr",
         "gn_jmrh",
-        "gn_jrcg",
         "gn_yhfz"
       ]
     },
@@ -35409,7 +35181,6 @@
       "concepts": [
         "gn_cgjr",
         "gn_fcss",
-        "gn_jrcg",
         "gn_qszc",
         "gn_rzrq",
         "gn_xtzc",
@@ -35433,7 +35204,6 @@
         "gn_bxzc",
         "gn_dsn",
         "gn_jjzc",
-        "gn_jrcg",
         "gn_qcdz",
         "gn_rzrq",
         "gn_sbzc",
@@ -35471,7 +35241,6 @@
         "gn_czt",
         "gn_fd",
         "gn_fn",
-        "gn_jrcg",
         "gn_rzrq",
         "gn_skgn",
         "gn_tjy",
@@ -35501,7 +35270,6 @@
       "industries": [],
       "concepts": [
         "gn_cgjr",
-        "gn_jrcg",
         "gn_rzrq",
         "gn_skgn",
         "gn_zxsy"
@@ -35530,7 +35298,6 @@
       ],
       "concepts": [
         "gn_cgjr",
-        "gn_jrcg",
         "gn_rzrq",
         "gn_ytgn"
       ]
@@ -35562,7 +35329,6 @@
         "gn_cgjr",
         "gn_dsn",
         "gn_hBg",
-        "gn_jrcg",
         "gn_sgqgg",
         "gn_shbd",
         "gn_shzm"
@@ -35575,8 +35341,7 @@
       "concepts": [
         "gn_cgjr",
         "gn_gqgn",
-        "gn_hxxa",
-        "gn_jrcg"
+        "gn_hxxa"
       ]
     },
     "600756": {
@@ -35628,7 +35393,6 @@
         "gn_dfj",
         "gn_gfjg",
         "gn_jght",
-        "gn_stbk",
         "gn_zSTg",
         "gn_zzgn"
       ]
@@ -35741,7 +35505,6 @@
       ],
       "concepts": [
         "gn_cgjr",
-        "gn_jrcg",
         "gn_jrgg",
         "gn_ldc",
         "gn_lk",
@@ -35863,7 +35626,6 @@
       ],
       "concepts": [
         "gn_cgjr",
-        "gn_jrcg",
         "gn_nmgh",
         "gn_sgn"
       ]
@@ -35875,7 +35637,6 @@
       "concepts": [
         "gn_cgjr",
         "gn_jjj",
-        "gn_jrcg",
         "gn_jrgg",
         "gn_qszc",
         "gn_rzrq",
@@ -36021,8 +35782,7 @@
       ],
       "concepts": [
         "gn_cgjr",
-        "gn_hxxa",
-        "gn_jrcg"
+        "gn_hxxa"
       ]
     },
     "600803": {
@@ -36063,7 +35823,6 @@
       "concepts": [
         "gn_3Ddy",
         "gn_hHg",
-        "gn_stbk",
         "gn_zjqrgn"
       ]
     },
@@ -36109,7 +35868,6 @@
       "industries": [],
       "concepts": [
         "gn_cgjr",
-        "gn_jrcg",
         "gn_skgn",
         "gn_whzx",
         "gn_zczr",
@@ -36123,7 +35881,6 @@
       "concepts": [
         "gn_cjxj",
         "gn_fcss",
-        "gn_jrcg",
         "gn_ka",
         "gn_wss"
       ]
@@ -36143,7 +35900,6 @@
       ],
       "concepts": [
         "gn_hxxa",
-        "gn_jrcg",
         "gn_rzrq"
       ]
     },
@@ -36161,7 +35917,6 @@
       ],
       "concepts": [
         "gn_shbd",
-        "gn_stbk",
         "gn_zzgn"
       ]
     },
@@ -36230,7 +35985,6 @@
         "gn_bcgn",
         "gn_cgjr",
         "gn_gqjl",
-        "gn_jrcg",
         "gn_rzrq",
         "gn_shbd"
       ]
@@ -36263,7 +36017,6 @@
         "gn_QFIIzc",
         "gn_cgjr",
         "gn_fcss",
-        "gn_jrcg",
         "gn_ka",
         "gn_sgqgg",
         "gn_shbd",
@@ -36326,7 +36079,6 @@
       "concepts": [
         "gn_cgjr",
         "gn_dsn",
-        "gn_jrcg",
         "gn_sgqgg",
         "gn_shbd",
         "gn_shzm",
@@ -36390,7 +36142,6 @@
       ],
       "concepts": [
         "gn_cgjr",
-        "gn_jrcg",
         "gn_shbd"
       ]
     },
@@ -36514,7 +36265,6 @@
         "gn_cgjr",
         "gn_cxy",
         "gn_hBg",
-        "gn_jrcg",
         "gn_jrgg",
         "gn_ka",
         "gn_myzl",
@@ -36567,8 +36317,7 @@
       ],
       "concepts": [
         "gn_cgjr",
-        "gn_gxbj",
-        "gn_jrcg"
+        "gn_gxbj"
       ]
     },
     "600858": {
@@ -36651,18 +36400,14 @@
         "sw_smls"
       ],
       "concepts": [
-        "gn_cgjr",
-        "gn_jrcg"
+        "gn_cgjr"
       ]
     },
     "600866": {
       "industries": [
         "sw_jchg"
       ],
-      "concepts": [
-        "gn_jrcg",
-        "gn_stbk"
-      ]
+      "concepts": []
     },
     "600867": {
       "industries": [
@@ -36782,8 +36527,7 @@
         "gn_cytq",
         "gn_gfjg",
         "gn_jght",
-        "gn_jmrh",
-        "gn_jrcg"
+        "gn_jmrh"
       ]
     },
     "600879": {
@@ -36824,7 +36568,6 @@
         "gn_cgjr",
         "gn_cxgg",
         "gn_cxy",
-        "gn_jrcg",
         "gn_ka",
         "gn_rzrq",
         "gn_tmj",
@@ -36857,7 +36600,6 @@
         "gn_djy",
         "gn_fcss",
         "gn_gtdc",
-        "gn_jrcg",
         "gn_ldc",
         "gn_myyx",
         "gn_tsl",
@@ -36905,8 +36647,7 @@
         "sw_ysjs"
       ],
       "concepts": [
-        "gn_cgjr",
-        "gn_jrcg"
+        "gn_cgjr"
       ]
     },
     "600889": {
@@ -36981,7 +36722,6 @@
       "concepts": [
         "gn_cgjr",
         "gn_hnzm",
-        "gn_jrcg",
         "gn_ssgn",
         "gn_zczr",
         "gn_zzgn"
@@ -37010,7 +36750,6 @@
         "gn_bxzc",
         "gn_cdp",
         "gn_fcss",
-        "gn_jrcg",
         "gn_rzrq",
         "gn_ztss",
         "gn_zzgn"
@@ -37359,8 +37098,7 @@
         "sw_smls"
       ],
       "concepts": [
-        "gn_cgjr",
-        "gn_jrcg"
+        "gn_cgjr"
       ]
     },
     "600982": {
@@ -37664,7 +37402,6 @@
       "concepts": [
         "gn_byjj",
         "gn_hssl",
-        "gn_jrcg",
         "gn_xtzc"
       ]
     },
@@ -37866,8 +37603,7 @@
       "concepts": [
         "gn_cgjr",
         "gn_cytq",
-        "gn_hHg",
-        "gn_jrcg"
+        "gn_hHg"
       ]
     },
     "601108": {
@@ -38025,7 +37761,6 @@
       ],
       "concepts": [
         "gn_cytq",
-        "gn_jrcg",
         "gn_wscl"
       ]
     },
@@ -38122,8 +37857,7 @@
       ],
       "concepts": [
         "gn_cgjr",
-        "gn_cxgg",
-        "gn_jrcg"
+        "gn_cxgg"
       ]
     },
     "601199": {
@@ -39299,7 +39033,6 @@
         "gn_cgjr",
         "gn_rzrq",
         "gn_sbzc",
-        "gn_stbk",
         "gn_xtzc",
         "gn_yjyj"
       ]
@@ -39543,7 +39276,6 @@
       ],
       "concepts": [
         "gn_cgjr",
-        "gn_jrcg",
         "gn_whzx"
       ]
     },
@@ -50672,7 +50404,6 @@
       ],
       "concepts": [
         "gn_gqgn",
-        "gn_jrcg",
         "gn_szbd",
         "gn_wgg"
       ]
@@ -50775,7 +50506,6 @@
         "gn_cgjr",
         "gn_fcss",
         "gn_hwgn",
-        "gn_jrcg",
         "gn_rzrq",
         "gn_szbd",
         "gn_zndw"
@@ -50841,7 +50571,6 @@
         "gn_gfcl",
         "gn_gfgn",
         "gn_jnhb",
-        "gn_jrcg",
         "gn_rzrq",
         "gn_szbd",
         "gn_tjy",
@@ -50892,7 +50621,6 @@
       "concepts": [
         "gn_cgjr",
         "gn_gqgn",
-        "gn_jrcg",
         "gn_qhgn",
         "gn_szbd",
         "gn_yjys",
@@ -50916,7 +50644,6 @@
       "industries": [],
       "concepts": [
         "gn_qhgn",
-        "gn_stbk",
         "gn_szbd"
       ]
     },
@@ -50956,7 +50683,6 @@
       ],
       "concepts": [
         "gn_hBg",
-        "gn_stbk",
         "gn_szbd"
       ]
     },
@@ -50979,7 +50705,6 @@
         "gn_hHg",
         "gn_hgzb",
         "gn_hsdh",
-        "gn_jrcg",
         "gn_qhgn",
         "gn_rzrq"
       ]
@@ -51120,7 +50845,6 @@
       "concepts": [
         "gn_cgjr",
         "gn_gqgn",
-        "gn_jrcg",
         "gn_rzrq",
         "gn_szbd",
         "gn_xqzy"
@@ -51161,7 +50885,6 @@
         "gn_gqjl",
         "gn_hHg",
         "gn_jjzc",
-        "gn_jrcg",
         "gn_kdts",
         "gn_rzrq",
         "gn_szbd",
@@ -51339,7 +51062,6 @@
         "gn_cgjr",
         "gn_cytq",
         "gn_fd",
-        "gn_jrcg",
         "gn_lk"
       ]
     },
@@ -51369,8 +51091,7 @@
         "sw_jsj"
       ],
       "concepts": [
-        "gn_cgjr",
-        "gn_jrcg"
+        "gn_cgjr"
       ]
     },
     "000159": {
@@ -51380,7 +51101,6 @@
       "concepts": [
         "gn_cgjr",
         "gn_hljr",
-        "gn_jrcg",
         "gn_skgn",
         "gn_yqgg"
       ]
@@ -51463,7 +51183,6 @@
         "sw_yysw"
       ],
       "concepts": [
-        "gn_stbk",
         "gn_yjys"
       ]
     },
@@ -51484,7 +51203,6 @@
       "concepts": [
         "gn_cgl",
         "gn_gfcl",
-        "gn_jrcg",
         "gn_xhjj",
         "gn_yqgg"
       ]
@@ -51496,7 +51214,6 @@
       "concepts": [
         "gn_lk",
         "gn_skgn",
-        "gn_stbk",
         "gn_zzgn"
       ]
     },
@@ -51584,7 +51301,6 @@
       "concepts": [
         "gn_cgjr",
         "gn_czt",
-        "gn_jrcg",
         "gn_jrgg"
       ]
     },
@@ -51676,7 +51392,6 @@
       "concepts": [
         "gn_czt",
         "gn_gqgn",
-        "gn_jrcg",
         "gn_wgg",
         "gn_yjyj"
       ]
@@ -51730,7 +51445,6 @@
       ],
       "concepts": [
         "gn_myzl",
-        "gn_stbk",
         "gn_whzx",
         "gn_xtzc",
         "gn_zzgn"
@@ -51743,9 +51457,7 @@
       "concepts": [
         "gn_hBg",
         "gn_hnzm",
-        "gn_jrcg",
         "gn_ssgn",
-        "gn_stbk",
         "gn_zzgn"
       ]
     },
@@ -51791,7 +51503,6 @@
       "concepts": [
         "gn_cgjr",
         "gn_cytq",
-        "gn_jrcg",
         "gn_smx",
         "gn_zSTg",
         "gn_zmgn"
@@ -51802,7 +51513,6 @@
       "concepts": [
         "gn_skgn",
         "gn_smx",
-        "gn_stbk",
         "gn_xtzc",
         "gn_zxsy"
       ]
@@ -51815,7 +51525,6 @@
         "gn_cjxj",
         "gn_cxy",
         "gn_hHg",
-        "gn_jrcg",
         "gn_jxlg",
         "gn_jygn"
       ]
@@ -51936,7 +51645,6 @@
       "concepts": [
         "gn_bxzc",
         "gn_jjzc",
-        "gn_jrcg",
         "gn_qszc",
         "gn_sbzc"
       ]
@@ -51967,7 +51675,6 @@
         "gn_cgjr",
         "gn_drn",
         "gn_hBg",
-        "gn_jrcg",
         "gn_spaq",
         "gn_tzh",
         "gn_zxsy"
@@ -51999,7 +51706,6 @@
       ],
       "concepts": [
         "gn_cgjr",
-        "gn_jrcg",
         "gn_xny",
         "gn_yjys"
       ]
@@ -52044,7 +51750,6 @@
         "gn_QFIIzc",
         "gn_bxzc",
         "gn_jjzc",
-        "gn_jrcg",
         "gn_rzrq",
         "gn_yjys"
       ]
@@ -52068,7 +51773,6 @@
       "concepts": [
         "gn_cgjr",
         "gn_gqjl",
-        "gn_jrcg",
         "gn_rzrq",
         "gn_skgn",
         "gn_tzh",
@@ -52083,7 +51787,6 @@
       ],
       "concepts": [
         "gn_hBg",
-        "gn_jrcg",
         "gn_lszm",
         "gn_wzbj"
       ]
@@ -52094,7 +51797,6 @@
       ],
       "concepts": [
         "gn_cgjr",
-        "gn_jrcg",
         "gn_wjqy",
         "gn_yjys"
       ]
@@ -52141,7 +51843,6 @@
         "gn_hxxa",
         "gn_jght",
         "gn_jmrh",
-        "gn_jrcg",
         "gn_skgn"
       ]
     },
@@ -52173,7 +51874,6 @@
         "gn_cgjr",
         "gn_fcss",
         "gn_jnhb",
-        "gn_jrcg",
         "gn_kqzl",
         "gn_sbjx",
         "gn_yhfz",
@@ -52198,7 +51898,6 @@
         "gn_cgl",
         "gn_ckts",
         "gn_hBg",
-        "gn_jrcg",
         "gn_yjys",
         "gn_zzgn"
       ]
@@ -52241,7 +51940,6 @@
         "sw_qc"
       ],
       "concepts": [
-        "gn_jrcg",
         "gn_ldc",
         "gn_rzrq",
         "gn_tsl"
@@ -52275,7 +51973,6 @@
       "industries": [],
       "concepts": [
         "gn_gqgn",
-        "gn_jrcg",
         "gn_qszc",
         "gn_xtzc"
       ]
@@ -52285,7 +51982,6 @@
         "sw_fyjr"
       ],
       "concepts": [
-        "gn_jrcg",
         "gn_sgn"
       ]
     },
@@ -52296,7 +51992,6 @@
       "concepts": [
         "gn_byjj",
         "gn_cgjr",
-        "gn_jrcg",
         "gn_nmgh",
         "gn_sbjx",
         "gn_sgn",
@@ -52310,7 +52005,6 @@
       ],
       "concepts": [
         "gn_cytq",
-        "gn_jrcg",
         "gn_smx",
         "gn_zzgn"
       ]
@@ -52348,7 +52042,6 @@
         "gn_cytq",
         "gn_gqjl",
         "gn_jjzc",
-        "gn_jrcg",
         "gn_rzrq"
       ]
     },
@@ -52359,7 +52052,6 @@
       "concepts": [
         "gn_cgjr",
         "gn_hBg",
-        "gn_jrcg",
         "gn_yhfz"
       ]
     },
@@ -52390,7 +52082,6 @@
       ],
       "concepts": [
         "gn_gqgn",
-        "gn_jrcg",
         "gn_yjys"
       ]
     },
@@ -52410,7 +52101,6 @@
       "concepts": [
         "gn_hBg",
         "gn_jjzc",
-        "gn_jrcg",
         "gn_kqzl",
         "gn_rzrq"
       ]
@@ -52428,7 +52118,6 @@
       "concepts": [
         "gn_cytq",
         "gn_jaz",
-        "gn_jrcg",
         "gn_zjtx"
       ]
     },
@@ -52611,7 +52300,6 @@
     "000606": {
       "industries": [],
       "concepts": [
-        "gn_stbk",
         "gn_zSTg",
         "gn_zzgn"
       ]
@@ -52656,7 +52344,6 @@
       "industries": [],
       "concepts": [
         "gn_jaz",
-        "gn_stbk",
         "gn_yjys"
       ]
     },
@@ -52667,7 +52354,6 @@
       "concepts": [
         "gn_cgjr",
         "gn_gqjl",
-        "gn_jrcg",
         "gn_yjys"
       ]
     },
@@ -52685,7 +52371,6 @@
       ],
       "concepts": [
         "gn_cgjr",
-        "gn_jrcg",
         "gn_xaxq",
         "gn_zzgn"
       ]
@@ -52702,7 +52387,6 @@
         "sw_fyjr"
       ],
       "concepts": [
-        "gn_stbk",
         "gn_tzh",
         "gn_zSTg",
         "gn_zzgn"
@@ -52727,12 +52411,6 @@
         "gn_myyx",
         "gn_tdlz",
         "gn_yjys"
-      ]
-    },
-    "000622": {
-      "industries": [],
-      "concepts": [
-        "gn_stbk"
       ]
     },
     "000623": {
@@ -52806,7 +52484,6 @@
         "gn_fdc",
         "gn_qszc",
         "gn_rzrq",
-        "gn_stbk",
         "gn_xqzy",
         "gn_xtzc",
         "gn_yjyj",
@@ -52849,9 +52526,7 @@
       "industries": [
         "sw_ysjs"
       ],
-      "concepts": [
-        "gn_stbk"
-      ]
+      "concepts": []
     },
     "000635": {
       "industries": [
@@ -53048,9 +52723,7 @@
       "industries": [
         "sw_dz"
       ],
-      "concepts": [
-        "gn_stbk"
-      ]
+      "concepts": []
     },
     "000671": {
       "industries": [],
@@ -53204,7 +52877,6 @@
       "concepts": [
         "gn_hnzm",
         "gn_ssgn",
-        "gn_stbk",
         "gn_xny"
       ]
     },
@@ -53217,7 +52889,6 @@
     "000693": {
       "industries": [],
       "concepts": [
-        "gn_stbk",
         "gn_xqzy"
       ]
     },
@@ -53391,7 +53062,6 @@
         "sw_gt"
       ],
       "concepts": [
-        "gn_stbk",
         "gn_zSTg"
       ]
     },
@@ -54242,7 +53912,6 @@
         "sw_ysjs"
       ],
       "concepts": [
-        "gn_stbk",
         "gn_xqzy",
         "gn_yjyj"
       ]
@@ -54349,7 +54018,6 @@
       ],
       "concepts": [
         "gn_jjj",
-        "gn_stbk",
         "gn_xaxq"
       ]
     },
@@ -54778,7 +54446,6 @@
       ],
       "concepts": [
         "gn_ldc",
-        "gn_stbk",
         "gn_zjqrgn",
         "gn_znjq"
       ]
@@ -54972,7 +54639,6 @@
       "concepts": [
         "gn_cgjr",
         "gn_rzrq",
-        "gn_stbk",
         "gn_xqzy",
         "gn_yjyj"
       ]
@@ -55054,7 +54720,6 @@
       ],
       "concepts": [
         "gn_cytq",
-        "gn_stbk",
         "gn_yjyj",
         "gn_zzgn"
       ]
@@ -55153,7 +54818,6 @@
         "gn_gfgn",
         "gn_ldc",
         "gn_sgn",
-        "gn_stbk",
         "gn_xqzy",
         "gn_yjyj"
       ]
@@ -55209,7 +54873,6 @@
       ],
       "concepts": [
         "gn_rzrq",
-        "gn_stbk",
         "gn_yyq"
       ]
     },
@@ -55428,8 +55091,7 @@
       ],
       "concepts": [
         "gn_bjgn",
-        "gn_sgn",
-        "gn_stbk"
+        "gn_sgn"
       ]
     },
     "000996": {
@@ -56915,7 +56577,6 @@
       ],
       "concepts": [
         "gn_jaz",
-        "gn_stbk",
         "gn_yjyj"
       ]
     },
@@ -56997,7 +56658,6 @@
         "gn_gqjl",
         "gn_rzrq",
         "gn_scp1",
-        "gn_stbk",
         "gn_swyz",
         "gn_sygg",
         "gn_xczx",
@@ -57436,7 +57096,6 @@
       "concepts": [
         "gn_cgjr",
         "gn_sgn",
-        "gn_stbk",
         "gn_yjyj",
         "gn_zzgn"
       ]
@@ -58108,7 +57767,6 @@
       "concepts": [
         "gn_gqjl",
         "gn_scp",
-        "gn_stbk",
         "gn_sygg"
       ]
     },
@@ -58362,9 +58020,7 @@
       "industries": [
         "sw_dz"
       ],
-      "concepts": [
-        "gn_stbk"
-      ]
+      "concepts": []
     },
     "002200": {
       "industries": [
@@ -59277,8 +58933,7 @@
       ],
       "concepts": [
         "gn_cmp",
-        "gn_pggn",
-        "gn_stbk"
+        "gn_pggn"
       ]
     },
     "002290": {
@@ -59741,8 +59396,7 @@
     "002336": {
       "industries": [],
       "concepts": [
-        "gn_qhgn",
-        "gn_stbk"
+        "gn_qhgn"
       ]
     },
     "002337": {
@@ -60190,8 +59844,7 @@
       ],
       "concepts": [
         "gn_hhsj",
-        "gn_jnhb",
-        "gn_stbk"
+        "gn_jnhb"
       ]
     },
     "002380": {
@@ -60637,8 +60290,7 @@
       "concepts": [
         "gn_gfjg",
         "gn_hgzb",
-        "gn_jght",
-        "gn_stbk"
+        "gn_jght"
       ]
     },
     "002424": {
@@ -61501,9 +61153,7 @@
       "industries": [
         "sw_jchg"
       ],
-      "concepts": [
-        "gn_stbk"
-      ]
+      "concepts": []
     },
     "002514": {
       "industries": [
@@ -62423,7 +62073,6 @@
       "concepts": [
         "gn_gtdc",
         "gn_hgzb",
-        "gn_stbk",
         "gn_yjys",
         "gn_zzgn"
       ]
@@ -65438,5 +65087,5 @@
       ]
     }
   },
-  "notes": "Industries are the Sina 申万行业 (sw_*) board family (all 31 kept even when empty); concepts are gn_* boards (chgn_* only with --include-hot-concepts). count is the deduplicated member count; membership maps each 6-digit code to its board ids. A board with count 0 is still listed in Sina's node tree but reports no members (retired id). 2 request(s) failed and those boards may be short of members: sw_jydq, sw_ysjs"
+  "notes": "Industries are the Sina 申万行业 (sw_*) board family (all 31 kept even when empty); concepts are gn_* boards (chgn_* only with --include-hot-concepts). count is the deduplicated member count; membership maps each 6-digit code to its board ids. A board with count 0 is still listed in Sina's node tree but reports no members (retired id). 5 request(s) failed and those boards may be short of members: sw_jsj, gn_xqzy, gn_ssgn, gn_stbk#1, gn_jrcg#2"
 }
