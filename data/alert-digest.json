@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generatedAt": "2026-12-29T16:49:17.475Z",
+ "generatedAt": "2026-12-29T21:10:40.072Z",
  "limitUpCount": 78,
  "limitDownCount": 33,
  "advancers": 3471,
@@ -43,7 +43,7 @@
    "name": "飞天诚信",
    "changePct": 14.78,
    "anomalyScore": 98.13,
-   "trendScore": 98.64,
+   "trendScore": 98.65,
    "signalType": "涨停附近"
   },
   {
@@ -51,7 +51,7 @@
    "name": "志晟信息",
    "changePct": 23.09,
    "anomalyScore": 98.07,
-   "trendScore": 93,
+   "trendScore": 93.01,
    "signalType": "涨停附近"
   },
   {
@@ -67,7 +67,7 @@
    "name": "普联软件",
    "changePct": 20,
    "anomalyScore": 97.43,
-   "trendScore": 92.76,
+   "trendScore": 92.77,
    "signalType": "涨停"
   }
  ],
