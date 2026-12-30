@@ -1,88 +1,88 @@
 {
- "date": "2026-12-29",
- "generatedAt": "2026-12-29T21:10:40.072Z",
- "limitUpCount": 78,
- "limitDownCount": 33,
- "advancers": 3471,
- "decliners": 1954,
+ "date": "2026-12-30",
+ "generatedAt": "2026-12-30T12:16:32.865Z",
+ "limitUpCount": 54,
+ "limitDownCount": 81,
+ "advancers": 1365,
+ "decliners": 4130,
  "items": [
+  {
+   "code": "301053",
+   "name": "远信工业",
+   "changePct": 19.51,
+   "anomalyScore": 98.6,
+   "trendScore": 92.4,
+   "signalType": "涨停附近"
+  },
+  {
+   "code": "002439",
+   "name": "启明星辰",
+   "changePct": 10.02,
+   "anomalyScore": 97.98,
+   "trendScore": 99.46,
+   "signalType": "涨停"
+  },
+  {
+   "code": "301292",
+   "name": "海科新源",
+   "changePct": 19.99,
+   "anomalyScore": 97.76,
+   "trendScore": 88.98,
+   "signalType": "涨停"
+  },
+  {
+   "code": "600363",
+   "name": "ST联光",
+   "changePct": -9.85,
+   "anomalyScore": 97.66,
+   "trendScore": 3.73,
+   "signalType": "跌停"
+  },
+  {
+   "code": "301030",
+   "name": "*ST仕净",
+   "changePct": -20,
+   "anomalyScore": 97.5,
+   "trendScore": 6.62,
+   "signalType": "跌停"
+  },
+  {
+   "code": "300340",
+   "name": "科恒股份",
+   "changePct": 12.79,
+   "anomalyScore": 97.3,
+   "trendScore": 97.72,
+   "signalType": "涨停附近"
+  },
+  {
+   "code": "000695",
+   "name": "滨海能源",
+   "changePct": 10.04,
+   "anomalyScore": 96.28,
+   "trendScore": 92.66,
+   "signalType": "涨停"
+  },
   {
    "code": "920974",
    "name": "凯大催化",
-   "changePct": -23.1,
-   "anomalyScore": 98.75,
-   "trendScore": 2.06,
-   "signalType": "跌停附近"
-  },
-  {
-   "code": "688244",
-   "name": "永信至诚",
-   "changePct": 20.01,
-   "anomalyScore": 98.37,
-   "trendScore": 93.67,
-   "signalType": "涨停"
-  },
-  {
-   "code": "688561",
-   "name": "奇安信",
-   "changePct": 20,
-   "anomalyScore": 98.37,
-   "trendScore": 99.03,
-   "signalType": "涨停"
-  },
-  {
-   "code": "301560",
-   "name": "众捷股份",
-   "changePct": 10.39,
-   "anomalyScore": 98.14,
-   "trendScore": 96.35,
-   "signalType": "强势拉升"
-  },
-  {
-   "code": "300386",
-   "name": "飞天诚信",
-   "changePct": 14.78,
-   "anomalyScore": 98.13,
-   "trendScore": 98.65,
-   "signalType": "涨停附近"
-  },
-  {
-   "code": "920171",
-   "name": "志晟信息",
-   "changePct": 23.09,
-   "anomalyScore": 98.07,
-   "trendScore": 93.01,
-   "signalType": "涨停附近"
-  },
-  {
-   "code": "300535",
-   "name": "达威股份",
-   "changePct": 16.42,
-   "anomalyScore": 97.92,
-   "trendScore": 92.18,
-   "signalType": "涨停附近"
-  },
-  {
-   "code": "300996",
-   "name": "普联软件",
-   "changePct": 20,
-   "anomalyScore": 97.43,
-   "trendScore": 92.77,
-   "signalType": "涨停"
+   "changePct": -12.65,
+   "anomalyScore": 96.2,
+   "trendScore": 1.72,
+   "signalType": "快速回撤"
   }
  ],
  "watch": [],
  "previous": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "codes": [
-   "002212",
-   "002235",
-   "002474",
-   "688152",
-   "000837",
-   "688815",
-   "300340",
-   "301053"
+   "920974",
+   "688244",
+   "688561",
+   "301560",
+   "300386",
+   "920171",
+   "300535",
+   "300996"
   ]
  }
 }
