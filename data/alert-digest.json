@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generatedAt": "2027-01-01T13:13:09.268Z",
+ "generatedAt": "2027-01-01T16:59:14.354Z",
  "limitUpCount": 91,
  "limitDownCount": 38,
  "advancers": 4758,
@@ -11,7 +11,7 @@
    "name": "N鑫巨宏",
    "changePct": 148.82,
    "anomalyScore": 99.99,
-   "trendScore": 68.4,
+   "trendScore": 68.41,
    "signalType": "涨停"
   },
   {
@@ -19,14 +19,14 @@
    "name": "N宇隆科技",
    "changePct": 330.57,
    "anomalyScore": 99.99,
-   "trendScore": 68.4,
+   "trendScore": 68.41,
    "signalType": "涨停"
   },
   {
    "code": "301231",
    "name": "荣信文化",
    "changePct": 20.02,
-   "anomalyScore": 97.67,
+   "anomalyScore": 97.68,
    "trendScore": 96.6,
    "signalType": "涨停"
   },
