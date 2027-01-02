@@ -1,6 +1,6 @@
 {
- "date": "2027-01-01",
- "generatedAt": "2027-01-01T16:59:14.354Z",
+ "date": "2027-01-02",
+ "generatedAt": "2027-01-02T11:50:02.794Z",
  "limitUpCount": 91,
  "limitDownCount": 38,
  "advancers": 4758,
@@ -73,7 +73,7 @@
  ],
  "watch": [],
  "previous": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "codes": [
    "920316",
    "301698",
